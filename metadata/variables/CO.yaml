@@ -1,0 +1,121 @@
+
+
+
+
+CO:
+  STUDYID:
+    label: Study Identifier
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  DOMAIN:
+    label: Domain Abbreviation
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: CO
+    length: 2
+
+  RDOMAIN:
+    label: Related Domain Abbreviation
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: DOMAIN
+    length: 2
+
+  USUBJID:
+    label: Unique Subject Identifier
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  COSEQ:
+    label: Sequence Number
+    role: Identifier
+    core: Req
+    data_type: Num
+    origin: Assigned
+    codelist: null
+    length: 8
+
+  IDVAR:
+    label: Identifying Variable
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 8
+
+  IDVARVAL:
+    label: Identifying Variable Value
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  COREF:
+    label: Comment Reference
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 200
+
+  COVAL:
+    label: Comment
+    role: Topic
+    core: Req
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 200
+
+  COEVAL:
+    label: Evaluator
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: EVAL
+    length: 200
+
+  COEVALID:
+    label: Evaluator Identifier
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: MEDEVAL
+    length: 200
+
+  CODTC:
+    label: Date/Time of Comment
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: ISO 8601 datetime or interval
+    length: 19
+
+  CODY:
+    label: Study Day of Comment
+    role: Timing
+    core: Perm
+    data_type: Num
+    origin: Derived
+    codelist: null
+    length: 8

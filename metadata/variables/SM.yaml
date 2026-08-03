@@ -1,0 +1,95 @@
+
+
+
+
+
+SM:
+  STUDYID:
+    label: Study Identifier
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  DOMAIN:
+    label: Domain Abbreviation
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: SM
+    length: 2
+
+  USUBJID:
+    label: Unique Subject Identifier
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  SMSEQ:
+    label: Sequence Number
+    role: Identifier
+    core: Req
+    data_type: Num
+    origin: Assigned
+    codelist: null
+    length: 8
+
+  MIDS:
+    label: Disease Milestone Instance Name
+    role: Topic
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  MIDSTYPE:
+    label: Disease Milestone Type
+    role: Record Qualifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 40
+
+  SMSTDTC:
+    label: Start Date/Time of Milestone
+    role: Timing
+    core: Exp
+    data_type: Char
+    origin: Derived
+    codelist: ISO 8601 datetime or interval
+    length: 19
+
+  SMENDTC:
+    label: End Date/Time of Milestone
+    role: Timing
+    core: Exp
+    data_type: Char
+    origin: Derived
+    codelist: ISO 8601 datetime or interval
+    length: 19
+
+  SMSTDY:
+    label: Study Day of Start of Milestone
+    role: Timing
+    core: Exp
+    data_type: Num
+    origin: Derived
+    codelist: null
+    length: 8
+
+  SMENDY:
+    label: Study Day of End of Milestone
+    role: Timing
+    core: Exp
+    data_type: Num
+    origin: Derived
+    codelist: null
+    length: 8

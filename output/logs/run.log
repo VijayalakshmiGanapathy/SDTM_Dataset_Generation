@@ -1,0 +1,80 @@
+RUN-20260729-154307-EECE | INFO    | test info
+RUN-20260729-154307-EECE | SUCCESS | test success
+RUN-20260729-154307-EECE | WARNING | test warning
+RUN-20260729-154307-EECE | ERROR   | test error
+RUN-20260729-154307-EECE | INFO    | --------------------------------------------------------------------------------
+RUN-20260729-154307-EECE | INFO    | 
+RUN-20260729-154307-EECE | INFO    | --------------------------------------------------------------------------------
+RUN-20260729-154307-EECE | INFO    | Execution ID : RUN-20260729-154308-5820
+RUN-20260729-154307-EECE | INFO    | Rule         : SD0002
+RUN-20260729-154307-EECE | INFO    | Status       : STARTED
+RUN-20260729-154307-EECE | INFO    | --------------------------------------------------------------------------------
+RUN-20260729-154307-EECE | INFO    | --------------------------------------------------------------------------------
+RUN-20260729-154307-EECE | INFO    | Execution ID : RUN-20260729-154308-5820
+RUN-20260729-154307-EECE | INFO    | Rule         : SD0002
+RUN-20260729-154307-EECE | INFO    | Status       : STARTED
+RUN-20260729-154307-EECE | INFO    | --------------------------------------------------------------------------------
+RUN-20260729-154307-EECE | INFO    | --------------------------------------------------------------------------------
+RUN-20260729-154307-EECE | INFO    | Execution ID : RUN-20260729-154308-5820
+RUN-20260729-154307-EECE | INFO    | Rule         : SD0002
+RUN-20260729-154307-EECE | INFO    | Status       : COMPLETED
+RUN-20260729-154307-EECE | INFO    | --------------------------------------------------------------------------------
+RUN-20260729-154307-EECE | INFO    | 
+RUN-20260729-154307-EECE | INFO    | --------------------------------------------------------------------------------
+RUN-20260729-154307-EECE | INFO    | Execution ID : RUN-20260729-154308-5820
+RUN-20260729-154307-EECE | INFO    | Rule         : SD0002
+RUN-20260729-154307-EECE | INFO    | Status       : FAILED
+RUN-20260729-154307-EECE | INFO    | --------------------------------------------------------------------------------
+RUN-20260729-154307-EECE | INFO    | 
+RUN-20260729-154307-EECE | INFO    | --------------------------------------------------------------------------------
+RUN-20260729-154307-EECE | INFO    | Execution ID : RUN-20260729-154308-5820
+RUN-20260729-154307-EECE | INFO    | Rule         : SD0002
+RUN-20260729-154307-EECE | INFO    | Status       : STARTED
+RUN-20260729-154307-EECE | INFO    | --------------------------------------------------------------------------------
+RUN-20260729-160521-11ED | INFO    | Directory ready: C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_creates_directory0\new\nested
+RUN-20260729-160521-11ED | INFO    | Directory ready: C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_returns_path0\dir
+RUN-20260729-160521-11ED | INFO    | Directory ready: C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_accepts_string0\str_dir
+RUN-20260729-160521-11ED | INFO    | Directory ready: C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_existing_dir_no_error0
+RUN-20260729-160521-11ED | ERROR   | Failed to create directory 'C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_raises_file_operation_err0\blocked': permission denied
+RUN-20260729-160521-11ED | INFO    | Directory ready: C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_creates_parent_directory0\subdir
+RUN-20260729-160521-11ED | INFO    | Directory ready: C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_returns_parent_path0\subdir
+RUN-20260729-160521-11ED | ERROR   | Required directory not found: 'C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_raises_for_missing_dir0\missing'
+RUN-20260729-160521-11ED | ERROR   | Required directory not found: 'C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_raises_when_path_is_a_fil0\file.txt'
+RUN-20260729-160521-11ED | ERROR   | Required file not found: 'C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_raises_for_missing_file0\missing.csv'
+RUN-20260729-160521-11ED | ERROR   | Required file not found: 'C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_raises_when_path_is_a_dir0'
+RUN-20260729-160521-11ED | ERROR   | Invalid file extension '.xlsx' for 'C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_raises_for_disallowed_ext0\data.xlsx'. Allowed: ['.csv', '.ttl']
+RUN-20260729-160521-11ED | ERROR   | Invalid file extension '.json' for 'C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_raises_with_allowed_list_0\data.json'. Allowed: ['.csv']
+RUN-20260729-160521-11ED | INFO    | Found 2 file(s) in 'C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_returns_all_files0'
+RUN-20260729-160521-11ED | INFO    | Found 1 file(s) in 'C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_filters_by_extension0' with extension '.csv'
+RUN-20260729-160521-11ED | INFO    | Found 3 file(s) in 'C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_returns_sorted_list0' with extension '.csv'
+RUN-20260729-160521-11ED | INFO    | Found 0 file(s) in 'C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_returns_empty_list_for_em0'
+RUN-20260729-160521-11ED | ERROR   | Required directory not found: 'C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_raises_for_missing_direct0\missing'
+RUN-20260729-160521-11ED | INFO    | Found 1 file(s) in 'C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_excludes_subdirectories0'
+RUN-20260729-160521-11ED | INFO    | Deleted file: 'C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_deletes_existing_file0\file.csv'
+RUN-20260729-160521-11ED | ERROR   | Failed to delete file 'C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_raises_on_oserror0\file.csv': locked
+RUN-20260729-160521-11ED | INFO    | Directory ready: C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_copies_file_to_destinatio0\subdir
+RUN-20260729-160521-11ED | INFO    | Copied 'C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_copies_file_to_destinatio0\src.csv' -> 'C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_copies_file_to_destinatio0\subdir\dst.csv'
+RUN-20260729-160521-11ED | INFO    | Directory ready: C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_creates_destination_paren0\new\nested
+RUN-20260729-160521-11ED | INFO    | Copied 'C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_creates_destination_paren0\src.csv' -> 'C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_creates_destination_paren0\new\nested\dst.csv'
+RUN-20260729-160521-11ED | INFO    | Directory ready: C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_returns_destination_path0
+RUN-20260729-160521-11ED | INFO    | Copied 'C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_returns_destination_path0\src.csv' -> 'C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_returns_destination_path0\dst.csv'
+RUN-20260729-160521-11ED | ERROR   | Required file not found: 'C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_raises_for_missing_source0\missing.csv'
+RUN-20260729-160521-11ED | INFO    | Directory ready: C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_moves_file_to_destination0\subdir
+RUN-20260729-160521-11ED | INFO    | Moved 'C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_moves_file_to_destination0\src.csv' -> 'C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_moves_file_to_destination0\subdir\dst.csv'
+RUN-20260729-160521-11ED | INFO    | Directory ready: C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_creates_destination_paren1\new
+RUN-20260729-160521-11ED | INFO    | Moved 'C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_creates_destination_paren1\src.csv' -> 'C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_creates_destination_paren1\new\dst.csv'
+RUN-20260729-160521-11ED | INFO    | Directory ready: C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_returns_destination_path1
+RUN-20260729-160521-11ED | INFO    | Moved 'C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_returns_destination_path1\src.csv' -> 'C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_returns_destination_path1\dst.csv'
+RUN-20260729-160521-11ED | ERROR   | Required file not found: 'C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_raises_for_missing_source1\missing.csv'
+RUN-20260729-160521-11ED | INFO    | Read 11 characters from 'C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_returns_file_content0\file.txt'
+RUN-20260729-160521-11ED | ERROR   | Required file not found: 'C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_raises_for_missing_file1\missing.txt'
+RUN-20260729-160521-11ED | ERROR   | Failed to read file 'C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_raises_on_oserror1\file.txt': unreadable
+RUN-20260729-160521-11ED | INFO    | Read 4 characters from 'C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_respects_encoding0\file.txt'
+RUN-20260729-160521-11ED | INFO    | Directory ready: C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_writes_content_to_file0
+RUN-20260729-160521-11ED | INFO    | Wrote 5 characters to 'C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_writes_content_to_file0\output.txt'
+RUN-20260729-160521-11ED | INFO    | Directory ready: C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_creates_parent_directory1\new\nested
+RUN-20260729-160521-11ED | INFO    | Wrote 4 characters to 'C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_creates_parent_directory1\new\nested\output.txt'
+RUN-20260729-160521-11ED | INFO    | Directory ready: C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_returns_written_path0
+RUN-20260729-160521-11ED | INFO    | Wrote 4 characters to 'C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_returns_written_path0\output.txt'
+RUN-20260729-160521-11ED | INFO    | Directory ready: C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_raises_on_oserror2
+RUN-20260729-160521-11ED | ERROR   | Failed to write file 'C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-112\test_raises_on_oserror2\output.txt': disk full

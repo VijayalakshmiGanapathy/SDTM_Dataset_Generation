@@ -1,0 +1,471 @@
+
+
+OE:
+  STUDYID:
+    label: Study Identifier
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 20
+
+  DOMAIN:
+    label: Domain Abbreviation
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: OE
+    length: 2
+
+  USUBJID:
+    label: Unique Subject Identifier
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 40
+
+  FOCID:
+    label: Focus of Study-Specific Interest
+    role: Identifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: OEFOCUS
+    length: 40
+
+  OESEQ:
+    label: Sequence Number
+    role: Identifier
+    core: Req
+    data_type: Num
+    origin: Assigned
+    codelist: null
+    length: 8
+
+  OEGRPID:
+    label: Group ID
+    role: Identifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 40
+
+  OELNKID:
+    label: Link ID
+    role: Identifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 40
+
+  OELNKGRP:
+    label: Link Group
+    role: Identifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 40
+
+  OETESTCD:
+    label: Short Name of Ophthalmic Test or Exam
+    role: Topic
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: OETESTCD
+    length: 8
+
+  OETEST:
+    label: Name of Ophthalmic Test or Exam
+    role: Synonym Qualifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: OETEST
+    length: 40
+
+  OETSTDTL:
+    label: Ophthalmic Test or Exam Detail
+    role: Variable Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  OECAT:
+    label: Category for Ophthalmic Test or Exam
+    role: Grouping Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  OESCAT:
+    label: Subcategory for Ophthalmic Test or Exam
+    role: Grouping Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  OEORRES:
+    label: Result or Finding in Original Units
+    role: Result Qualifier
+    core: Exp
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 200
+
+  OEORRESU:
+    label: Original Units
+    role: Variable Qualifier
+    core: Exp
+    data_type: Char
+    origin: CRF
+    codelist: UNIT
+    length: 40
+
+  OEORNRLO:
+    label: Normal Range Lower Limit-Original Units
+    role: Variable Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 40
+
+  OEORNRHI:
+    label: Normal Range Upper Limit-Original Units
+    role: Variable Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 40
+
+  OESTRESC:
+    label: Character Result/Finding in Std Format
+    role: Result Qualifier
+    core: Exp
+    data_type: Char
+    origin: Derived
+    codelist: null
+    length: 200
+
+  OESTRESN:
+    label: Numeric Result/Finding in Standard Units
+    role: Result Qualifier
+    core: Exp
+    data_type: Num
+    origin: Derived
+    codelist: null
+    length: 8
+
+  OESTRESU:
+    label: Standard Units
+    role: Variable Qualifier
+    core: Exp
+    data_type: Char
+    origin: Derived
+    codelist: UNIT
+    length: 40
+
+  OESTNRLO:
+    label: Normal Range Lower Limit-Standard Units
+    role: Variable Qualifier
+    core: Perm
+    data_type: Num
+    origin: Derived
+    codelist: null
+    length: 8
+
+  OESTNRHI:
+    label: Normal Range Upper Limit-Standard Units
+    role: Variable Qualifier
+    core: Perm
+    data_type: Num
+    origin: Derived
+    codelist: null
+    length: 8
+
+  OESTNRC:
+    label: Normal Range for Character Results
+    role: Variable Qualifier
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: null
+    length: 40
+
+  OENRIND:
+    label: Normal/Reference Range Indicator
+    role: Variable Qualifier
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: NRIND
+    length: 20
+
+  OERESCAT:
+    label: Result Category
+    role: Variable Qualifier
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: null
+    length: 40
+
+  OESTAT:
+    label: Completion Status
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: ND
+    length: 20
+
+  OEREASND:
+    label: Reason Not Done
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 200
+
+  OEXFN:
+    label: External File Path
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 260
+
+  OELOC:
+    label: Location Used for the Measurement
+    role: Record Qualifier
+    core: Exp
+    data_type: Char
+    origin: CRF
+    codelist: LOC
+    length: 40
+
+  OELAT:
+    label: Laterality
+    role: Variable Qualifier
+    core: Exp
+    data_type: Char
+    origin: CRF
+    codelist: LAT
+    length: 20
+
+  OEDIR:
+    label: Directionality
+    role: Variable Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: DIR
+    length: 20
+
+  OEPORTOT:
+    label: Portion or Totality
+    role: Variable Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: PORTOT
+    length: 20
+
+  OEMETHOD:
+    label: Method of Test or Examination
+    role: Record Qualifier
+    core: Exp
+    data_type: Char
+    origin: CRF
+    codelist: METHOD
+    length: 40
+
+  OELOBXFL:
+    label: Last Observation Before Exposure Flag
+    role: Record Qualifier
+    core: Exp
+    data_type: Char
+    origin: Derived
+    codelist: NY
+    length: 1
+
+  OEBLFL:
+    label: Baseline Flag
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: NY
+    length: 1
+
+  OEDRVFL:
+    label: Derived Flag
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: NY
+    length: 1
+
+  OEEVAL:
+    label: Evaluator
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: EVAL
+    length: 40
+
+  OEEVALID:
+    label: Evaluator Identifier
+    role: Variable Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: MEDEVAL
+    length: 40
+
+  OEACPTFL:
+    label: Accepted Record Flag
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: NY
+    length: 1
+
+  OEREPNUM:
+    label: Repetition Number
+    role: Record Qualifier
+    core: Perm
+    data_type: Num
+    origin: Assigned
+    codelist: null
+    length: 8
+
+  VISITNUM:
+    label: Visit Number
+    role: Timing
+    core: Exp
+    data_type: Num
+    origin: Assigned
+    codelist: null
+    length: 8
+
+  VISIT:
+    label: Visit Name
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  VISITDY:
+    label: Planned Study Day of Visit
+    role: Timing
+    core: Perm
+    data_type: Num
+    origin: Derived
+    codelist: null
+    length: 8
+
+  TAETORD:
+    label: Planned Order of Element within Arm
+    role: Timing
+    core: Perm
+    data_type: Num
+    origin: Assigned
+    codelist: null
+    length: 8
+
+  EPOCH:
+    label: Epoch
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: EPOCH
+    length: 40
+
+  OEDTC:
+    label: Date/Time of Collection
+    role: Timing
+    core: Exp
+    data_type: Char
+    origin: CRF
+    codelist: ISO 8601 datetime or interval
+    length: 19
+
+  OEDY:
+    label: Study Day of Visit/Collection/Exam
+    role: Timing
+    core: Exp
+    data_type: Num
+    origin: Derived
+    codelist: null
+    length: 8
+
+  OETPT:
+    label: Planned Time Point Name
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  OETPTNUM:
+    label: Planned Time Point Number
+    role: Timing
+    core: Perm
+    data_type: Num
+    origin: Assigned
+    codelist: null
+    length: 8
+
+  OEELTM:
+    label: Planned Elapsed Time from Time Point Ref
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: ISO 8601 duration
+    length: 20
+
+  OETPTREF:
+    label: Time Point Reference
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  OERFTDTC:
+    label: Date/Time of Reference Time Point
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: ISO 8601 datetime or interval
+    length: 19
+

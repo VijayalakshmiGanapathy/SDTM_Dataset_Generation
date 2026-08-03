@@ -1,0 +1,149 @@
+
+
+
+
+
+SV:
+  STUDYID:
+    label: Study Identifier
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  DOMAIN:
+    label: Domain Abbreviation
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: SV
+    length: 2
+
+  USUBJID:
+    label: Unique Subject Identifier
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  VISITNUM:
+    label: Visit Number
+    role: Topic
+    core: Req
+    data_type: Num
+    origin: Assigned
+    codelist: null
+    length: 8
+
+  VISIT:
+    label: Visit Name
+    role: Synonym Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  SVPRESP:
+    label: Pre-specified
+    role: Variable Qualifier
+    core: Exp
+    data_type: Char
+    origin: Assigned
+    codelist: NY
+    length: 1
+
+  SVOCCUR:
+    label: Occurrence
+    role: Record Qualifier
+    core: Exp
+    data_type: Char
+    origin: Assigned
+    codelist: NY
+    length: 1
+
+  SVREASOC:
+    label: Reason for Occur Value
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  SVCNTMOD:
+    label: Contact Mode
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: CNTMODE
+    length: 40
+
+  SVEPCHGI:
+    label: Epi/Pandemic Related Change Indicator
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: NY
+    length: 1
+
+  VISITDY:
+    label: Planned Study Day of Visit
+    role: Timing
+    core: Perm
+    data_type: Num
+    origin: Assigned
+    codelist: null
+    length: 8
+
+  SVSTDTC:
+    label: Start Date/Time of Observation
+    role: Timing
+    core: Exp
+    data_type: Char
+    origin: Derived
+    codelist: ISO 8601 datetime or interval
+    length: 19
+
+  SVENDTC:
+    label: End Date/Time of Observation
+    role: Timing
+    core: Exp
+    data_type: Char
+    origin: Derived
+    codelist: ISO 8601 datetime or interval
+    length: 19
+
+  SVSTDY:
+    label: Study Day of Start of Observation
+    role: Timing
+    core: Perm
+    data_type: Num
+    origin: Derived
+    codelist: null
+    length: 8
+
+  SVENDY:
+    label: Study Day of End of Observation
+    role: Timing
+    core: Perm
+    data_type: Num
+    origin: Derived
+    codelist: null
+    length: 8
+
+  SVUPDES:
+    label: Description of Unplanned Visit
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200

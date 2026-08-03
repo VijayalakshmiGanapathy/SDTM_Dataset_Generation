@@ -1,0 +1,337 @@
+
+
+
+
+SU:
+  STUDYID:
+    label: Study Identifier
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  DOMAIN:
+    label: Domain Abbreviation
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: SU
+    length: 2
+
+  USUBJID:
+    label: Unique Subject Identifier
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  SUSEQ:
+    label: Sequence Number
+    role: Identifier
+    core: Req
+    data_type: Num
+    origin: Assigned
+    codelist: null
+    length: 8
+
+  SUGRPID:
+    label: Group ID
+    role: Identifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  SUSPID:
+    label: Sponsor-Defined Identifier
+    role: Identifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 200
+
+  SUTRT:
+    label: Reported Name of Substance
+    role: Topic
+    core: Req
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 200
+
+  SUMODIFY:
+    label: Modified Substance Name
+    role: Synonym Qualifier
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: null
+    length: 200
+
+  SUDECOD:
+    label: Standardized Substance Name
+    role: Synonym Qualifier
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: null
+    length: 200
+
+  SUCAT:
+    label: Category for Substance Use
+    role: Grouping Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  SUSCAT:
+    label: Subcategory for Substance Use
+    role: Grouping Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  SUPRESP:
+    label: SU Pre-Specified
+    role: Variable Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: NY
+    length: 1
+
+  SUOCCUR:
+    label: SU Occurrence
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: NY
+    length: 1
+
+  SUSTAT:
+    label: Completion Status
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: ND
+    length: 20
+
+  SUREASND:
+    label: Reason Substance Use Not Collected
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 200
+
+  SUCLAS:
+    label: Substance Use Class
+    role: Variable Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  SUCLASCD:
+    label: Substance Use Class Code
+    role: Variable Qualifier
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: null
+    length: 200
+
+  SUDOSE:
+    label: Substance Use Consumption
+    role: Record Qualifier
+    core: Perm
+    data_type: Num
+    origin: CRF
+    codelist: null
+    length: 8
+
+  SUDOSTXT:
+    label: Substance Use Consumption Text
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 200
+
+  SUDOSU:
+    label: Consumption Units
+    role: Variable Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: UNIT
+    length: 40
+
+  SUDOSFRM:
+    label: Dose Form
+    role: Variable Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: FRM
+    length: 40
+
+  SUDOSFRQ:
+    label: Use Frequency Per Interval
+    role: Variable Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: FREQ
+    length: 40
+
+  SUDOSTOT:
+    label: Total Daily Consumption
+    role: Record Qualifier
+    core: Perm
+    data_type: Num
+    origin: Derived
+    codelist: null
+    length: 8
+
+  SUROUTE:
+    label: Route of Administration
+    role: Variable Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: ROUTE
+    length: 40
+
+  TAETORD:
+    label: Planned Order of Element within Arm
+    role: Timing
+    core: Perm
+    data_type: Num
+    origin: Assigned
+    codelist: null
+    length: 8
+
+  EPOCH:
+    label: Epoch
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: EPOCH
+    length: 40
+
+  SUSTDTC:
+    label: Start Date/Time of Substance Use
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: ISO 8601 datetime or interval
+    length: 19
+
+  SUENDTC:
+    label: End Date/Time of Substance Use
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: ISO 8601 datetime or interval
+    length: 19
+
+  SUSTDY:
+    label: Study Day of Start of Substance Use
+    role: Timing
+    core: Perm
+    data_type: Num
+    origin: Derived
+    codelist: null
+    length: 8
+
+  SUENDY:
+    label: Study Day of End of Substance Use
+    role: Timing
+    core: Perm
+    data_type: Num
+    origin: Derived
+    codelist: null
+    length: 8
+
+  SUDUR:
+    label: Duration of Substance Use
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: ISO 8601 duration
+    length: 40
+
+  SUSTRF:
+    label: Start Relative to Reference Period
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: STENRF
+    length: 20
+
+  SUENRF:
+    label: End Relative to Reference Period
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: STENRF
+    length: 20
+
+  SUSTRTPT:
+    label: Start Relative to Reference Time Point
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: STENRF
+    length: 20
+
+  SUSTTPT:
+    label: Start Reference Time Point
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  SUENRTPT:
+    label: End Relative to Reference Time Point
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: STENRF
+    length: 20
+
+  SUENTPT:
+    label: End Reference Time Point
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200

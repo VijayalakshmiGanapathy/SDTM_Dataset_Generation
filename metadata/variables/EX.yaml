@@ -1,0 +1,338 @@
+
+
+
+
+
+EX:
+  STUDYID:
+    label: Study Identifier
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  DOMAIN:
+    label: Domain Abbreviation
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: EX
+    length: 2
+
+  USUBJID:
+    label: Unique Subject Identifier
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  EXSEQ:
+    label: Sequence Number
+    role: Identifier
+    core: Req
+    data_type: Num
+    origin: Assigned
+    codelist: null
+    length: 8
+
+  EXGRPID:
+    label: Group ID
+    role: Identifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  EXREFID:
+    label: Reference ID
+    role: Identifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  EXSPID:
+    label: Sponsor-Defined Identifier
+    role: Identifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 200
+
+  EXLNKID:
+    label: Link ID
+    role: Identifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  EXLNKGRP:
+    label: Link Group ID
+    role: Identifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  EXTRT:
+    label: Name of Treatment
+    role: Topic
+    core: Req
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 200
+
+  EXCAT:
+    label: Category of Treatment
+    role: Grouping Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  EXSCAT:
+    label: Subcategory of Treatment
+    role: Grouping Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  EXDOSE:
+    label: Dose
+    role: Record Qualifier
+    core: Exp
+    data_type: Num
+    origin: CRF
+    codelist: null
+    length: 8
+
+  EXDOSTXT:
+    label: Dose Description
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 200
+
+  EXDOSU:
+    label: Dose Units
+    role: Variable Qualifier
+    core: Exp
+    data_type: Char
+    origin: Assigned
+    codelist: UNIT
+    length: 40
+
+  EXDOSFRM:
+    label: Dose Form
+    role: Variable Qualifier
+    core: Exp
+    data_type: Char
+    origin: Assigned
+    codelist: FRM
+    length: 40
+
+  EXDOSFRQ:
+    label: Dosing Frequency per Interval
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: FREQ
+    length: 40
+
+  EXDOSRGM:
+    label: Intended Dose Regimen
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 200
+
+  EXROUTE:
+    label: Route of Administration
+    role: Variable Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: ROUTE
+    length: 40
+
+  EXLOT:
+    label: Lot Number
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 200
+
+  EXLOC:
+    label: Location of Dose Administration
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: LOC
+    length: 40
+
+  EXLAT:
+    label: Laterality
+    role: Variable Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: LAT
+    length: 40
+
+  EXDIR:
+    label: Directionality
+    role: Variable Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: DIR
+    length: 40
+
+  EXFAST:
+    label: Fasting Status
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: NY
+    length: 1
+
+  EXADJ:
+    label: Reason for Dose Adjustment
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 200
+
+  TAETORD:
+    label: Planned Order of Element within Arm
+    role: Timing
+    core: Perm
+    data_type: Num
+    origin: Assigned
+    codelist: null
+    length: 8
+
+  EPOCH:
+    label: Epoch
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: EPOCH
+    length: 40
+
+  EXSTDTC:
+    label: Start Date/Time of Treatment
+    role: Timing
+    core: Exp
+    data_type: Char
+    origin: Derived
+    codelist: ISO 8601 datetime or interval
+    length: 19
+
+  EXENDTC:
+    label: End Date/Time of Treatment
+    role: Timing
+    core: Exp
+    data_type: Char
+    origin: Derived
+    codelist: ISO 8601 datetime or interval
+    length: 19
+
+  EXSTDY:
+    label: Study Day of Start of Treatment
+    role: Timing
+    core: Perm
+    data_type: Num
+    origin: Derived
+    codelist: null
+    length: 8
+
+  EXENDY:
+    label: Study Day of End of Treatment
+    role: Timing
+    core: Perm
+    data_type: Num
+    origin: Derived
+    codelist: null
+    length: 8
+
+  EXDUR:
+    label: Duration of Treatment
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: ISO 8601 duration
+    length: 40
+
+  EXTPT:
+    label: Planned Time Point Name
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  EXTPTNUM:
+    label: Planned Time Point Number
+    role: Timing
+    core: Perm
+    data_type: Num
+    origin: Assigned
+    codelist: null
+    length: 8
+
+  EXELTM:
+    label: Planned Elapsed Time from Time Point Reference
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: ISO 8601 duration
+    length: 40
+
+  EXTPTREF:
+    label: Time Point Reference
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  EXRFTDTC:
+    label: Date/Time of Reference Time Point
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: ISO 8601 datetime or interval
+    length: 19

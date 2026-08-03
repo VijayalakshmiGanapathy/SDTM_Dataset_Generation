@@ -1,0 +1,409 @@
+
+
+
+
+PR:
+  STUDYID:
+    label: Study Identifier
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  DOMAIN:
+    label: Domain Abbreviation
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: PR
+    length: 2
+
+  USUBJID:
+    label: Unique Subject Identifier
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  PRSEQ:
+    label: Sequence Number
+    role: Identifier
+    core: Req
+    data_type: Num
+    origin: Assigned
+    codelist: null
+    length: 8
+
+  PRGRPID:
+    label: Group ID
+    role: Identifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  PRSPID:
+    label: Sponsor-Defined Identifier
+    role: Identifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 200
+
+  PRLNKID:
+    label: Link ID
+    role: Identifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  PRLNKGRP:
+    label: Link Group ID
+    role: Identifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  PRTRT:
+    label: Reported Name of Procedure
+    role: Topic
+    core: Req
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 200
+
+  PRDECOD:
+    label: Standardized Procedure Name
+    role: Synonym Qualifier
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: PROCEDUR
+    length: 200
+
+  PRCAT:
+    label: Category
+    role: Grouping Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  PRSCAT:
+    label: Subcategory
+    role: Grouping Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  PRPRESP:
+    label: Pre-specified
+    role: Variable Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: NY
+    length: 1
+
+  PROCCUR:
+    label: Occurrence
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: NY
+    length: 1
+
+  PRINDC:
+    label: Indication
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 200
+
+  PRDOSE:
+    label: Dose
+    role: Record Qualifier
+    core: Perm
+    data_type: Num
+    origin: CRF
+    codelist: null
+    length: 8
+
+  PRDOSTXT:
+    label: Dose Description
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 200
+
+  PRDOSU:
+    label: Dose Units
+    role: Variable Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: UNIT
+    length: 40
+
+  PRDOSFRM:
+    label: Dose Form
+    role: Variable Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: FRM
+    length: 40
+
+  PRDOSFRQ:
+    label: Dosing Frequency per Interval
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: FREQ
+    length: 40
+
+  PRDOSRGM:
+    label: Intended Dose Regimen
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 200
+
+  PRROUTE:
+    label: Route of Administration
+    role: Variable Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: ROUTE
+    length: 40
+
+  PRLOC:
+    label: Location of Procedure
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: LOC
+    length: 40
+
+  PRLAT:
+    label: Laterality
+    role: Variable Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: LAT
+    length: 40
+
+  PRDIR:
+    label: Directionality
+    role: Variable Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: DIR
+    length: 40
+
+  PRPORTOT:
+    label: Portion or Totality
+    role: Variable Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: PORTOT
+    length: 40
+
+  VISITNUM:
+    label: Visit Number
+    role: Timing
+    core: Perm
+    data_type: Num
+    origin: Assigned
+    codelist: null
+    length: 8
+
+  VISIT:
+    label: Visit Name
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  VISITDY:
+    label: Planned Study Day of Visit
+    role: Timing
+    core: Perm
+    data_type: Num
+    origin: Assigned
+    codelist: null
+    length: 8
+
+  TAETORD:
+    label: Planned Order of Element within Arm
+    role: Timing
+    core: Perm
+    data_type: Num
+    origin: Assigned
+    codelist: null
+    length: 8
+
+  EPOCH:
+    label: Epoch
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: EPOCH
+    length: 40
+
+  PRSTDTC:
+    label: Start Date/Time of Procedure
+    role: Timing
+    core: Exp
+    data_type: Char
+    origin: Derived
+    codelist: ISO 8601 datetime or interval
+    length: 19
+
+  PRENDTC:
+    label: End Date/Time of Procedure
+    role: Timing
+    core: Exp
+    data_type: Char
+    origin: Derived
+    codelist: ISO 8601 datetime or interval
+    length: 19
+
+  PRSTDY:
+    label: Study Day of Start of Procedure
+    role: Timing
+    core: Perm
+    data_type: Num
+    origin: Derived
+    codelist: null
+    length: 8
+
+  PRENDY:
+    label: Study Day of End of Procedure
+    role: Timing
+    core: Perm
+    data_type: Num
+    origin: Derived
+    codelist: null
+    length: 8
+
+  PRDUR:
+    label: Duration of Procedure
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: ISO 8601 duration
+    length: 40
+
+  PRTPT:
+    label: Planned Time Point Name
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  PRTPTNUM:
+    label: Planned Time Point Number
+    role: Timing
+    core: Perm
+    data_type: Num
+    origin: Assigned
+    codelist: null
+    length: 8
+
+  PRELTM:
+    label: Planned Elapsed Time from Time Point Ref
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: ISO 8601 duration
+    length: 40
+
+  PRTPTREF:
+    label: Time Point Reference
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  PRRFTDTC:
+    label: Date/Time of Reference Time Point
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: ISO 8601 datetime or interval
+    length: 19
+
+  PRSTRTPT:
+    label: Start Relative to Reference Time Point
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: STENRF
+    length: 20
+
+  PRSTTPT:
+    label: Start Reference Time Point
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  PRENRTPT:
+    label: End Relative to Reference Time Point
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: STENRF
+    length: 20
+
+  PRENTPT:
+    label: End Reference Time Point
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200

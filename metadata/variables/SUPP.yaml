@@ -1,0 +1,94 @@
+
+
+
+
+SUPP:
+  STUDYID:
+    label: Study Identifier
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 20
+
+  RDOMAIN:
+    label: Related Domain Abbreviation
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: DOMAIN
+    length: 2
+
+  USUBJID:
+    label: Unique Subject Identifier
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 40
+
+  IDVAR:
+    label: Identifying Variable
+    role: Identifier
+    core: Exp
+    data_type: Char
+    origin: Assigned
+    codelist: "*"
+    length: 8
+
+  IDVARVAL:
+    label: Identifying Variable Value
+    role: Identifier
+    core: Exp
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  QNAM:
+    label: Qualifier Variable Name
+    role: Topic
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: "*"
+    length: 8
+
+  QLABEL:
+    label: Qualifier Variable Label
+    role: Synonym Qualifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 40
+
+  QVAL:
+    label: Data Value
+    role: Result Qualifier
+    core: Req
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 200
+
+  QORIG:
+    label: Origin
+    role: Record Qualifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 40
+
+  QEVAL:
+    label: Evaluator
+    role: Record Qualifier
+    core: Exp
+    data_type: Char
+    origin: Assigned
+    codelist: EVAL
+    length: 40

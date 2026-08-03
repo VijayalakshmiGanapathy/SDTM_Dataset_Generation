@@ -1,0 +1,229 @@
+
+
+
+
+BE:
+  STUDYID:
+    label: Study Identifier
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  DOMAIN:
+    label: Domain Abbreviation
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: BE
+    length: 2
+
+  USUBJID:
+    label: Unique Subject Identifier
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  SPDEVID:
+    label: Sponsor Device Identifier
+    role: Identifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  BESEQ:
+    label: Sequence Number
+    role: Identifier
+    core: Req
+    data_type: Num
+    origin: Assigned
+    codelist: null
+    length: 8
+
+  BEGRPID:
+    label: Group ID
+    role: Identifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  BEREFID:
+    label: Reference ID
+    role: Identifier
+    core: Exp
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  BESPID:
+    label: Sponsor-Defined Identifier
+    role: Identifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 200
+
+  BETERM:
+    label: Reported Term for the Biospecimen Event
+    role: Topic
+    core: Req
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 200
+
+  BEMODIFY:
+    label: Modified Reported Term
+    role: Synonym Qualifier
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: null
+    length: 200
+
+  BEDECOD:
+    label: Dictionary-Derived Term
+    role: Synonym Qualifier
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: BEDECOD
+    length: 200
+
+  BECAT:
+    label: Category for Biospecimen Event
+    role: Grouping Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  BESCAT:
+    label: Subcategory for Biospecimen Event
+    role: Grouping Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  BELOC:
+    label: Anatomical Location of Event
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: LOC
+    length: 40
+
+  BEPARTY:
+    label: Accountable Party
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 200
+
+  BEPRTYID:
+    label: Identification of Accountable Party
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 200
+
+  VISITNUM:
+    label: Visit Number
+    role: Timing
+    core: Exp
+    data_type: Num
+    origin: Assigned
+    codelist: null
+    length: 8
+
+  VISIT:
+    label: Visit Name
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  VISITDY:
+    label: Planned Study Day of Visit
+    role: Timing
+    core: Perm
+    data_type: Num
+    origin: Assigned
+    codelist: null
+    length: 8
+
+  BEDTC:
+    label: Date/Time of Specimen Collection
+    role: Timing
+    core: Exp
+    data_type: Char
+    origin: CRF
+    codelist: ISO 8601 datetime or interval
+    length: 19
+
+  BESTDTC:
+    label: Start Date/Time of Biospecimen Event
+    role: Timing
+    core: Exp
+    data_type: Char
+    origin: Derived
+    codelist: ISO 8601 datetime or interval
+    length: 19
+
+  BEENDTC:
+    label: End Date/Time of Biospecimen Event
+    role: Timing
+    core: Exp
+    data_type: Char
+    origin: Derived
+    codelist: ISO 8601 datetime or interval
+    length: 19
+
+  BESTDY:
+    label: Study Day of Start of Biospecimen Event
+    role: Timing
+    core: Perm
+    data_type: Num
+    origin: Derived
+    codelist: null
+    length: 8
+
+  BEENDY:
+    label: Study Day of End of Biospecimen Event
+    role: Timing
+    core: Perm
+    data_type: Num
+    origin: Derived
+    codelist: null
+    length: 8
+
+  BEDUR:
+    label: Duration of Biospecimen Event
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: ISO 8601 duration
+    length: 40

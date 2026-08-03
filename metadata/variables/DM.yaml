@@ -1,0 +1,292 @@
+
+
+
+
+DM:
+  STUDYID:
+    label: Study Identifier
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  DOMAIN:
+    label: Domain Abbreviation
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 2
+
+  USUBJID:
+    label: Unique Subject Identifier
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  SUBJID:
+    label: Subject Identifier for the Study
+    role: Topic
+    core: Req
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 50
+
+  RFSTDTC:
+    label: Subject Reference Start Date/Time
+    role: Record Qualifier
+    core: Exp
+    data_type: Char
+    origin: Derived
+    codelist: null
+    length: 19
+
+  RFENDTC:
+    label: Subject Reference End Date/Time
+    role: Record Qualifier
+    core: Exp
+    data_type: Char
+    origin: Derived
+    codelist: null
+    length: 19
+
+  RFXSTDTC:
+    label: Date/Time of First Study Treatment
+    role: Record Qualifier
+    core: Exp
+    data_type: Char
+    origin: Derived
+    codelist: null
+    length: 19
+
+  RFXENDTC:
+    label: Date/Time of Last Study Treatment
+    role: Record Qualifier
+    core: Exp
+    data_type: Char
+    origin: Derived
+    codelist: null
+    length: 19
+
+  RFCSTDTC:
+    label: Date/Time of First Challenge Agent Administration
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: null
+    length: 19
+
+  RFCENDTC:
+    label: Date/Time of Last Challenge Agent Administration
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: null
+    length: 19
+
+  RFICDTC:
+    label: Date/Time of Informed Consent
+    role: Record Qualifier
+    core: Exp
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 19
+
+  RFPENDTC:
+    label: Date/Time of End of Participation
+    role: Record Qualifier
+    core: Exp
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 19
+
+  DTHDTC:
+    label: Date/Time of Death
+    role: Record Qualifier
+    core: Exp
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 19
+
+  DTHFL:
+    label: Subject Death Flag
+    role: Record Qualifier
+    core: Exp
+    data_type: Char
+    origin: Derived
+    codelist: NY
+    length: 1
+
+  SITEID:
+    label: Study Site Identifier
+    role: Record Qualifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 20
+
+  INVID:
+    label: Investigator Identifier
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 20
+
+  INVNAM:
+    label: Investigator Name
+    role: Synonym Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  BRTHDTC:
+    label: Date/Time of Birth
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 19
+
+  AGE:
+    label: Age
+    role: Record Qualifier
+    core: Exp
+    data_type: Num
+    origin: Derived
+    codelist: null
+    length: 8
+
+  AGEU:
+    label: Age Units
+    role: Variable Qualifier
+    core: Exp
+    data_type: Char
+    origin: Derived
+    codelist: AGEU
+    length: 8
+
+  SEX:
+    label: Sex
+    role: Record Qualifier
+    core: Req
+    data_type: Char
+    origin: CRF
+    codelist: SEX
+    length: 8
+
+  RACE:
+    label: Race
+    role: Record Qualifier
+    core: Exp
+    data_type: Char
+    origin: CRF
+    codelist: RACE
+    length: 200
+
+  ETHNIC:
+    label: Ethnicity
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: ETHNIC
+    length: 200
+
+  ARMCD:
+    label: Planned Arm Code
+    role: Record Qualifier
+    core: Exp
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 20
+
+  ARM:
+    label: Description of Planned Arm
+    role: Synonym Qualifier
+    core: Exp
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  ACTARMCD:
+    label: Actual Arm Code
+    role: Record Qualifier
+    core: Exp
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 20
+
+  ACTARM:
+    label: Description of Actual Arm
+    role: Synonym Qualifier
+    core: Exp
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  ARMNRS:
+    label: Reason Arm and/or Actual Arm is Null
+    role: Record Qualifier
+    core: Exp
+    data_type: Char
+    origin: Assigned
+    codelist: ARMNURLS
+    length: 200
+
+  ACTARMUD:
+    label: Description of Unplanned Actual Arm
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  COUNTRY:
+    label: Country
+    role: Record Qualifier
+    core: Req
+    data_type: Char
+    origin: CRF
+    codelist: COUNTRY
+    length: 3
+
+  DMDTC:
+    label: Date/Time of Collection
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 19
+
+  DMDY:
+    label: Study Day of Collection
+    role: Timing
+    core: Perm
+    data_type: Num
+    origin: Derived
+    codelist: null
+    length: 8

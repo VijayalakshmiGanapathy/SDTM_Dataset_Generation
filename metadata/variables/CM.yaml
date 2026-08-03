@@ -1,0 +1,374 @@
+
+
+
+
+
+CM:
+  STUDYID:
+    label: Study Identifier
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  DOMAIN:
+    label: Domain Abbreviation
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: CM
+    length: 2
+
+  USUBJID:
+    label: Unique Subject Identifier
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  CMSEQ:
+    label: Sequence Number
+    role: Identifier
+    core: Req
+    data_type: Num
+    origin: Assigned
+    codelist: null
+    length: 8
+
+  CMGRPID:
+    label: Group ID
+    role: Identifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  CMSPID:
+    label: Sponsor-Defined Identifier
+    role: Identifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 200
+
+  CMTRT:
+    label: Reported Name of Drug, Med, or Therapy
+    role: Topic
+    core: Req
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 200
+
+  CMMODIFY:
+    label: Modified Reported Name
+    role: Synonym Qualifier
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: null
+    length: 200
+
+  CMDECOD:
+    label: Standardized Medication Name
+    role: Synonym Qualifier
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: null
+    length: 200
+
+  CMCAT:
+    label: Category for Medication
+    role: Grouping Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  CMSCAT:
+    label: Subcategory for Medication
+    role: Grouping Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  CMPRESP:
+    label: CM Pre-specified
+    role: Variable Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: NY
+    length: 1
+
+  CMOCCUR:
+    label: CM Occurrence
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: NY
+    length: 1
+
+  CMSTAT:
+    label: Completion Status
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: ND
+    length: 20
+
+  CMREASND:
+    label: Reason Medication Not Collected
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 200
+
+  CMINDC:
+    label: Indication
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 200
+
+  CMCLAS:
+    label: Medication Class
+    role: Variable Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  CMCLASCD:
+    label: Medication Class Code
+    role: Variable Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  CMDOSE:
+    label: Dose per Administration
+    role: Record Qualifier
+    core: Perm
+    data_type: Num
+    origin: CRF
+    codelist: null
+    length: 8
+
+  CMDOSTXT:
+    label: Dose Description
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 200
+
+  CMDOSU:
+    label: Dose Units
+    role: Variable Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: UNIT
+    length: 40
+
+  CMDOSFRM:
+    label: Dose Form
+    role: Variable Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: FRM
+    length: 40
+
+  CMDOSFRQ:
+    label: Dosing Frequency per Interval
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: FREQ
+    length: 40
+
+  CMDOSTOT:
+    label: Total Daily Dose
+    role: Record Qualifier
+    core: Perm
+    data_type: Num
+    origin: Derived
+    codelist: null
+    length: 8
+
+  CMDOSRGM:
+    label: Intended Dose Regimen
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 200
+
+  CMROUTE:
+    label: Route of Administration
+    role: Variable Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: ROUTE
+    length: 40
+
+  CMADJ:
+    label: Reason for Dose Adjustment
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 200
+
+  CMRSDISC:
+    label: Reason the Intervention Was Discontinued
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 200
+
+  TAETORD:
+    label: Planned Order of Element within Arm
+    role: Timing
+    core: Perm
+    data_type: Num
+    origin: Assigned
+    codelist: null
+    length: 8
+
+  EPOCH:
+    label: Epoch
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: EPOCH
+    length: 40
+
+  CMSTDTC:
+    label: Start Date/Time of Medication
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: ISO 8601 datetime or interval
+    length: 19
+
+  CMENDTC:
+    label: End Date/Time of Medication
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: ISO 8601 datetime or interval
+    length: 19
+
+  CMSTDY:
+    label: Study Day of Start of Medication
+    role: Timing
+    core: Perm
+    data_type: Num
+    origin: Derived
+    codelist: null
+    length: 8
+
+  CMENDY:
+    label: Study Day of End of Medication
+    role: Timing
+    core: Perm
+    data_type: Num
+    origin: Derived
+    codelist: null
+    length: 8
+
+  CMDUR:
+    label: Duration
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: ISO 8601 duration
+    length: 40
+  
+  CMSTRF:
+    label: Start Relative to Reference Period
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: STENRF
+    length: 20
+
+  CMENRF:
+    label: End Relative to Reference Period
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: STENRF
+    length: 20
+
+  CMSTRTPT:
+    label: Start Relative to Reference Time Point
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: STENRF
+    length: 20
+
+  CMSTTPT:
+    label: Start Reference Time Point
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  CMENRTPT:
+    label: End Relative to Reference Time Point
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: STENRF
+    length: 20
+
+  CMENPT:
+    label: End Reference Time Point
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200

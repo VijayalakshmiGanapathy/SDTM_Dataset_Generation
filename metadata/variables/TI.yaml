@@ -1,0 +1,76 @@
+
+
+
+
+TI:
+  STUDYID:
+    label: Study Identifier
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 20
+
+  DOMAIN:
+    label: Domain Abbreviation
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: TI
+    length: 2
+
+  IETESTCD:
+    label: Incl/Excl Criterion Short Name
+    role: Topic
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: "*"
+    length: 8
+
+  IETEST:
+    label: Inclusion/Exclusion Criterion
+    role: Synonym Qualifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: "*"
+    length: 200
+
+  IECAT:
+    label: Inclusion/Exclusion Category
+    role: Grouping Qualifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: IECAT
+    length: 40
+
+  IESCAT:
+    label: Inclusion/Exclusion Subcategory
+    role: Grouping Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: "*"
+    length: 40
+
+  TIRL:
+    label: Inclusion/Exclusion Criterion Rule
+    role: Rule
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  TIVERS:
+    label: Protocol Criteria Versions
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 40

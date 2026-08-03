@@ -1,0 +1,31 @@
+# Rule: SD0002
+# NULL value in a variable marked as Required.
+# Required variables (where Core attribute is 'Req') cannot be NULL for any records.
+
+# --- Rule Identity ---
+# Primary key used by all framework components for path resolution and reporting.
+rule_id: SD0002
+description: "NULL value in variable marked as Required"
+
+# --- Domain Scope ---
+# ALL: RuleAnalyzer resolves the domain list at runtime from domain_metadata.yaml.
+# To restrict to specific domains, replace ALL with an explicit list:
+#   domain_scope:
+#     - AE
+#     - CM
+domain_scope: ALL
+
+# --- Variable Filter ---
+# Declarative strategy used by VariableMapper to resolve applicable variables
+# from variable_metadata.yaml. No variable names are hardcoded here.
+#
+# Supported filter types:
+#   core: Req   — selects all variables where required: true
+#   names: [...] — selects variables by explicit name (for future rules)
+variable_filter:
+  core: Req
+
+# --- SHACL Shapes File ---
+# Filename of the SHACL shapes graph that encodes this rule's constraints.
+# Resolved to an absolute path at runtime by config/settings.py.
+shacl_file: "SD0002 1.ttl"

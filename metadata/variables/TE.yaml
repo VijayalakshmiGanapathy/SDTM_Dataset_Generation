@@ -1,0 +1,67 @@
+
+
+
+
+TE:
+  STUDYID:
+    label: Study Identifier
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 20
+
+  DOMAIN:
+    label: Domain Abbreviation
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: TE
+    length: 2
+
+  ETCD:
+    label: Element Code
+    role: Topic
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: "*"
+    length: 8
+
+  ELEMENT:
+    label: Description of Element
+    role: Synonym Qualifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: "*"
+    length: 200
+
+  TESTRL:
+    label: Rule for Start of Element
+    role: Rule
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  TEENRL:
+    label: Rule for End of Element
+    role: Rule
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  TEDUR:
+    label: Planned Duration of Element
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: ISO 8601 duration
+    length: 20
