@@ -3,20 +3,29 @@ RuleAnalyzer for the SDTM Test Dataset Generation Framework.
 
 Purpose:
     Orchestrates the metadata processing pipeline for one FDA Validator rule
-    and one SDTM domain. Delegates every concern to a dedicated collaborator
-    and contains no business logic of its own.
+    and one SDTM domain.  Produces a DomainModel whose:
+
+        variables      — FULL ordered set of every variable in the domain
+                          (drives DatasetGenerator / RecordBuilder).
+        rule_variables — FILTERED subset matching the rule's variable_filter
+                          (reserved for RuleMutator and coverage reporting).
+
+    The rule filter identifies which variables are rule *targets*; it does
+    NOT control which columns appear in the generated dataset.
 
 Workflow:
     1. RuleLoader       → reads rule YAML            → RuleConfig
-    2. MetadataProvider → loads domain variable list → list[str]
-    3. MetadataProvider → loads variable metadata    → list[SDTMVariable]
-    4. VariableFilter   → applies variable_filter    → list[SDTMVariable]
-    5. Returns DomainModel(domain, variables)
+    2. MetadataProvider → loads all domain variables  → list[SDTMVariable]
+    3. VariableFilter   → applies variable_filter     → list[SDTMVariable]
+    4. Returns DomainModel(domain,
+                           variables=all_variables,
+                           rule_variables=filtered)
 
 Assumptions:
     - domain_scope: ALL resolves to all domains in domain_metadata.yaml.
     - Variables absent from the per-domain YAML are skipped with a warning.
-    - Domains that yield no variables after filtering are skipped with a warning.
+    - Domains that yield no variables at all are skipped with a warning.
+    - An empty rule_variables list is allowed (warns but does not raise).
 
 Expected Input:  rule_id (str), domain (str).
 Expected Output: DomainModel instance.
@@ -36,9 +45,9 @@ from utils.logger import info, warning
 class RuleAnalyzer:
     """Orchestrates rule loading, metadata retrieval, and variable filtering.
 
-    Produces a DomainModel for a given rule/domain combination. Contains no
-    knowledge of specific rules, domains, or filter criteria — all behaviour
-    is driven by the rule YAML configuration.
+    Produces a DomainModel for a given rule/domain combination.  The model
+    always contains the complete domain variable list; the rule filter result
+    is stored separately in rule_variables for downstream mutation/reporting.
 
     Args:
         provider:        MetadataProvider instance. Defaults to YamlMetadataProvider.
@@ -63,16 +72,20 @@ class RuleAnalyzer:
     def analyze(self, rule_id: str, domain: str) -> DomainModel:
         """Analyze one rule/domain combination and return a DomainModel.
 
+        The returned model always contains every variable defined in the
+        domain metadata (variables).  The rule_variables field holds only
+        the subset that matches the rule's variable_filter.
+
         Args:
             rule_id: FDA Validator rule identifier (e.g. 'SD0002').
             domain:  SDTM domain name (e.g. 'DM').
 
         Returns:
-            DomainModel containing the domain name and its filtered variables.
+            DomainModel with variables=full set, rule_variables=filtered set.
 
         Raises:
-            RuleAnalysisError: If the domain is out of scope, or no variables
-                               remain after filtering.
+            RuleAnalysisError: If the domain is out of scope or has no
+                               variables at all in the metadata.
         """
         rule_config = self._load_rule(rule_id)
         domain_upper = domain.upper()
@@ -80,29 +93,42 @@ class RuleAnalyzer:
         self._assert_domain_in_scope(rule_config, domain_upper)
 
         all_variables = self._load_variables(domain_upper)
+        if not all_variables:
+            raise RuleAnalysisError(
+                f"Domain '{domain_upper}' has no variables in metadata."
+            )
         info(f"Domain loaded: {domain_upper} | Variables found: {len(all_variables)}")
 
-        filtered = self._variable_filter.apply(rule_config.variable_filter, all_variables)
-        info(f"Variables selected: {len(filtered)} | Filter: {rule_config.variable_filter}")
-
-        if not filtered:
-            raise RuleAnalysisError(
+        rule_vars = self._variable_filter.apply(
+            rule_config.variable_filter, all_variables
+        )
+        info(
+            f"Rule targets: {len(rule_vars)} variable(s) matched filter "
+            f"{rule_config.variable_filter} for {rule_id}/{domain_upper}"
+        )
+        if not rule_vars:
+            warning(
                 f"No variables matched filter {rule_config.variable_filter} "
                 f"for domain '{domain_upper}' under rule '{rule_id}'."
             )
 
-        model = DomainModel(domain=domain_upper, variables=tuple(filtered))
+        model = DomainModel(
+            domain=domain_upper,
+            variables=tuple(all_variables),
+            rule_variables=tuple(rule_vars),
+        )
         info(
-            f"Filtering completed: {rule_id} / {domain_upper} → "
-            f"{model.variable_count} variable(s): {model.variable_names}"
+            f"DomainModel built: {rule_id}/{domain_upper} — "
+            f"{model.variable_count} total variable(s), "
+            f"{len(rule_vars)} rule target(s): {model.rule_variable_names}"
         )
         return model
 
     def analyze_all(self, rule_id: str) -> list[DomainModel]:
         """Analyze all domains in scope for a rule.
 
-        Domains whose variable file is missing or that yield no filtered
-        variables are skipped with a warning rather than raising.
+        Domains whose variable file is missing or that have no variables
+        are skipped with a warning rather than raising.
 
         Args:
             rule_id: FDA Validator rule identifier (e.g. 'SD0002').

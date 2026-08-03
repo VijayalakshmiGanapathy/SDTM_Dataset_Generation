@@ -18,7 +18,7 @@ Expected Input:  Plain string messages.
 Expected Output: Formatted log lines to console and rotating log file.
 
 Format:
-    RUN-YYYYMMDD-HHMMSS-XXXX | LEVEL   | Message
+    2026-07-29 16:05:21.145 | INFO | RUN-20260729-160521-11ED | dataset_generation.value_factory | Message
 """
 
 import logging
@@ -50,8 +50,21 @@ RUN_ID: str = "RUN-{dt}-{rand}".format(
 # Log format
 # ---------------------------------------------------------------------------
 
-_LOG_FORMAT = f"{RUN_ID} | %(levelname)-7s | %(message)s"
-_FORMATTER = logging.Formatter(_LOG_FORMAT)
+_LOG_FORMAT = "%(asctime)s | %(levelname)-7s | {run_id} | %(name)s | %(message)s".format(
+    run_id=RUN_ID
+)
+
+
+class _MsFormatter(logging.Formatter):
+    """Formatter that renders asctime as YYYY-MM-DD HH:MM:SS.mmm (local time)."""
+
+    def formatTime(self, record: logging.LogRecord, datefmt: str | None = None) -> str:  # noqa: N802
+        ct = self.converter(record.created)
+        base = datetime(*ct[:6]).strftime("%Y-%m-%d %H:%M:%S")
+        return f"{base}.{int(record.msecs):03d}"
+
+
+_FORMATTER = _MsFormatter(_LOG_FORMAT)
 
 # ---------------------------------------------------------------------------
 # Internal singleton initialisation

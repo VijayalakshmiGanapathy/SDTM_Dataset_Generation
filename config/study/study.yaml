@@ -1,0 +1,401 @@
+# =============================================================================
+# study.yaml
+# SDTM Study Configuration — Shared across all SDTM domains
+#
+# Purpose:
+#   Defines all study-level parameters used by the ValueFactory to generate
+#   valid SDTM datasets for any domain. This file is the single source of
+#   truth for study context — no domain-specific or rule-specific values
+#   belong here.
+#
+# Usage:
+#   ValueFactory reads this file alongside metadata/variables/<DOMAIN>.yaml
+#   to produce valid SDTM records for any domain without code changes.
+#
+# Scope:
+#   Shared by all SDTM domains (DM, AE, CM, LB, VS, EX, DS, TA, TE, TV, ...)
+#   Shared by all FDA Validator rules (SD0002, SD0003, ...)
+#
+# What belongs here:    Study identity, subjects, sites, arms, visits, dates,
+#                       demographics, controlled terminology defaults, output.
+# What does NOT belong: Domain logic, rule logic, invalid data, Python code.
+# =============================================================================
+
+
+# =============================================================================
+# 1. STUDY INFORMATION
+# =============================================================================
+study:
+
+  study_id: CDISC001
+  study_name: A Phase III Study of XYZ-001 in Adult Patients with Condition ABC
+  sponsor: CDISC Pharma Inc.
+  therapeutic_area: Oncology
+  phase: "3"                                # Quoted to preserve as string
+  indication: Metastatic Colorectal Cancer
+
+
+# =============================================================================
+# 2. SUBJECTS
+# =============================================================================
+subjects:
+
+  total: 10
+
+  subject_id:
+
+    prefix: ""
+
+    start: 1
+
+    width: 4
+  # Resulting USUBJID pattern: CDISC001-001, CDISC001-002, ..., CDISC001-030
+  # Resulting SUBJID pattern:  001, 002, ..., 030
+
+
+# =============================================================================
+# 3. SITES
+# =============================================================================
+
+sites:
+  total: 3
+  entries:
+    - site_id: "001"
+      site_name: General Hospital — New York
+    - site_id: "002"
+      site_name: City Medical Center — London
+    - site_id: "003"
+      site_name: University Clinic — Berlin
+
+
+# =============================================================================
+# 4. COUNTRIES
+# =============================================================================
+
+# ISO 3166-1 alpha-3 country codes (SDTMIG COUNTRY codelist)
+countries:
+  - USA
+  - GBR
+  - DEU
+
+
+# =============================================================================
+# 5. INVESTIGATORS
+# =============================================================================
+
+investigators:
+  - inv_id: INV001
+    inv_name: Dr. Jane Smith
+  - inv_id: INV002
+    inv_name: Dr. John Doe
+  - inv_id: INV003
+    inv_name: Dr. Anna Müller
+
+
+# =============================================================================
+# 6. TREATMENT ARMS
+# =============================================================================
+
+arms:
+  planned:
+    - arm_code: A
+      arm: XYZ-001 100mg
+    - arm_code: B
+      arm: XYZ-001 200mg
+    - arm_code: P
+      arm: Placebo
+
+  actual:
+    # Actual arms mirror planned arms in this study.
+    # Add SCRNFAIL or NOTASSGN entries here if the study requires them.
+    - arm_code: A
+      arm: XYZ-001 100mg
+    - arm_code: B
+      arm: XYZ-001 200mg
+    - arm_code: P
+      arm: Placebo
+    - arm_code: SCRNFAIL
+      arm: Screen Failure
+    - arm_code: NOTASSGN
+      arm: Not Assigned
+
+  # ARMNRS codelist values used when ARMCD/ACTARMCD is null
+  arm_null_reasons:
+    - SCRNFAIL                              # Subject failed screening
+    - NOTASSGN                              # Subject not assigned to treatment
+
+  allocation:
+
+    strategy: balanced
+
+# =============================================================================
+# 7. VISITS
+# =============================================================================
+
+visits:
+  schedule:
+    interval_days: 7
+    generate_unscheduled: true
+
+  entries:
+    - visit_num: 1
+      visit: Screening
+      visit_day: -14
+      epoch: Screening
+
+    - visit_num: 2
+      visit: Baseline
+      visit_day: 1
+      epoch: Treatment
+
+    - visit_num: 3
+      visit: Week 1
+      visit_day: 8
+      epoch: Treatment
+
+    - visit_num: 4
+      visit: Week 2
+      visit_day: 15
+      epoch: Treatment
+
+    - visit_num: 5
+      visit: Week 4
+      visit_day: 29
+      epoch: Treatment
+
+    - visit_num: 6
+      visit: Week 8
+      visit_day: 57
+      epoch: Treatment
+
+    - visit_num: 7
+      visit: Follow-up
+      visit_day: 85
+      epoch: Follow-up
+
+    - visit_num: 99
+      visit: Unscheduled
+      visit_day: null  # No planned day for unscheduled visits
+      epoch: null
+
+
+# =============================================================================
+# 8. EPOCHS
+# =============================================================================
+
+epochs:
+  - Screening
+  - Treatment
+  - Follow-up
+
+
+# =============================================================================
+# 9. STUDY DATES
+# =============================================================================
+
+study_dates:
+  study_start: "2023-01-15"                # First subject first visit (ISO 8601)
+  study_end: "2024-06-30"                  # Last subject last visit (ISO 8601)
+
+  # Reference period used to derive RFSTDTC / RFENDTC for each subject.
+  # Actual per-subject dates are generated within this window.
+  reference_start: "2023-01-15"
+  reference_end: "2024-03-31"
+
+  # Informed consent window — RFICDTC generated within this range
+  consent_start: "2022-12-01"
+  consent_end: "2023-01-14"
+
+  # End of participation window — RFPENDTC generated within this range
+  participation_end_start: "2024-04-01"
+  participation_end_end: "2024-06-30"
+
+
+# =============================================================================
+# 10. DEMOGRAPHICS
+# =============================================================================
+
+demographics:
+  age:
+    min: 18
+    max: 75
+    unit: YEARS                             # AGEU codelist value
+
+  sex:
+    # SDTM SEX codelist — proportions must sum to 1.0
+    distribution:
+      M: 0.50
+      F: 0.50
+
+  race:
+    # SDTM RACE codelist — proportions must sum to 1.0
+    distribution:
+      WHITE: 0.60
+      BLACK OR AFRICAN AMERICAN: 0.20
+      ASIAN: 0.15
+      AMERICAN INDIAN OR ALASKA NATIVE: 0.03
+      NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER: 0.02
+
+  ethnicity:
+    # SDTM ETHNIC codelist — proportions must sum to 1.0
+    distribution:
+      NOT HISPANIC OR LATINO: 0.80
+      HISPANIC OR LATINO: 0.20
+
+
+# =============================================================================
+# 11. STUDY EVENTS
+# =============================================================================
+# Event rates used by ValueFactory and DatasetGenerator to simulate
+# realistic subject disposition across all SDTM domains.
+
+study_events:
+  screen_failure_rate: 0.10               # Proportion of subjects who fail screening
+  withdrawal_rate: 0.05                   # Proportion who withdraw after randomization
+  death_rate: 0.02                        # Proportion who die during the study
+  protocol_deviation_rate: 0.03          # Proportion with a protocol deviation
+
+
+# =============================================================================
+# 12. DATE GENERATION
+# =============================================================================
+# Date range bounds only. Format and timezone settings live in `generation`.
+
+date_generation:
+  earliest_date: "2022-12-01"              # Absolute lower bound for any generated date
+  latest_date: "2024-06-30"               # Absolute upper bound for any generated date
+
+
+# =============================================================================
+# 13. RANDOMIZATION
+# =============================================================================
+
+randomization:
+  # Strategy controls how subjects are assigned to arms.
+  # balanced: equal distribution across arms
+  # weighted: use arm_weights below
+  strategy: balanced
+  arm_weights:                             # Used only when strategy: weighted
+    A: 0.40
+    B: 0.40
+    P: 0.20
+
+
+# =============================================================================
+# 14. GENERATION
+# =============================================================================
+# Runtime settings consumed by DatasetGenerator. Single source of truth for
+# all output formatting, seeding, and locale — no hardcoding in code.
+
+generation:
+  record_count: 10                         # Default number of records per dataset
+  random_seed: 42                          # Fixed seed for reproducible generation
+  locale: en_US                            # Locale for Faker and locale-sensitive values
+  timezone: UTC                            # Timezone for all datetime generation
+  date_format: "%Y-%m-%d"                  # ISO 8601 date (SDTMIG standard)
+  datetime_format: "%Y-%m-%dT%H:%M:%S"    # ISO 8601 datetime (SDTMIG standard)
+  csv_delimiter: ","
+  encoding: utf-8
+  null_representation: ""                  # How null/missing values are written to CSV
+
+
+# =============================================================================
+# 15. DEFAULT CONTROLLED TERMINOLOGY
+# =============================================================================
+# Default values drawn from CDISC Controlled Terminology for SDTMIG v3.4.
+# The ValueFactory uses these lists to generate valid coded values.
+
+controlled_terminology:
+
+  SEX:
+    - M
+    - F
+    - U
+    - UNDIFFERENTIATED
+
+  RACE:
+    - WHITE
+    - BLACK OR AFRICAN AMERICAN
+    - ASIAN
+    - AMERICAN INDIAN OR ALASKA NATIVE
+    - NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER
+    - MULTIPLE
+    - UNKNOWN
+    - NOT REPORTED
+
+  ETHNIC:
+    - HISPANIC OR LATINO
+    - NOT HISPANIC OR LATINO
+    - NOT REPORTED
+    - UNKNOWN
+
+  COUNTRY:
+    - USA
+    - GBR
+    - DEU
+    - FRA
+    - JPN
+    - CAN
+    - AUS
+
+  AGEU:
+    - YEARS
+    - MONTHS
+    - WEEKS
+    - DAYS
+    - HOURS
+
+  NY:
+    - "Y"
+    - "N"
+
+  ND:
+    - NOT DONE
+
+  ARMNRS:
+    - SCRNFAIL
+    - NOTASSGN
+
+  EPOCH:
+    - Screening
+    - Treatment
+    - Follow-up
+
+  STENRF:
+    - BEFORE
+    - DURING
+    - AFTER
+    - COINCIDENT
+    - U
+
+  ROUTE:
+    - ORAL
+    - INTRAVENOUS
+    - SUBCUTANEOUS
+    - INTRAMUSCULAR
+    - TOPICAL
+
+  FRM:
+    - TABLET
+    - CAPSULE
+    - SOLUTION
+    - INJECTION
+    - CREAM
+
+  FREQ:
+    - QD
+    - BID
+    - TID
+    - QID
+    - QW
+    - Q2W
+    - ONCE
+
+  UNIT:
+    - mg
+    - mg/kg
+    - mg/m2
+    - mL
+    - IU
+
+

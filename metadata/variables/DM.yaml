@@ -252,7 +252,7 @@ DM:
     core: Exp
     data_type: Char
     origin: Assigned
-    codelist: ARMNURLS
+    codelist: ARMNRS
     length: 200
 
   ACTARMUD:
