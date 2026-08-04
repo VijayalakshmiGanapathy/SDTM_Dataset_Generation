@@ -16,7 +16,7 @@ Covers:
 import pytest
 from unittest.mock import patch
 
-from dataset_generation.value_factory import ValueFactory
+from dataset_generation.value_factory import ValueFactory, _ISO8601_CODELIST
 from tests.conftest import make_variable
 from utils.exceptions import DatasetGenerationError
 
@@ -60,12 +60,23 @@ class TestNumberRouting:
 
 class TestDateRouting:
     def test_dtc_length_19_routes_to_datetime(self, factory, study_config):
-        result = factory.generate_value(make_variable("RFSTDTC", length=19), study_config, "DM", 1)
+        result = factory.generate_value(
+            make_variable("RFSTDTC", length=19, codelist=_ISO8601_CODELIST),
+            study_config,
+            "DM",
+            1,
+        )
         assert "T" in result
 
     def test_dtc_length_10_routes_to_date(self, factory, study_config):
         from datetime import date
-        result = factory.generate_value(make_variable("RFSTDTC", length=10), study_config, "DM", 1)
+
+        result = factory.generate_value(
+            make_variable("RFSTDTC", length=10, codelist=_ISO8601_CODELIST),
+            study_config,
+            "DM",
+            1,
+        )
         assert "T" not in result
         date.fromisoformat(result)
 

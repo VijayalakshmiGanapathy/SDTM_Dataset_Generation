@@ -70,3 +70,17 @@ class TestReproducibility:
     def test_same_subject_num_same_result_country(self, gen, study_config):
         v = make_variable("COUNTRY", codelist="COUNTRY")
         assert gen.generate(v, study_config, "DM", 3) == gen.generate(v, study_config, "DM", 3)
+
+
+class TestTerminologyProvider:
+    def test_provider_resolves_codelist_values(self, study_config):
+        from dataset_generation.generators.codelist_generator import TerminologyProvider
+
+        provider = TerminologyProvider(study_config)
+        assert provider.resolve("SEX") == ["M", "F", "U", "UNDIFFERENTIATED"]
+
+    def test_provider_resolves_repo_terminology(self, study_config):
+        from dataset_generation.generators.codelist_generator import TerminologyProvider
+
+        provider = TerminologyProvider(study_config)
+        assert provider.resolve("MEDDRA") == ["MEDDRA-TERM-1", "MEDDRA-TERM-2", "MEDDRA-TERM-3"]

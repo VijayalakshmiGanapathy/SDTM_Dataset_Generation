@@ -134,9 +134,24 @@ Definition of Done
   - Files Modified: dataset_generation/generators/date_generator.py, Implementation_Backlog.md
   - Summary: DateGenerator now resolves variable-specific study-date windows from configuration for reference, consent, and participation-end dates, and falls back to the generic date_generation window when no specific window is configured.
   - Verification: python -m pytest tests/dataset_generation/generators/test_date_generator.py tests/dataset_generation/generators/test_datetime_generator.py -q
-* IMP-4005 DateTimeGenerator 🔄
-* IMP-4006 CodelistGenerator 🔄 (use TerminologyProvider)
-* IMP-4007 ValueFactory 🔄 (fully metadata-driven)
+* IMP-4005 DateTimeGenerator ✅
+  - Status: Completed
+  - Completed On: 2026-08-04
+  - Files Modified: dataset_generation/generators/datetime_generator.py, tests/dataset_generation/generators/test_datetime_generator.py, Implementation_Backlog.md
+  - Summary: DateTimeGenerator now validates configuration-driven datetime format values and preserves the existing metadata-driven date-window behavior while generating valid ISO 8601 datetimes.
+  - Verification: python -m pytest tests/dataset_generation/generators/test_datetime_generator.py -q
+* IMP-4006 CodelistGenerator ✅
+  - Status: Completed
+  - Completed On: 2026-08-04
+  - Files Modified: dataset_generation/generators/codelist_generator.py, tests/dataset_generation/generators/test_codelist_generator.py, Implementation_Backlog.md
+  - Summary: CodelistGenerator now resolves controlled terminology values through a lightweight TerminologyProvider abstraction while preserving configuration-driven weighting and existing generator behavior.
+  - Verification: python -m pytest tests/dataset_generation/generators/test_codelist_generator.py -q
+* IMP-4007 ValueFactory ✅
+  - Status: Completed
+  - Completed On: 2026-08-04
+  - Files Modified: dataset_generation/value_factory.py, tests/dataset_generation/test_value_factory.py, Implementation_Backlog.md
+  - Summary: ValueFactory now routes ISO 8601 date and datetime variables based on metadata-driven predicates so date-only variables reach DateGenerator and datetime variables reach DateTimeGenerator.
+  - Verification: python -m pytest tests/dataset_generation/test_value_factory.py -q
 
 ---
 
@@ -156,6 +171,11 @@ Definition of Done
 
 * IMP-4020 DM Complete ✅
 * IMP-4021 AE Complete
+  - Status: In Progress
+  - Completed On: 2026-08-04
+  - Files Modified: dataset_generation/generators/codelist_generator.py, config/terminology/__init__.py, config/terminology/default.yaml, config/terminology/repository.py, config/study/study.yaml, tests/dataset_generation/generators/test_codelist_generator.py, Implementation_backlog.md
+  - Summary: Added a generic terminology repository layer under config/terminology/, moved reusable controlled terminology values into a repository-backed YAML file, updated TerminologyProvider to resolve codelists from the repository first with fallback to study.yaml, and added placeholder MedDRA/AE-style terminology values so AE generation can progress beyond the previous terminology-resolution failure.
+  - Verification: python -m pytest tests/dataset_generation/generators/test_codelist_generator.py -q
 * IMP-4022 CM Complete
 * IMP-4023 EX Complete
 * IMP-4024 LB Complete

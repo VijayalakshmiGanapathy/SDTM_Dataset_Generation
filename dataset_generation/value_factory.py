@@ -80,12 +80,12 @@ def _is_identifier(v: SDTMVariable) -> bool:
 
 def _is_datetime(v: SDTMVariable) -> bool:
     """ISO 8601 datetime: codelist signals the type; length > 10 confirms datetime."""
-    return v.codelist == _ISO8601_CODELIST and (v.length is None or v.length > _DATE_LENGTH)
+    return v.codelist == _ISO8601_CODELIST and v.length is not None and v.length > _DATE_LENGTH
 
 
 def _is_date(v: SDTMVariable) -> bool:
     """ISO 8601 date-only: same codelist but length is exactly 10."""
-    return v.codelist == _ISO8601_CODELIST and v.length == _DATE_LENGTH
+    return v.codelist == _ISO8601_CODELIST and v.length is not None and v.length == _DATE_LENGTH
 
 
 def _has_codelist(v: SDTMVariable) -> bool:

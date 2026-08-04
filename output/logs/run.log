@@ -1958,3 +1958,897 @@ RUN-20260803-131347-F26A | INFO    | -------------------------------------------
 2026-08-04 12:56:49.987 | INFO    | RUN-20260804-125647-5E29 | sdtm_framework | Status       : COMPLETED
 2026-08-04 12:56:49.988 | INFO    | RUN-20260804-125647-5E29 | sdtm_framework | --------------------------------------------------------------------------------
 2026-08-04 12:56:49.989 | INFO    | RUN-20260804-125647-5E29 | sdtm_framework | 
+2026-08-04 13:20:45.879 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | YamlMetadataProvider initialised — 60 domain(s) loaded from domain metadata.
+2026-08-04 13:20:45.890 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Rule loaded: SD0002 | scope=ALL | filter={'core': 'Req'}
+2026-08-04 13:20:45.891 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache miss: loading variable metadata for domain 'AE'.
+2026-08-04 13:20:46.065 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Loaded 60 variable(s) from 'AE.yaml'.
+2026-08-04 13:20:46.066 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.067 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.067 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.068 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.070 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.071 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.072 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.073 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.074 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.075 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.075 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.076 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.076 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.077 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.077 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.078 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.079 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.079 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.080 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.081 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.081 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.082 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.082 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.083 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.083 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.084 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.085 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.086 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.087 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.088 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.088 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.089 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.090 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.091 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.092 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.092 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.093 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.093 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.094 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.094 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.095 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.096 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.096 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.099 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.100 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.100 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.102 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.104 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.105 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.106 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.107 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.107 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.108 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.109 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.109 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.110 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.110 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.111 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.111 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:20:46.111 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Domain loaded: AE | Variables found: 60
+2026-08-04 13:20:46.112 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | VariableFilter: 6/60 variable(s) matched filter {'core': 'Req'}.
+2026-08-04 13:20:46.113 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | Rule targets: 6 variable(s) matched filter {'core': 'Req'} for SD0002/AE
+2026-08-04 13:20:46.114 | INFO    | RUN-20260804-132045-8A87 | sdtm_framework | DomainModel built: SD0002/AE — 60 total variable(s), 6 rule target(s): ['STUDYID', 'DOMAIN', 'USUBJID', 'AESEQ', 'AETERM', 'AEDECOD']
+2026-08-04 13:21:38.069 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | YamlMetadataProvider initialised — 60 domain(s) loaded from domain metadata.
+2026-08-04 13:21:38.612 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | YamlMetadataProvider initialised — 60 domain(s) loaded from domain metadata.
+2026-08-04 13:21:38.613 | ERROR   | RUN-20260804-132136-0128 | sdtm_framework | Required file not found: 'C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-12\test_raises_configuration_erro0\nonexistent.yaml'
+2026-08-04 13:21:38.989 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | YamlMetadataProvider initialised — 60 domain(s) loaded from domain metadata.
+2026-08-04 13:21:39.562 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | YamlMetadataProvider initialised — 60 domain(s) loaded from domain metadata.
+2026-08-04 13:21:40.364 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | YamlMetadataProvider initialised — 60 domain(s) loaded from domain metadata.
+2026-08-04 13:21:40.365 | ERROR   | RUN-20260804-132136-0128 | sdtm_framework | Required file not found: 'C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-12\test_configuration_error_from_0\no_such_file.yaml'
+2026-08-04 13:21:40.385 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | --------------------------------------------------------------------------------
+2026-08-04 13:21:40.386 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Execution ID : RUN-20260804-132136-0128
+2026-08-04 13:21:40.386 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Rule         : SD0002
+2026-08-04 13:21:40.387 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Status       : STARTED
+2026-08-04 13:21:40.387 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | --------------------------------------------------------------------------------
+2026-08-04 13:21:40.801 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | YamlMetadataProvider initialised — 60 domain(s) loaded from domain metadata.
+2026-08-04 13:21:40.802 | SUCCESS | RUN-20260804-132136-0128 | sdtm_framework | Valid dataset written:   \out\DM.csv
+2026-08-04 13:21:41.137 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | YamlMetadataProvider initialised — 60 domain(s) loaded from domain metadata.
+2026-08-04 13:21:41.268 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Rule loaded: SD0002 | scope=ALL | filter={'core': 'Req'}
+2026-08-04 13:21:41.269 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache miss: loading variable metadata for domain 'DM'.
+2026-08-04 13:21:41.410 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Loaded 32 variable(s) from 'DM.yaml'.
+2026-08-04 13:21:41.411 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:41.414 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:41.414 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:41.415 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:41.415 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:41.415 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:41.416 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:41.416 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:41.416 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:41.417 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:41.417 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:41.418 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:41.418 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:41.419 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:41.419 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:41.420 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:41.420 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:41.421 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:41.421 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:41.423 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:41.423 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:41.424 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:41.425 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:41.426 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:41.426 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:41.426 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:41.427 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:41.427 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:41.427 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:41.428 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:41.428 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:41.429 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Domain loaded: DM | Variables found: 32
+2026-08-04 13:21:41.430 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | VariableFilter: 7/32 variable(s) matched filter {'core': 'Req'}.
+2026-08-04 13:21:41.430 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Rule targets: 7 variable(s) matched filter {'core': 'Req'} for SD0002/DM
+2026-08-04 13:21:41.431 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | DomainModel built: SD0002/DM — 32 total variable(s), 7 rule target(s): ['STUDYID', 'DOMAIN', 'USUBJID', 'SUBJID', 'SITEID', 'SEX', 'COUNTRY']
+2026-08-04 13:21:41.437 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Directory ready: E:\Care2Data\Dataset_Generation\output\SD0002\SD0002_INVALID
+2026-08-04 13:21:41.445 | SUCCESS | RUN-20260804-132136-0128 | sdtm_framework | Invalid dataset written: E:\Care2Data\Dataset_Generation\output\SD0002\SD0002_INVALID\DM.csv
+2026-08-04 13:21:41.445 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | --------------------------------------------------------------------------------
+2026-08-04 13:21:41.446 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Execution ID : RUN-20260804-132136-0128
+2026-08-04 13:21:41.446 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Rule         : SD0002
+2026-08-04 13:21:41.446 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Status       : COMPLETED
+2026-08-04 13:21:41.447 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | --------------------------------------------------------------------------------
+2026-08-04 13:21:41.447 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | 
+2026-08-04 13:21:41.454 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | --------------------------------------------------------------------------------
+2026-08-04 13:21:41.454 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Execution ID : RUN-20260804-132136-0128
+2026-08-04 13:21:41.455 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Rule         : SD0002
+2026-08-04 13:21:41.465 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Status       : STARTED
+2026-08-04 13:21:41.465 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | --------------------------------------------------------------------------------
+2026-08-04 13:21:42.267 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | YamlMetadataProvider initialised — 60 domain(s) loaded from domain metadata.
+2026-08-04 13:21:42.269 | ERROR   | RUN-20260804-132136-0128 | sdtm_framework | Framework error: boom
+2026-08-04 13:21:42.270 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | --------------------------------------------------------------------------------
+2026-08-04 13:21:42.271 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Execution ID : RUN-20260804-132136-0128
+2026-08-04 13:21:42.272 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Rule         : SD0002
+2026-08-04 13:21:42.275 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Status       : FAILED
+2026-08-04 13:21:42.276 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | --------------------------------------------------------------------------------
+2026-08-04 13:21:42.276 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | 
+2026-08-04 13:21:42.317 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | --------------------------------------------------------------------------------
+2026-08-04 13:21:42.318 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Execution ID : RUN-20260804-132136-0128
+2026-08-04 13:21:42.318 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Rule         : SD0002
+2026-08-04 13:21:42.319 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Status       : STARTED
+2026-08-04 13:21:42.319 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | --------------------------------------------------------------------------------
+2026-08-04 13:21:43.008 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | YamlMetadataProvider initialised — 60 domain(s) loaded from domain metadata.
+2026-08-04 13:21:43.009 | ERROR   | RUN-20260804-132136-0128 | sdtm_framework | Unexpected error: unexpected
+2026-08-04 13:21:43.009 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | --------------------------------------------------------------------------------
+2026-08-04 13:21:43.010 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Execution ID : RUN-20260804-132136-0128
+2026-08-04 13:21:43.010 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Rule         : SD0002
+2026-08-04 13:21:43.011 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Status       : FAILED
+2026-08-04 13:21:43.011 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | --------------------------------------------------------------------------------
+2026-08-04 13:21:43.011 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | 
+2026-08-04 13:21:43.743 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | YamlMetadataProvider initialised — 60 domain(s) loaded from domain metadata.
+2026-08-04 13:21:43.745 | SUCCESS | RUN-20260804-132136-0128 | sdtm_framework | Valid dataset written:   \out\DM.csv
+2026-08-04 13:21:44.396 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | YamlMetadataProvider initialised — 60 domain(s) loaded from domain metadata.
+2026-08-04 13:21:44.562 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Rule loaded: SD0002 | scope=ALL | filter={'core': 'Req'}
+2026-08-04 13:21:44.563 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache miss: loading variable metadata for domain 'DM'.
+2026-08-04 13:21:44.637 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Loaded 32 variable(s) from 'DM.yaml'.
+2026-08-04 13:21:44.637 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:44.637 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:44.637 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:44.638 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:44.638 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:44.638 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:44.638 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:44.639 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:44.639 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:44.639 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:44.639 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:44.639 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:44.640 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:44.641 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:44.641 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:44.642 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:44.643 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:44.643 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:44.644 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:44.644 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:44.644 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:44.645 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:44.645 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:44.645 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:44.646 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:44.646 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:44.646 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:44.647 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:44.647 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:44.647 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:44.647 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:44.647 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Domain loaded: DM | Variables found: 32
+2026-08-04 13:21:44.648 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | VariableFilter: 7/32 variable(s) matched filter {'core': 'Req'}.
+2026-08-04 13:21:44.648 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Rule targets: 7 variable(s) matched filter {'core': 'Req'} for SD0002/DM
+2026-08-04 13:21:44.649 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | DomainModel built: SD0002/DM — 32 total variable(s), 7 rule target(s): ['STUDYID', 'DOMAIN', 'USUBJID', 'SUBJID', 'SITEID', 'SEX', 'COUNTRY']
+2026-08-04 13:21:44.654 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Directory ready: E:\Care2Data\Dataset_Generation\output\SD0002\SD0002_INVALID
+2026-08-04 13:21:44.658 | SUCCESS | RUN-20260804-132136-0128 | sdtm_framework | Invalid dataset written: E:\Care2Data\Dataset_Generation\output\SD0002\SD0002_INVALID\DM.csv
+2026-08-04 13:21:44.659 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | --------------------------------------------------------------------------------
+2026-08-04 13:21:44.660 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Execution ID : RUN-20260804-132136-0128
+2026-08-04 13:21:44.661 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Rule         : SD0002
+2026-08-04 13:21:44.661 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Status       : COMPLETED
+2026-08-04 13:21:44.661 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | --------------------------------------------------------------------------------
+2026-08-04 13:21:44.662 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | 
+2026-08-04 13:21:44.668 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | --------------------------------------------------------------------------------
+2026-08-04 13:21:44.668 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Execution ID : RUN-20260804-132136-0128
+2026-08-04 13:21:44.669 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Rule         : SD0002
+2026-08-04 13:21:44.669 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Status       : STARTED
+2026-08-04 13:21:44.669 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | --------------------------------------------------------------------------------
+2026-08-04 13:21:44.996 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | YamlMetadataProvider initialised — 60 domain(s) loaded from domain metadata.
+2026-08-04 13:21:44.997 | SUCCESS | RUN-20260804-132136-0128 | sdtm_framework | Valid dataset written:   \out\DM.csv
+2026-08-04 13:21:45.412 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | YamlMetadataProvider initialised — 60 domain(s) loaded from domain metadata.
+2026-08-04 13:21:45.487 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Rule loaded: SD0002 | scope=ALL | filter={'core': 'Req'}
+2026-08-04 13:21:45.487 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache miss: loading variable metadata for domain 'DM'.
+2026-08-04 13:21:45.552 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Loaded 32 variable(s) from 'DM.yaml'.
+2026-08-04 13:21:45.552 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:45.552 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:45.553 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:45.553 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:45.553 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:45.553 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:45.553 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:45.554 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:45.554 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:45.554 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:45.554 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:45.554 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:45.555 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:45.555 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:45.555 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:45.555 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:45.555 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:45.556 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:45.556 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:45.556 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:45.556 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:45.557 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:45.557 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:45.558 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:45.558 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:45.558 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:45.559 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:45.559 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:45.559 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:45.560 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:45.560 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:21:45.561 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Domain loaded: DM | Variables found: 32
+2026-08-04 13:21:45.561 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | VariableFilter: 7/32 variable(s) matched filter {'core': 'Req'}.
+2026-08-04 13:21:45.562 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Rule targets: 7 variable(s) matched filter {'core': 'Req'} for SD0002/DM
+2026-08-04 13:21:45.562 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | DomainModel built: SD0002/DM — 32 total variable(s), 7 rule target(s): ['STUDYID', 'DOMAIN', 'USUBJID', 'SUBJID', 'SITEID', 'SEX', 'COUNTRY']
+2026-08-04 13:21:45.567 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Directory ready: E:\Care2Data\Dataset_Generation\output\SD0002\SD0002_INVALID
+2026-08-04 13:21:45.571 | SUCCESS | RUN-20260804-132136-0128 | sdtm_framework | Invalid dataset written: E:\Care2Data\Dataset_Generation\output\SD0002\SD0002_INVALID\DM.csv
+2026-08-04 13:21:45.577 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | --------------------------------------------------------------------------------
+2026-08-04 13:21:45.577 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Execution ID : RUN-20260804-132136-0128
+2026-08-04 13:21:45.578 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Rule         : SD0002
+2026-08-04 13:21:45.578 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Status       : STARTED
+2026-08-04 13:21:45.578 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | --------------------------------------------------------------------------------
+2026-08-04 13:21:45.948 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | YamlMetadataProvider initialised — 60 domain(s) loaded from domain metadata.
+2026-08-04 13:21:45.949 | ERROR   | RUN-20260804-132136-0128 | sdtm_framework | Framework error: x
+2026-08-04 13:21:45.957 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | --------------------------------------------------------------------------------
+2026-08-04 13:21:45.959 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Execution ID : RUN-20260804-132136-0128
+2026-08-04 13:21:45.960 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Rule         : SD0002
+2026-08-04 13:21:45.960 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | Status       : STARTED
+2026-08-04 13:21:45.961 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | --------------------------------------------------------------------------------
+2026-08-04 13:21:46.422 | INFO    | RUN-20260804-132136-0128 | sdtm_framework | YamlMetadataProvider initialised — 60 domain(s) loaded from domain metadata.
+2026-08-04 13:21:46.422 | ERROR   | RUN-20260804-132136-0128 | sdtm_framework | Unexpected error: x
+2026-08-04 13:29:03.472 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | YamlMetadataProvider initialised — 60 domain(s) loaded from domain metadata.
+2026-08-04 13:29:03.500 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Rule loaded: SD0002 | scope=ALL | filter={'core': 'Req'}
+2026-08-04 13:29:03.501 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache miss: loading variable metadata for domain 'AE'.
+2026-08-04 13:29:03.750 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Loaded 60 variable(s) from 'AE.yaml'.
+2026-08-04 13:29:03.752 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.755 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.759 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.761 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.763 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.764 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.766 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.775 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.778 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.781 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.783 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.793 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.797 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.809 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.811 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.814 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.820 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.823 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.826 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.828 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.829 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.830 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.842 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.846 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.854 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.859 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.876 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.880 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.884 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.885 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.886 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.887 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.890 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.892 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.899 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.900 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.902 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.903 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.903 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.906 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.908 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.911 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.913 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.917 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.921 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.923 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.926 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.929 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.930 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.931 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.932 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.933 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.934 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.935 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.936 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.937 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.938 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.940 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.941 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:29:03.942 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Domain loaded: AE | Variables found: 60
+2026-08-04 13:29:03.942 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | VariableFilter: 6/60 variable(s) matched filter {'core': 'Req'}.
+2026-08-04 13:29:03.943 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | Rule targets: 6 variable(s) matched filter {'core': 'Req'} for SD0002/AE
+2026-08-04 13:29:03.944 | INFO    | RUN-20260804-132902-8A84 | sdtm_framework | DomainModel built: SD0002/AE — 60 total variable(s), 6 rule target(s): ['STUDYID', 'DOMAIN', 'USUBJID', 'AESEQ', 'AETERM', 'AEDECOD']
+2026-08-04 13:38:11.131 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | YamlMetadataProvider initialised — 60 domain(s) loaded from domain metadata.
+2026-08-04 13:38:11.143 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Rule loaded: SD0002 | scope=ALL | filter={'core': 'Req'}
+2026-08-04 13:38:11.144 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache miss: loading variable metadata for domain 'AE'.
+2026-08-04 13:38:11.306 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Loaded 60 variable(s) from 'AE.yaml'.
+2026-08-04 13:38:11.307 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.308 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.308 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.309 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.310 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.311 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.311 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.315 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.317 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.318 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.319 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.322 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.323 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.323 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.324 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.325 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.325 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.326 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.327 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.327 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.336 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.340 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.340 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.341 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.342 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.342 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.343 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.344 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.344 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.345 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.346 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.347 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.348 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.348 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.349 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.349 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.350 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.351 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.351 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.352 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.353 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.354 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.355 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.356 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.356 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.357 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.358 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.365 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.365 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.366 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.367 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.368 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.369 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.370 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.372 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.372 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.373 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.374 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.376 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:38:11.379 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Domain loaded: AE | Variables found: 60
+2026-08-04 13:38:11.381 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | VariableFilter: 6/60 variable(s) matched filter {'core': 'Req'}.
+2026-08-04 13:38:11.381 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | Rule targets: 6 variable(s) matched filter {'core': 'Req'} for SD0002/AE
+2026-08-04 13:38:11.382 | INFO    | RUN-20260804-133810-D48D | sdtm_framework | DomainModel built: SD0002/AE — 60 total variable(s), 6 rule target(s): ['STUDYID', 'DOMAIN', 'USUBJID', 'AESEQ', 'AETERM', 'AEDECOD']
+2026-08-04 13:42:39.784 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | YamlMetadataProvider initialised — 60 domain(s) loaded from domain metadata.
+2026-08-04 13:42:39.793 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Rule loaded: SD0002 | scope=ALL | filter={'core': 'Req'}
+2026-08-04 13:42:39.795 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache miss: loading variable metadata for domain 'AE'.
+2026-08-04 13:42:39.913 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Loaded 60 variable(s) from 'AE.yaml'.
+2026-08-04 13:42:39.915 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.916 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.917 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.918 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.918 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.919 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.919 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.920 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.920 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.920 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.921 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.921 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.922 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.922 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.923 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.923 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.923 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.924 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.925 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.925 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.926 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.927 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.928 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.928 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.929 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.929 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.930 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.930 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.930 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.931 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.931 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.932 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.932 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.933 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.933 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.934 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.934 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.935 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.935 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.936 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.936 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.936 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.937 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.938 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.938 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.938 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.939 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.939 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.940 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.940 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.941 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.942 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.943 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.944 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.944 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.945 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.946 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.946 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.947 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:42:39.947 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Domain loaded: AE | Variables found: 60
+2026-08-04 13:42:39.948 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | VariableFilter: 6/60 variable(s) matched filter {'core': 'Req'}.
+2026-08-04 13:42:39.948 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | Rule targets: 6 variable(s) matched filter {'core': 'Req'} for SD0002/AE
+2026-08-04 13:42:39.949 | INFO    | RUN-20260804-134239-ACBE | sdtm_framework | DomainModel built: SD0002/AE — 60 total variable(s), 6 rule target(s): ['STUDYID', 'DOMAIN', 'USUBJID', 'AESEQ', 'AETERM', 'AEDECOD']
+2026-08-04 13:43:31.900 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | --------------------------------------------------------------------------------
+2026-08-04 13:43:31.900 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Execution ID : RUN-20260804-134331-EAB1
+2026-08-04 13:43:31.902 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Rule         : SD0002
+2026-08-04 13:43:31.902 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Status       : STARTED
+2026-08-04 13:43:31.903 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | --------------------------------------------------------------------------------
+2026-08-04 13:43:32.527 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | YamlMetadataProvider initialised — 60 domain(s) loaded from domain metadata.
+2026-08-04 13:43:32.638 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Rule loaded: SD0002 | scope=ALL | filter={'core': 'Req'}
+2026-08-04 13:43:32.639 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache miss: loading variable metadata for domain 'DM'.
+2026-08-04 13:43:32.702 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Loaded 32 variable(s) from 'DM.yaml'.
+2026-08-04 13:43:32.702 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:32.703 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:32.703 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:32.704 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:32.704 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:32.705 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:32.705 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:32.706 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:32.706 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:32.707 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:32.707 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:32.708 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:32.708 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:32.709 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:32.710 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:32.711 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:32.711 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:32.712 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:32.713 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:32.714 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:32.716 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:32.716 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:32.717 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:32.718 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:32.718 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:32.719 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:32.719 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:32.720 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:32.720 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:32.721 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:32.721 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:32.722 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Domain loaded: DM | Variables found: 32
+2026-08-04 13:43:32.722 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | VariableFilter: 7/32 variable(s) matched filter {'core': 'Req'}.
+2026-08-04 13:43:32.723 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Rule targets: 7 variable(s) matched filter {'core': 'Req'} for SD0002/DM
+2026-08-04 13:43:32.723 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | DomainModel built: SD0002/DM — 32 total variable(s), 7 rule target(s): ['STUDYID', 'DOMAIN', 'USUBJID', 'SUBJID', 'SITEID', 'SEX', 'COUNTRY']
+2026-08-04 13:43:32.742 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Directory ready: E:\Care2Data\Dataset_Generation\output\SD0002\SD0002_VALID
+2026-08-04 13:43:32.747 | SUCCESS | RUN-20260804-134331-EAB1 | sdtm_framework | Valid dataset written:   E:\Care2Data\Dataset_Generation\output\SD0002\SD0002_VALID\DM.csv
+2026-08-04 13:43:33.066 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | YamlMetadataProvider initialised — 60 domain(s) loaded from domain metadata.
+2026-08-04 13:43:33.135 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Rule loaded: SD0002 | scope=ALL | filter={'core': 'Req'}
+2026-08-04 13:43:33.136 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache miss: loading variable metadata for domain 'DM'.
+2026-08-04 13:43:33.195 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Loaded 32 variable(s) from 'DM.yaml'.
+2026-08-04 13:43:33.520 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:33.521 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:33.522 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:33.522 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:33.523 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:33.524 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:33.524 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:33.525 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:33.526 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:33.527 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:33.528 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:33.529 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:33.529 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:33.530 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:33.530 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:33.531 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:33.531 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:33.532 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:33.533 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:33.533 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:33.534 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:33.535 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:33.535 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:33.536 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:33.537 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:33.538 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:33.539 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:33.539 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:33.540 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:33.540 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:33.541 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Cache hit: variable metadata for domain 'DM'.
+2026-08-04 13:43:33.542 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Domain loaded: DM | Variables found: 32
+2026-08-04 13:43:33.542 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | VariableFilter: 7/32 variable(s) matched filter {'core': 'Req'}.
+2026-08-04 13:43:33.543 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Rule targets: 7 variable(s) matched filter {'core': 'Req'} for SD0002/DM
+2026-08-04 13:43:33.543 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | DomainModel built: SD0002/DM — 32 total variable(s), 7 rule target(s): ['STUDYID', 'DOMAIN', 'USUBJID', 'SUBJID', 'SITEID', 'SEX', 'COUNTRY']
+2026-08-04 13:43:33.551 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Directory ready: E:\Care2Data\Dataset_Generation\output\SD0002\SD0002_INVALID
+2026-08-04 13:43:33.557 | SUCCESS | RUN-20260804-134331-EAB1 | sdtm_framework | Invalid dataset written: E:\Care2Data\Dataset_Generation\output\SD0002\SD0002_INVALID\DM.csv
+2026-08-04 13:43:33.558 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | --------------------------------------------------------------------------------
+2026-08-04 13:43:33.558 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Execution ID : RUN-20260804-134331-EAB1
+2026-08-04 13:43:33.559 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Rule         : SD0002
+2026-08-04 13:43:33.559 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | Status       : COMPLETED
+2026-08-04 13:43:33.560 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | --------------------------------------------------------------------------------
+2026-08-04 13:43:33.560 | INFO    | RUN-20260804-134331-EAB1 | sdtm_framework | 
+2026-08-04 13:44:08.880 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | YamlMetadataProvider initialised — 60 domain(s) loaded from domain metadata.
+2026-08-04 13:44:08.887 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Rule loaded: SD0002 | scope=ALL | filter={'core': 'Req'}
+2026-08-04 13:44:08.887 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache miss: loading variable metadata for domain 'AE'.
+2026-08-04 13:44:09.052 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Loaded 60 variable(s) from 'AE.yaml'.
+2026-08-04 13:44:09.053 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.054 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.054 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.055 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.056 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.057 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.057 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.058 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.059 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.060 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.062 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.063 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.063 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.064 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.068 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.069 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.070 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.070 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.071 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.073 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.074 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.075 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.076 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.077 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.077 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.078 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.079 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.079 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.080 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.081 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.083 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.084 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.085 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.085 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.086 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.086 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.087 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.087 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.088 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.088 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.090 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.091 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.091 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.092 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.092 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.093 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.094 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.094 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.095 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.096 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.096 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.097 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.097 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.099 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.100 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.100 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.101 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.102 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.103 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 13:44:09.104 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Domain loaded: AE | Variables found: 60
+2026-08-04 13:44:09.111 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | VariableFilter: 6/60 variable(s) matched filter {'core': 'Req'}.
+2026-08-04 13:44:09.111 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | Rule targets: 6 variable(s) matched filter {'core': 'Req'} for SD0002/AE
+2026-08-04 13:44:09.112 | INFO    | RUN-20260804-134408-D2D8 | sdtm_framework | DomainModel built: SD0002/AE — 60 total variable(s), 6 rule target(s): ['STUDYID', 'DOMAIN', 'USUBJID', 'AESEQ', 'AETERM', 'AEDECOD']
+2026-08-04 14:03:02.276 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | YamlMetadataProvider initialised — 60 domain(s) loaded from domain metadata.
+2026-08-04 14:03:02.284 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Rule loaded: SD0002 | scope=ALL | filter={'core': 'Req'}
+2026-08-04 14:03:02.285 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache miss: loading variable metadata for domain 'AE'.
+2026-08-04 14:03:02.381 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Loaded 60 variable(s) from 'AE.yaml'.
+2026-08-04 14:03:02.381 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.382 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.383 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.383 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.384 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.384 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.385 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.386 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.386 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.387 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.387 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.390 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.391 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.391 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.392 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.393 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.395 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.395 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.396 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.396 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.397 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.397 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.398 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.398 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.399 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.400 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.401 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.402 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.403 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.403 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.404 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.405 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.406 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.407 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.408 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.409 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.409 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.410 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.412 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.412 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.414 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.414 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.415 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.415 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.416 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.416 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.417 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.417 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.418 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.419 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.420 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.420 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.421 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.422 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.422 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.423 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.423 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.424 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.424 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:02.425 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Domain loaded: AE | Variables found: 60
+2026-08-04 14:03:02.426 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | VariableFilter: 6/60 variable(s) matched filter {'core': 'Req'}.
+2026-08-04 14:03:02.426 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | Rule targets: 6 variable(s) matched filter {'core': 'Req'} for SD0002/AE
+2026-08-04 14:03:02.428 | INFO    | RUN-20260804-140301-EB1D | sdtm_framework | DomainModel built: SD0002/AE — 60 total variable(s), 6 rule target(s): ['STUDYID', 'DOMAIN', 'USUBJID', 'AESEQ', 'AETERM', 'AEDECOD']
+2026-08-04 14:03:44.711 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | YamlMetadataProvider initialised — 60 domain(s) loaded from domain metadata.
+2026-08-04 14:03:44.719 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Rule loaded: SD0002 | scope=ALL | filter={'core': 'Req'}
+2026-08-04 14:03:44.720 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache miss: loading variable metadata for domain 'AE'.
+2026-08-04 14:03:44.844 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Loaded 60 variable(s) from 'AE.yaml'.
+2026-08-04 14:03:44.845 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.847 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.848 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.849 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.850 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.850 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.851 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.851 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.852 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.852 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.853 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.853 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.854 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.854 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.855 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.855 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.856 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.856 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.857 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.857 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.858 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.858 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.860 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.860 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.861 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.862 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.864 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.864 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.865 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.865 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.866 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.866 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.867 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.867 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.868 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.868 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.869 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.869 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.870 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.870 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.871 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.871 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.872 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.872 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.873 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.874 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.875 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.876 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.877 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.878 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.879 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.881 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.882 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.882 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.883 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.884 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.884 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.885 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.885 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:03:44.886 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Domain loaded: AE | Variables found: 60
+2026-08-04 14:03:44.887 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | VariableFilter: 6/60 variable(s) matched filter {'core': 'Req'}.
+2026-08-04 14:03:44.888 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | Rule targets: 6 variable(s) matched filter {'core': 'Req'} for SD0002/AE
+2026-08-04 14:03:44.888 | INFO    | RUN-20260804-140344-6D29 | sdtm_framework | DomainModel built: SD0002/AE — 60 total variable(s), 6 rule target(s): ['STUDYID', 'DOMAIN', 'USUBJID', 'AESEQ', 'AETERM', 'AEDECOD']
+2026-08-04 14:04:28.700 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | YamlMetadataProvider initialised — 60 domain(s) loaded from domain metadata.
+2026-08-04 14:04:28.706 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Rule loaded: SD0002 | scope=ALL | filter={'core': 'Req'}
+2026-08-04 14:04:28.707 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache miss: loading variable metadata for domain 'AE'.
+2026-08-04 14:04:28.856 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Loaded 60 variable(s) from 'AE.yaml'.
+2026-08-04 14:04:28.857 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.857 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.858 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.859 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.869 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.870 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.871 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.872 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.873 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.874 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.875 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.875 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.877 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.879 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.879 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.880 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.881 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.881 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.882 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.883 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.884 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.885 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.885 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.886 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.887 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.887 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.888 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.889 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.889 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.890 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.890 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.891 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.891 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.892 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.893 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.895 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.895 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.896 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.897 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.897 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.898 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.899 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.901 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.902 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.902 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.903 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.903 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.904 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.904 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.905 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.905 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.906 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.906 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.907 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.907 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.908 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.908 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.909 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.909 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:04:28.910 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Domain loaded: AE | Variables found: 60
+2026-08-04 14:04:28.910 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | VariableFilter: 6/60 variable(s) matched filter {'core': 'Req'}.
+2026-08-04 14:04:28.910 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | Rule targets: 6 variable(s) matched filter {'core': 'Req'} for SD0002/AE
+2026-08-04 14:04:28.911 | INFO    | RUN-20260804-140428-D5DD | sdtm_framework | DomainModel built: SD0002/AE — 60 total variable(s), 6 rule target(s): ['STUDYID', 'DOMAIN', 'USUBJID', 'AESEQ', 'AETERM', 'AEDECOD']
+2026-08-04 14:06:52.184 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | YamlMetadataProvider initialised — 60 domain(s) loaded from domain metadata.
+2026-08-04 14:06:52.188 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Rule loaded: SD0002 | scope=ALL | filter={'core': 'Req'}
+2026-08-04 14:06:52.188 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache miss: loading variable metadata for domain 'AE'.
+2026-08-04 14:06:52.273 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Loaded 60 variable(s) from 'AE.yaml'.
+2026-08-04 14:06:52.274 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.275 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.276 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.276 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.277 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.278 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.278 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.279 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.280 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.280 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.281 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.282 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.282 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.283 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.283 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.283 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.284 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.284 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.285 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.286 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.286 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.286 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.287 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.287 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.288 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.288 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.289 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.289 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.290 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.290 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.291 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.291 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.292 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.293 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.293 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.294 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.295 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.295 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.296 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.296 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.297 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.297 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.298 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.298 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.299 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.299 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.300 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.300 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.300 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.301 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.301 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.301 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.302 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.302 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.303 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.303 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.304 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.304 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.305 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Cache hit: variable metadata for domain 'AE'.
+2026-08-04 14:06:52.305 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Domain loaded: AE | Variables found: 60
+2026-08-04 14:06:52.306 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | VariableFilter: 6/60 variable(s) matched filter {'core': 'Req'}.
+2026-08-04 14:06:52.306 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | Rule targets: 6 variable(s) matched filter {'core': 'Req'} for SD0002/AE
+2026-08-04 14:06:52.307 | INFO    | RUN-20260804-140651-3350 | sdtm_framework | DomainModel built: SD0002/AE — 60 total variable(s), 6 rule target(s): ['STUDYID', 'DOMAIN', 'USUBJID', 'AESEQ', 'AETERM', 'AEDECOD']

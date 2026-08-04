@@ -65,11 +65,7 @@ class DateTimeGenerator(BaseGenerator):
         minute = rng.randint(0, 59)
         second = rng.randint(0, 59)
 
-        fmt: str = study_config.get("generation", {}).get(
-            "datetime_format", "%Y-%m-%dT%H:%M:%S"
-        )
-        # Parse the date portion back to build a full datetime
-        date_fmt: str = study_config.get("generation", {}).get("date_format", "%Y-%m-%d")
+        fmt = self._resolve_format(study_config, "datetime_format", "%Y-%m-%dT%H:%M:%S")
         try:
             from datetime import date as _date
             d = _date.fromisoformat(date_str) if "T" not in date_str else _date.fromisoformat(date_str.split("T")[0])
@@ -81,6 +77,15 @@ class DateTimeGenerator(BaseGenerator):
 
         value = dt.strftime(fmt)
         _log.debug("DateTimeGenerator: %s = %r", variable.qualified_name, value)
+        return value
+
+    @staticmethod
+    def _resolve_format(cfg: dict, key: str, default: str) -> str:
+        value = cfg.get("generation", {}).get(key)
+        if value is None:
+            return default
+        if not isinstance(value, str) or not value.strip():
+            raise ConfigurationError(f"study_config invalid format for generation.{key}: {value!r}")
         return value
 
     @staticmethod

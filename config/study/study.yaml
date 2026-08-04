@@ -302,100 +302,10 @@ generation:
 # =============================================================================
 # 15. DEFAULT CONTROLLED TERMINOLOGY
 # =============================================================================
-# Default values drawn from CDISC Controlled Terminology for SDTMIG v3.4.
-# The ValueFactory uses these lists to generate valid coded values.
+# Shared controlled terminology values are now loaded from the terminology
+# repository under config/terminology/. Study-specific values should remain
+# in study.yaml only when they are truly study-specific.
 
-controlled_terminology:
-
-  SEX:
-    - M
-    - F
-    - U
-    - UNDIFFERENTIATED
-
-  RACE:
-    - WHITE
-    - BLACK OR AFRICAN AMERICAN
-    - ASIAN
-    - AMERICAN INDIAN OR ALASKA NATIVE
-    - NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER
-    - MULTIPLE
-    - UNKNOWN
-    - NOT REPORTED
-
-  ETHNIC:
-    - HISPANIC OR LATINO
-    - NOT HISPANIC OR LATINO
-    - NOT REPORTED
-    - UNKNOWN
-
-  COUNTRY:
-    - USA
-    - GBR
-    - DEU
-    - FRA
-    - JPN
-    - CAN
-    - AUS
-
-  AGEU:
-    - YEARS
-    - MONTHS
-    - WEEKS
-    - DAYS
-    - HOURS
-
-  NY:
-    - "Y"
-    - "N"
-
-  ND:
-    - NOT DONE
-
-  ARMNRS:
-    - SCRNFAIL
-    - NOTASSGN
-
-  EPOCH:
-    - Screening
-    - Treatment
-    - Follow-up
-
-  STENRF:
-    - BEFORE
-    - DURING
-    - AFTER
-    - COINCIDENT
-    - U
-
-  ROUTE:
-    - ORAL
-    - INTRAVENOUS
-    - SUBCUTANEOUS
-    - INTRAMUSCULAR
-    - TOPICAL
-
-  FRM:
-    - TABLET
-    - CAPSULE
-    - SOLUTION
-    - INJECTION
-    - CREAM
-
-  FREQ:
-    - QD
-    - BID
-    - TID
-    - QID
-    - QW
-    - Q2W
-    - ONCE
-
-  UNIT:
-    - mg
-    - mg/kg
-    - mg/m2
-    - mL
-    - IU
+controlled_terminology: {}
 
 

@@ -64,3 +64,8 @@ class TestErrorPropagation:
         del study_config["date_generation"]["earliest_date"]
         with pytest.raises(ConfigurationError):
             gen.generate(make_variable("AESTDTC", length=19), study_config, "AE", 1)
+
+    def test_empty_datetime_format_raises(self, gen, study_config):
+        study_config["generation"]["datetime_format"] = ""
+        with pytest.raises(ConfigurationError):
+            gen.generate(make_variable("RFSTDTC", length=19), study_config, "DM", 1)

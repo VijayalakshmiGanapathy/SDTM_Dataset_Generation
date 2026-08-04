@@ -27,9 +27,36 @@ import logging
 import random
 from typing import Any
 
+from config import settings
+from config.terminology.repository import TerminologyRepository
 from models.variable import SDTMVariable
 from utils.exceptions import ConfigurationError, DatasetGenerationError
 from .base_generator import BaseGenerator
+
+
+class TerminologyProvider:
+    """Resolve controlled terminology values from the terminology repository."""
+
+    def __init__(self, study_config: dict | None = None) -> None:
+        self._study_config = study_config or {}
+        self._repository = TerminologyRepository(settings.PROJECT_ROOT / "config" / "terminology")
+
+    def resolve(self, codelist_name: str) -> list[str]:
+        """Return the values configured for a codelist."""
+        values = self._resolve_from_repo(codelist_name)
+        if values is not None:
+            return values
+
+        ct: dict = self._study_config.get("controlled_terminology", {})
+        values = ct.get(codelist_name, [])
+        if not values:
+            raise ConfigurationError(
+                f"Codelist '{codelist_name}' not found in terminology repository or study configuration."
+            )
+        return values
+
+    def _resolve_from_repo(self, codelist_name: str) -> list[str] | None:
+        return self._repository.load(codelist_name)
 
 _log = logging.getLogger(__name__)
 
@@ -72,7 +99,8 @@ class CodelistGenerator(BaseGenerator):
                 f"{variable.qualified_name}: CodelistGenerator requires a non-null codelist."
             )
 
-        values, weights = self._resolve(codelist_name, study_config)
+        provider = TerminologyProvider(study_config)
+        values, weights = self._resolve(codelist_name, provider, study_config)
         rng = self._rng(study_config, subject_num)
         value = rng.choices(values, weights=weights, k=1)[0]
         _log.debug("CodelistGenerator: %s = %r (codelist=%s)", variable.qualified_name, value, codelist_name)
@@ -84,18 +112,13 @@ class CodelistGenerator(BaseGenerator):
 
     @staticmethod
     def _resolve(
-        codelist_name: str, cfg: dict
+        codelist_name: str, provider: TerminologyProvider, cfg: dict
     ) -> tuple[list[str], list[float] | None]:
         """Return (values, weights) for the given codelist name.
 
         weights is None when no distribution is defined (uniform choice).
         """
-        ct: dict = cfg.get("controlled_terminology", {})
-        values: list[str] = ct.get(codelist_name, [])
-        if not values:
-            raise ConfigurationError(
-                f"Codelist '{codelist_name}' not found in controlled_terminology."
-            )
+        values = provider.resolve(codelist_name)
 
         # Check for a demographic distribution
         demo_key = _DEMOGRAPHIC_DISTRIBUTIONS.get(codelist_name)
@@ -104,7 +127,6 @@ class CodelistGenerator(BaseGenerator):
                 cfg.get("demographics", {}).get(demo_key, {}).get("distribution", {})
             )
             if dist:
-                # Align weights to the values list; default 0.0 for unlisted entries
                 weights = [float(dist.get(v, 0.0)) for v in values]
                 if any(w > 0 for w in weights):
                     return values, weights
