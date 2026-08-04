@@ -3,18 +3,23 @@ Numeric value generator for SDTM Num data-type variables.
 
 Purpose:
     Generates a valid numeric value for any SDTM variable whose data_type
-    is 'Num'.  For AGE specifically, the value is drawn from the
-    demographics.age range defined in study.yaml.  All other numeric
+    is 'Num'.  When demographics.age bounds are configured and the variable
+    role is 'Record Qualifier', the age range is used.  All other numeric
     variables receive a generic positive integer within a sensible default
     range.
 
 Workflow:
-    1. If variable.name == 'AGE', read demographics.age.min/max.
-    2. Otherwise use a default range of [1, 999].
+    1. If demographics.age is configured and the variable role is
+       'Record Qualifier', use demographics.age.min / .max.
+    2. Otherwise use the default range [1, 999].
     3. Return a seeded random integer within the resolved range.
 
+Design:
+    No variable names are referenced.  Routing is driven by role and the
+    presence of demographics.age in study_config.
+
 Assumptions:
-    - demographics.age.min and .max are integers.
+    - demographics.age.min and .max are integers when present.
     - generation.random_seed is an integer.
 
 Expected Input:  SDTMVariable with data_type == 'Num'.
@@ -57,9 +62,9 @@ class NumberGenerator(BaseGenerator):
             int: A valid numeric value within the appropriate range.
 
         Raises:
-            ConfigurationError: If AGE bounds are missing or invalid.
+            ConfigurationError: If age bounds are present but malformed.
         """
-        low, high = self._bounds(variable.name, study_config)
+        low, high = self._bounds(variable, study_config)
         rng = self._rng(study_config, subject_num)
         value = rng.randint(low, high)
         _log.debug("NumberGenerator: %s = %d", variable.qualified_name, value)
@@ -70,11 +75,20 @@ class NumberGenerator(BaseGenerator):
     # ------------------------------------------------------------------
 
     @staticmethod
-    def _bounds(name: str, cfg: dict) -> tuple[int, int]:
-        if name == "AGE":
+    def _bounds(variable: SDTMVariable, cfg: dict) -> tuple[int, int]:
+        """Return (low, high) bounds for the variable.
+
+        Record Qualifier variables require a valid demographics.age config;
+        other numeric variables fall back to the default range.
+        """
+        age_cfg = cfg.get("demographics", {}).get("age")
+        if variable.role == "Record Qualifier":
+            if not isinstance(age_cfg, dict):
+                raise ConfigurationError(
+                    "study_config missing or invalid: demographics.age.min / .max"
+                )
             try:
-                age = cfg["demographics"]["age"]
-                return int(age["min"]), int(age["max"])
+                return int(age_cfg["min"]), int(age_cfg["max"])
             except (KeyError, TypeError, ValueError) as exc:
                 raise ConfigurationError(
                     "study_config missing or invalid: demographics.age.min / .max"

@@ -10,7 +10,7 @@ Covers:
         - RecordBuilder.build() is called once per subject.
         - Subject numbers passed to build() are 1-based and sequential.
         - Custom delimiter, encoding, and null_representation are respected.
-        - Default record_count (50) is used when key is absent.
+        - Default record_count (10) is used when key is absent.
         - File is named <DOMAIN>.csv.
 
     Negative / exception cases:
@@ -155,14 +155,14 @@ class TestGenerateHappyPath:
 
     def test_default_record_count_used_when_key_absent(self, tmp_path):
         model = _make_model()
-        # Provide 50 records for the mock (default)
+        # Provide 10 records for the mock (default)
         builder = MagicMock(spec=RecordBuilder)
-        builder.build.side_effect = [_make_record(model.variable_names) for _ in range(50)]
+        builder.build.side_effect = [_make_record(model.variable_names) for _ in range(10)]
         cfg = {}  # no 'generation' key at all
         path = DatasetGenerator(builder).generate(model, cfg, tmp_path)
         with path.open(encoding="utf-8") as fh:
             rows = list(csv.DictReader(fh))
-        assert len(rows) == 50
+        assert len(rows) == 10
 
     def test_output_dir_created_if_not_exists(self, tmp_path):
         new_dir = tmp_path / "subdir" / "nested"

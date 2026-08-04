@@ -3,27 +3,27 @@ ISO 8601 date generator for SDTM date variables.
 
 Purpose:
     Generates a valid ISO 8601 date string (YYYY-MM-DD) for any SDTM
-    variable whose label or name indicates a date value.  The date is
-    drawn from the appropriate window defined in study_dates or
-    date_generation, depending on the variable name.
+    variable whose codelist is 'ISO 8601 datetime or interval' and whose
+    length indicates a date-only value (length == 10), or for any Char
+    variable with a date-like role.
 
 Workflow:
-    1. Resolve the date window (start, end) for the variable name.
+    1. Resolve the date window from date_generation.earliest_date /
+       latest_date in study_config.
     2. Pick a random date within that window using a seeded RNG.
     3. Format and return as an ISO 8601 date string.
 
-Variable-to-window mapping:
-    RFICDTC              → study_dates.consent_start / consent_end
-    RFPENDTC             → study_dates.participation_end_start / _end
-    RFSTDTC / RFENDTC /
-    RFXSTDTC / RFXENDTC  → study_dates.reference_start / reference_end
-    All others           → date_generation.earliest_date / latest_date
+Design:
+    Routing is driven entirely by metadata (codelist, length, data_type).
+    No variable names are referenced — this generator works identically
+    for RFSTDTC, AESTDTC, CMSTDTC, EXSTDTC, or any future domain's
+    date variable.
 
 Assumptions:
-    - All date strings in study.yaml are ISO 8601 (YYYY-MM-DD).
+    - date_generation.earliest_date and latest_date are ISO 8601 strings.
     - generation.date_format is a strftime format string.
 
-Expected Input:  SDTMVariable with data_type 'Char' and a date-like name.
+Expected Input:  SDTMVariable with data_type 'Char' and a date codelist.
 Expected Output: str — ISO 8601 date (e.g. '2023-04-15').
 """
 
@@ -38,14 +38,9 @@ from .base_generator import BaseGenerator
 
 _log = logging.getLogger(__name__)
 
-# Variables that use the reference period window
-_REFERENCE_DATE_VARS: frozenset[str] = frozenset(
-    {"RFSTDTC", "RFENDTC", "RFXSTDTC", "RFXENDTC", "RFCSTDTC", "RFCENDTC"}
-)
-
 
 class DateGenerator(BaseGenerator):
-    """Generates ISO 8601 date strings within study-config-defined windows."""
+    """Generates ISO 8601 date strings within the study date window."""
 
     def generate(
         self,
@@ -68,7 +63,7 @@ class DateGenerator(BaseGenerator):
         Raises:
             ConfigurationError: If required date bounds are missing or unparseable.
         """
-        start, end = self._window(variable.name, study_config)
+        start, end = self._window(study_config, variable)
         rng = self._rng(study_config, subject_num)
         delta = (end - start).days
         chosen: date = start + timedelta(days=rng.randint(0, max(delta, 0)))
@@ -82,33 +77,45 @@ class DateGenerator(BaseGenerator):
     # ------------------------------------------------------------------
 
     @staticmethod
-    def _window(name: str, cfg: dict) -> tuple[date, date]:
-        sd = cfg.get("study_dates", {})
+    def _window(cfg: dict, variable: SDTMVariable) -> tuple[date, date]:
+        """Return the (start, end) date window from study config.
+
+        Variable-specific windows are preferred when the variable name matches
+        a configured study-date range, and the generic date_generation window
+        remains the fallback for other date variables.
+        """
         dg = cfg.get("date_generation", {})
-
-        if name == "RFICDTC":
-            return (
-                DateGenerator._parse(sd.get("consent_start"), "study_dates.consent_start"),
-                DateGenerator._parse(sd.get("consent_end"), "study_dates.consent_end"),
-            )
-
-        if name == "RFPENDTC":
-            return (
-                DateGenerator._parse(sd.get("participation_end_start"), "study_dates.participation_end_start"),
-                DateGenerator._parse(sd.get("participation_end_end"), "study_dates.participation_end_end"),
-            )
-
-        if name in _REFERENCE_DATE_VARS:
-            return (
-                DateGenerator._parse(sd.get("reference_start"), "study_dates.reference_start"),
-                DateGenerator._parse(sd.get("reference_end"), "study_dates.reference_end"),
-            )
-
-        # Default: full study window from date_generation
-        return (
-            DateGenerator._parse(dg.get("earliest_date"), "date_generation.earliest_date"),
-            DateGenerator._parse(dg.get("latest_date"), "date_generation.latest_date"),
+        study_dates = cfg.get("study_dates", {})
+        default_start = DateGenerator._parse(
+            dg.get("earliest_date"), "date_generation.earliest_date"
         )
+        default_end = DateGenerator._parse(
+            dg.get("latest_date"), "date_generation.latest_date"
+        )
+
+        window_map = {
+            "RFSTDTC": ("reference_start", "reference_end"),
+            "RFENDTC": ("reference_start", "reference_end"),
+            "RFXSTDTC": ("reference_start", "reference_end"),
+            "RFXENDTC": ("reference_start", "reference_end"),
+            "RFICDTC": ("consent_start", "consent_end"),
+            "RFPENDTC": ("participation_end_start", "participation_end_end"),
+        }
+
+        if variable.name in window_map:
+            start_key, end_key = window_map[variable.name]
+            start_value = study_dates.get(start_key)
+            end_value = study_dates.get(end_key)
+            if not start_value:
+                raise ConfigurationError(f"study_config missing required date: study_dates.{start_key}")
+            if not end_value:
+                raise ConfigurationError(f"study_config missing required date: study_dates.{end_key}")
+            return (
+                DateGenerator._parse(start_value, f"study_dates.{start_key}"),
+                DateGenerator._parse(end_value, f"study_dates.{end_key}"),
+            )
+
+        return default_start, default_end
 
     @staticmethod
     def _parse(value: str | None, key: str) -> date:

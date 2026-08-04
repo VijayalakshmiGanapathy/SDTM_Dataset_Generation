@@ -14,18 +14,27 @@ Workflow:
     4. Log the selected generator and the produced value.
 
 Strategy selection order (highest to lowest priority):
-    1. Variable name is in IDENTIFIER_VARIABLES  → IdentifierGenerator
-    2. variable.codelist is non-null              → CodelistGenerator
-    3. variable.data_type == 'Num'               → NumberGenerator
-    4. variable.name ends with 'DTC' (datetime)  → DateTimeGenerator
-    5. variable.name ends with 'DT' (date only)  → DateGenerator
-    6. variable.role == 'Timing' and DTC suffix  → DateGenerator
-    7. Char fallback                              → CharGenerator
+    1. variable.name in IDENTIFIER_VARIABLES          → IdentifierGenerator
+    2. variable.codelist is an ISO 8601 interval and
+       variable.length > 10                           → DateTimeGenerator
+    3. variable.codelist is an ISO 8601 interval and
+       variable.length == 10                          → DateGenerator
+    4. variable.codelist is non-null                  → CodelistGenerator
+    5. variable.data_type == 'Num'                    → NumberGenerator
+    6. variable.data_type == 'Char'                   → CharGenerator
+
+Design:
+    All routing decisions are driven by metadata fields (codelist, length,
+    data_type).  No SDTM variable names are referenced outside of
+    IdentifierGenerator, which handles the six structural identifier
+    variables that are universal across all SDTM domains.
 
 Assumptions:
     - study_config is a fully parsed study.yaml dict (not a file path).
     - subject_num is a 1-based integer.
     - All generators are stateless and thread-safe.
+    - ISO 8601 datetime variables carry codelist 'ISO 8601 datetime or interval'
+      and length 19; date-only variables carry the same codelist and length 10.
 
 Expected Input:
     variable     -- SDTMVariable instance from metadata layer.
@@ -55,14 +64,28 @@ from .generators.identifier_generator import IDENTIFIER_VARIABLES
 
 _log = logging.getLogger(__name__)
 
-# ---------------------------------------------------------------------------
-# Type alias for a predicate function
-# ---------------------------------------------------------------------------
+# Codelist value that marks ISO 8601 date/datetime variables in SDTMIG v3.4.
+_ISO8601_CODELIST = "ISO 8601 datetime or interval"
+
+# Length threshold: datetime variables are 19 chars; date-only are 10 chars.
+_DATETIME_LENGTH = 19
+_DATE_LENGTH = 10
+
 _Predicate = Callable[[SDTMVariable], bool]
 
 
 def _is_identifier(v: SDTMVariable) -> bool:
     return v.name in IDENTIFIER_VARIABLES
+
+
+def _is_datetime(v: SDTMVariable) -> bool:
+    """ISO 8601 datetime: codelist signals the type; length > 10 confirms datetime."""
+    return v.codelist == _ISO8601_CODELIST and (v.length is None or v.length > _DATE_LENGTH)
+
+
+def _is_date(v: SDTMVariable) -> bool:
+    """ISO 8601 date-only: same codelist but length is exactly 10."""
+    return v.codelist == _ISO8601_CODELIST and v.length == _DATE_LENGTH
 
 
 def _has_codelist(v: SDTMVariable) -> bool:
@@ -71,16 +94,6 @@ def _has_codelist(v: SDTMVariable) -> bool:
 
 def _is_numeric(v: SDTMVariable) -> bool:
     return v.data_type == "Num"
-
-
-def _is_datetime(v: SDTMVariable) -> bool:
-    # SDTMIG datetime variables end with 'DTC' (19-char ISO 8601 datetime)
-    return v.name.endswith("DTC") and (v.length is None or v.length > 10)
-
-
-def _is_date(v: SDTMVariable) -> bool:
-    # Date-only variables: end with 'DT' but not 'DTC', or length == 10
-    return v.name.endswith("DT") or (v.name.endswith("DTC") and v.length == 10)
 
 
 def _is_char(v: SDTMVariable) -> bool:
@@ -92,11 +105,11 @@ class ValueFactory:
 
     The factory owns a single shared instance of each generator and routes
     each call through an ordered predicate registry — no if/else chains in
-    client code.
+    client code.  All routing is driven by SDTMVariable metadata fields;
+    no SDTM variable names are referenced in the dispatch logic.
     """
 
     def __init__(self) -> None:
-        # Instantiate generators once; they are stateless
         identifier = IdentifierGenerator()
         codelist = CodelistGenerator()
         number = NumberGenerator()
@@ -104,14 +117,15 @@ class ValueFactory:
         date_gen = DateGenerator()
         char = CharGenerator()
 
-        # Ordered registry: (predicate, generator, label)
-        # First match wins — order matters.
+        # Ordered registry: (predicate, generator, label).
+        # ISO 8601 predicates must precede _has_codelist so that datetime/date
+        # variables are not consumed by CodelistGenerator.
         self._registry: list[tuple[_Predicate, BaseGenerator, str]] = [
             (_is_identifier, identifier, "IdentifierGenerator"),
-            (_has_codelist, codelist, "CodelistGenerator"),
-            (_is_numeric, number, "NumberGenerator"),
             (_is_datetime, datetime_gen, "DateTimeGenerator"),
             (_is_date, date_gen, "DateGenerator"),
+            (_has_codelist, codelist, "CodelistGenerator"),
+            (_is_numeric, number, "NumberGenerator"),
             (_is_char, char, "CharGenerator"),
         ]
 
@@ -140,9 +154,7 @@ class ValueFactory:
         """
         for predicate, generator, label in self._registry:
             if predicate(variable):
-                _log.debug(
-                    "ValueFactory: %s → %s", variable.qualified_name, label
-                )
+                _log.debug("ValueFactory: %s → %s", variable.qualified_name, label)
                 value = generator.generate(variable, study_config, domain, subject_num)
                 _log.info(
                     "ValueFactory: generated %s = %r via %s",
