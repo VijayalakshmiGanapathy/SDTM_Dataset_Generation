@@ -6,6 +6,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 from ttl_converter.exceptions import ConfigurationError
+import shared_paths
 
 
 @dataclass(frozen=True)
@@ -35,8 +36,9 @@ class ConverterSettings:
     @classmethod
     def default(cls) -> "ConverterSettings":
         """Build settings relative to the package's project root."""
-        root = Path(__file__).resolve().parents[1]
-        config = root / "config"
+        shared_paths.refresh()
+        root = shared_paths.PROJECT_ROOT
+        config = root / "dataset_generation" / "config"
         metadata = config / "metadata"
         return cls(
             project_root=root,
@@ -44,7 +46,7 @@ class ConverterSettings:
             variables_dir=metadata / "variables",
             study_path=config / "study" / "study.yaml",
             terminology_path=config / "terminology" / "default.yaml",
-            output_dir=root / "data" / "output",
+            output_dir=shared_paths.OUTPUT_DIR,
         )
 
     @property
@@ -73,7 +75,7 @@ class ConverterSettings:
                 f"<rule_id>_Invalid: '{input_folder}'."
             )
         filename = f"{rule_id}_{suffix}{self.ttl_extension}"
-        return input_folder.parent / self.ttl_directory_name / filename
+        return self.output_dir / self.ttl_directory_name / filename
 
     def validate(self) -> None:
         """Validate required converter configuration paths."""

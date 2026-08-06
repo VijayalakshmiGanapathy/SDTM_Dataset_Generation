@@ -1,0 +1,7 @@
+@prefix sdtmig: <http://rdf.cdisc.org/std/sdtmig-3-4#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://care2data.com/kwalify/TEST01/SDTM/DM/1> a sdtmig:Dataset.DM ;
+    sdtmig:Column.DM.AGE 42.0 ;
+    sdtmig:Column.DM.STUDYID "TEST01"^^xsd:string .
+

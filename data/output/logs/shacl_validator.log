@@ -28,3 +28,11 @@
 2026-08-06 17:27:31,836 | INFO    | shacl_validator | SHACL validation completed: conforms=False report=E:\Care2Data\Dataset_Generation\data\output\SD0002\reports\SD0002_invalid_shacl_report.ttl
 2026-08-06 17:27:31,836 | INFO    | shacl_validator | Total SHACL validator execution completed in 561.17 sec
 2026-08-06 17:27:31,837 | INFO    | shacl_validator | Validation finished: conforms=False report=E:\Care2Data\Dataset_Generation\data\output\SD0002\reports\SD0002_invalid_shacl_report.ttl
+2026-08-06 22:53:57,191 | INFO    | shacl_validator | Starting Total SHACL validator execution
+2026-08-06 22:53:57,208 | INFO    | shacl_validator | Loading RDF data graph: E:\Care2Data\Dataset_Generation\data\output\ttl\SD0002_valid.ttl
+2026-08-06 22:54:01,970 | INFO    | shacl_validator | Loading SHACL shapes graph: E:\Care2Data\Dataset_Generation\data\input\SD0002.ttl
+2026-08-06 22:54:02,915 | INFO    | shacl_validator | Starting SHACL validation
+2026-08-06 22:56:26,804 | INFO    | shacl_validator | SHACL validation completed in 143.89 sec
+2026-08-06 22:56:27,080 | INFO    | shacl_validator | SHACL validation completed: conforms=True report=E:\Care2Data\Dataset_Generation\data\output\SD0002\reports\SD0002_valid_shacl_report.ttl
+2026-08-06 22:56:27,081 | INFO    | shacl_validator | Total SHACL validator execution completed in 149.89 sec
+2026-08-06 22:56:27,081 | INFO    | shacl_validator | Validation finished: conforms=True report=E:\Care2Data\Dataset_Generation\data\output\SD0002\reports\SD0002_valid_shacl_report.ttl

@@ -21,7 +21,7 @@ def test_rule_paths_are_derived_from_settings(settings):
         settings.input_dir / "SD0002.ttl"
     )
     assert settings.data_path("sd0002", "VALID") == (
-        settings.output_dir / "SD0002" / "ttl" / "SD0002_valid.ttl"
+        settings.output_dir / "ttl" / "SD0002_valid.ttl"
     )
     assert settings.report_path("sd0002", "INVALID") == (
         settings.output_dir

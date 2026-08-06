@@ -27,14 +27,14 @@ import logging
 import random
 from typing import Any
 
-from config import settings
-from config.terminology.providers import (
+from dataset_generation.config import settings
+from dataset_generation.config.terminology.providers import (
     HierarchicalTerminologyProvider,
     TerminologyProviderRegistry,
 )
-from config.terminology.repository import TerminologyRepository
-from models.variable import SDTMVariable
-from utils.exceptions import ConfigurationError, DatasetGenerationError
+from dataset_generation.config.terminology.repository import TerminologyRepository
+from dataset_generation.models.variable import SDTMVariable
+from dataset_generation.utils.exceptions import ConfigurationError, DatasetGenerationError
 from .base_generator import BaseGenerator
 
 
@@ -47,7 +47,7 @@ class TerminologyProvider:
         registry: TerminologyProviderRegistry | None = None,
     ) -> None:
         self._study_config = study_config or {}
-        self._repository = TerminologyRepository(settings.PROJECT_ROOT / "config" / "terminology")
+        self._repository = TerminologyRepository(settings.CONFIG_DIR / "terminology")
         self._registry = registry or TerminologyProviderRegistry.with_defaults()
         self._registry.register(
             HierarchicalTerminologyProvider.from_repository(

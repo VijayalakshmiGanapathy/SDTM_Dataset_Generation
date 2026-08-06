@@ -1,5 +1,5 @@
 """SDTM value generation layer — public API."""
 
-from .value_factory import ValueFactory
+from .core import DatasetGenerator, RecordBuilder, ValueFactory
 
-__all__ = ["ValueFactory"]
+__all__ = ["DatasetGenerator", "RecordBuilder", "ValueFactory"]

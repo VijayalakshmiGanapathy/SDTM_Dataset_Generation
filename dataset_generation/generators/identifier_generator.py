@@ -25,8 +25,8 @@ Expected Output: str
 import logging
 from typing import Any
 
-from models.variable import SDTMVariable
-from utils.exceptions import ConfigurationError
+from dataset_generation.models.variable import SDTMVariable
+from dataset_generation.utils.exceptions import ConfigurationError
 from .base_generator import BaseGenerator
 
 _log = logging.getLogger(__name__)

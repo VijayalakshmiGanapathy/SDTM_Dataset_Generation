@@ -6,6 +6,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 from shacl_validator.exceptions import ConfigurationError
+import shared_paths
 
 
 @dataclass(frozen=True)
@@ -24,11 +25,12 @@ class ValidatorSettings:
     @classmethod
     def default(cls) -> "ValidatorSettings":
         """Create settings relative to the enclosing project root."""
-        root = Path(__file__).resolve().parents[1]
-        output = root / "data" / "output"
+        shared_paths.refresh()
+        root = shared_paths.PROJECT_ROOT
+        output = shared_paths.OUTPUT_DIR
         return cls(
             project_root=root,
-            input_dir=root / "data" / "input",
+            input_dir=shared_paths.INPUT_DIR,
             output_dir=output,
             log_dir=output / "logs",
         )
@@ -49,7 +51,6 @@ class ValidatorSettings:
         normalized_type = self._dataset_type(dataset_type)
         return (
             self.output_dir
-            / normalized_rule
             / "ttl"
             / f"{normalized_rule}_{normalized_type.lower()}.ttl"
         )

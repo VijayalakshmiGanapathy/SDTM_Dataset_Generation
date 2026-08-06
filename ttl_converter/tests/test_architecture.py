@@ -21,7 +21,9 @@ def test_default_settings_resolve_all_converter_paths():
     settings = ConverterSettings.default()
 
     assert settings.variables_dir == settings.metadata_dir / "variables"
-    assert settings.study_path == settings.project_root / "config" / "study" / "study.yaml"
+    assert settings.study_path == (
+        settings.project_root / "dataset_generation" / "config" / "study" / "study.yaml"
+    )
     assert settings.terminology_path.name == "default.yaml"
     assert settings.output_dir == settings.project_root / "data" / "output"
     assert settings.csv_extension == ".csv"
@@ -32,7 +34,7 @@ def test_output_path_is_centralized(tmp_path):
     folder = tmp_path / "SD0002" / "SD0002_Valid"
 
     assert settings.ttl_output_path(folder) == (
-        folder.parent / settings.ttl_directory_name / "SD0002_valid.ttl"
+        settings.output_dir / settings.ttl_directory_name / "SD0002_valid.ttl"
     )
 
 

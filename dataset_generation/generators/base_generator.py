@@ -19,7 +19,7 @@ Expected Output:
 from abc import ABC, abstractmethod
 from typing import Any
 
-from models.variable import SDTMVariable
+from dataset_generation.models.variable import SDTMVariable
 
 
 class BaseGenerator(ABC):

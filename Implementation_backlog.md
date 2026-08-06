@@ -569,6 +569,23 @@ Definition of Done
   - Summary: Added the SDTMIG v3.4 RELSPEC Relationship domain and all six variables in canonical order with labels, character/numeric datatypes, roles, core designations, assigned origins, codelists, lengths, and explicit null formats. Added a reusable record-backed SPECIMEN GENEALOGY configuration using CDISC C78734/C111114 specimen terminology. Ten configured records form five subject-level two-generation genealogies; each root has no parent and LEVEL 1, while each child references an existing REFID within the same USUBJID and has LEVEL 2. The existing generic identifier_subject_schedule assigns each genealogy to an existing generated DM subject without RELSPEC-specific Python or generator changes.
   - Verification: `.\venv\Scripts\python.exe -m pytest tests/dataset_generation/generators/test_relspec_terminology.py -q --basetemp=.test-tmp-relspec/domain -p no:cacheprovider` (3 passed); metadata loader reports 62 domains and loads all 6 RELSPEC variables; standalone SD0002/RELSPEC valid pipeline generated 10 rows across 5 subjects with zero missing DM subjects and zero genealogy violations; standalone invalid pipeline generated 15 rows and every row contains a required-variable violation. No unrelated domain pipeline or full regression suite was run because no shared implementation component changed.
 * IMP-4081 Complete remaining SDTM domains
+* IMP-4082 Dataset Generation Project Structure Refactoring ✅
+  - Status: Completed
+  - Completed On: 2026-08-06
+  - Verified the user-relocated `analyzers`, `config`, `models`, `mutators`, `tests`, `utils`, `main.py`, and `pipeline.py` under `dataset_generation/` without moving them again.
+  - Added `dataset_generation/core/` for `DatasetGenerator`, `RecordBuilder`, and `ValueFactory`; domain generators remain in `dataset_generation/generators/`.
+  - Preserved the former `dataset_generation.dataset_generator`, `record_builder`, and `value_factory` APIs through compatibility exports.
+  - Updated package imports, exports, relocated configuration paths, TTL converter configuration paths, and location-sensitive test imports.
+  - Removed five true duplicate tests, retaining organized and more complete versions; retained both value-factory suites because they cover different behavior.
+  - Verification: Dataset Generation 84 passed / 2 pre-existing completion-log failures; TTL Converter 17 passed; SHACL Validator 31 passed.
+* IMP-4083 Centralize Shared Data Paths ✅
+  - Status: Completed
+  - Completed On: 2026-08-06
+  - Added `shared_paths.py` as the single authority for project root, shared `data/input`, `data/output`, `data/static`, logs, global TTL output, rule dataset directories, and rule report directories.
+  - Dataset Generation retains its settings API while delegating shared locations; obsolete `dataset_generation/data` logger and terminology assumptions were removed.
+  - TTL Converter reads rule CSV folders under shared output and writes merged graphs to `data/output/ttl/`.
+  - SHACL Validator reads graphs from `data/output/ttl/` and writes reports under `data/output/<RuleID>/reports/`.
+  - Verification: shared path/configuration tests 70 passed; Dataset Generation 131 passed / 2 pre-existing completion-log failures; TTL Converter 17 passed; SHACL Validator 31 passed.
 
 **Deliverable**
 
@@ -616,6 +633,12 @@ Definition of Done
 * IMP-6004 Triple Generator
 * IMP-6005 Turtle Writer
 * IMP-6006 Batch Conversion
+* IMP-6007 Consolidate TTL Converter Tests ✅
+  - Status: Completed
+  - Moved `test_converter.py`, `test_csv_loader.py`, and `test_metadata_loader.py` from `tests/ttl_converter/` to `ttl_converter/tests/`.
+  - No test logic, imports, production code, or pytest configuration changes were required.
+  - Removed the empty central `tests/ttl_converter/` directory.
+  - Verification: `.\venv\Scripts\python.exe -m pytest ttl_converter\tests -q --tb=short -p no:cacheprovider --basetemp=.ttl-consolidation-tests` (17 passed).
 
 **Output**
 
@@ -647,6 +670,20 @@ Output/
 **Deliverable**
 
 * SHACL validation results.
+
+---
+
+# Project Cleanup
+
+**Status:** ✅ Completed (2026-08-06)
+
+### Tasks
+
+* Completed dependency, dynamic-reference, configuration, duplicate, dead-code, obsolete-script, and temporary-artifact audit.
+* Removed only confirmed unused scripts, empty duplicate package files, bytecode, caches, and test workspaces.
+* Preserved all protected artifacts and backward-compatible modules.
+* Cleanup evidence: `PROJECT_CLEANUP_REPORT.md`.
+* Regression: RDF/TTL 5 passed; SHACL 7 passed; Dataset Generation 9 passed before timeout, with focused pipeline 25 passed / 2 existing completion-log assertion failures.
 
 ---
 
