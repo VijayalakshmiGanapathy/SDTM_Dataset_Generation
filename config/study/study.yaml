@@ -9,7 +9,7 @@
 #   belong here.
 #
 # Usage:
-#   ValueFactory reads this file alongside metadata/variables/<DOMAIN>.yaml
+#   ValueFactory reads this file alongside config/metadata/variables/<DOMAIN>.yaml
 #   to produce valid SDTM records for any domain without code changes.
 #
 # Scope:
@@ -267,7 +267,19 @@ date_generation:
 
 
 # =============================================================================
-# 13. RANDOMIZATION
+# 13. DURATION GENERATION
+# =============================================================================
+# Bounds for generic ISO 8601 duration values. A duration is generated from
+# day and hour components without reference to a specific SDTM domain.
+duration_generation:
+  min_days: 0
+  max_days: 30
+  min_hours: 0
+  max_hours: 23
+
+
+# =============================================================================
+# 14. RANDOMIZATION
 # =============================================================================
 
 randomization:
@@ -289,6 +301,11 @@ randomization:
 
 generation:
   record_count: 10                         # Default number of records per dataset
+  identifier_subject_schedule:             # Optional row-to-subject identifier mapping
+    RELREC: [1, 1, 2, 2, 3, 3, 4, 4, 5, 5]
+    RELSPEC: [1, 1, 2, 2, 3, 3, 4, 4, 5, 5]
+  related_identifier_subject_schedule:     # Optional related-subject identifier mapping
+    RELSUB: [2, 1, 4, 3, 6, 5, 8, 7, 10, 9]
   random_seed: 42                          # Fixed seed for reproducible generation
   locale: en_US                            # Locale for Faker and locale-sensitive values
   timezone: UTC                            # Timezone for all datetime generation
@@ -307,5 +324,3 @@ generation:
 # in study.yaml only when they are truly study-specific.
 
 controlled_terminology: {}
-
-

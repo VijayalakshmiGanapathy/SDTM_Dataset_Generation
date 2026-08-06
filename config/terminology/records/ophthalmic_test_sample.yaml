@@ -1,0 +1,97 @@
+version: sample-ophthalmic-tests-v1
+source: representative configurable ophthalmic-test terminology
+
+records:
+  - focus_identifier: LEFT EYE
+    group_identifier: OE-GRP-01
+    link_identifier: OE-IMAGE-01
+    link_group: OE-SESSION-01
+    code: CORNEA
+    name: CORNEAL EXAMINATION
+    detail: CORNEAL CLARITY ASSESSMENT
+    category: OPHTHALMIC EXAMINATION
+    subcategory: ANTERIOR SEGMENT
+    original_result: CLEAR
+    original_unit: null
+    original_lower_limit: null
+    original_upper_limit: null
+    standardized_result: CLEAR
+    standardized_numeric_result: null
+    standardized_unit: null
+    standardized_lower_limit: null
+    standardized_upper_limit: null
+    standard_character_range: CLEAR
+    reference_indicator: NORMAL
+    result_category: NORMAL
+    status: null
+    reason_not_done: null
+    external_file_path: null
+    location: CORNEA
+    laterality: LEFT
+    directionality: ANTERIOR
+    portion: ENTIRE
+    method: SLIT LAMP BIOMICROSCOPY
+    evaluator: INVESTIGATOR
+    evaluator_identifier: OPHTHALMOLOGIST 1
+  - focus_identifier: RIGHT EYE
+    group_identifier: OE-GRP-02
+    link_identifier: OE-IMAGE-02
+    link_group: OE-SESSION-01
+    code: FUNDUS
+    name: FUNDUS EXAMINATION
+    detail: RETINAL FUNDUS ASSESSMENT
+    category: OPHTHALMIC EXAMINATION
+    subcategory: POSTERIOR SEGMENT
+    original_result: NORMAL
+    original_unit: null
+    original_lower_limit: null
+    original_upper_limit: null
+    standardized_result: NORMAL
+    standardized_numeric_result: null
+    standardized_unit: null
+    standardized_lower_limit: null
+    standardized_upper_limit: null
+    standard_character_range: NORMAL
+    reference_indicator: NORMAL
+    result_category: NORMAL
+    status: null
+    reason_not_done: null
+    external_file_path: null
+    location: RETINA
+    laterality: RIGHT
+    directionality: POSTERIOR
+    portion: ENTIRE
+    method: DIRECT OPHTHALMOSCOPY
+    evaluator: INVESTIGATOR
+    evaluator_identifier: OPHTHALMOLOGIST 1
+  - focus_identifier: RIGHT EYE
+    group_identifier: OE-GRP-03
+    link_identifier: OE-IMAGE-03
+    link_group: OE-SESSION-02
+    code: OPTICDSC
+    name: OPTIC DISC EXAMINATION
+    detail: OPTIC DISC APPEARANCE ASSESSMENT
+    category: OPHTHALMIC EXAMINATION
+    subcategory: OPTIC NERVE
+    original_result: CUP-TO-DISC RATIO WITHIN NORMAL LIMITS
+    original_unit: null
+    original_lower_limit: null
+    original_upper_limit: null
+    standardized_result: NORMAL
+    standardized_numeric_result: null
+    standardized_unit: null
+    standardized_lower_limit: null
+    standardized_upper_limit: null
+    standard_character_range: NORMAL
+    reference_indicator: NORMAL
+    result_category: NORMAL
+    status: null
+    reason_not_done: null
+    external_file_path: null
+    location: OPTIC DISC
+    laterality: RIGHT
+    directionality: POSTERIOR
+    portion: ENTIRE
+    method: FUNDUS PHOTOGRAPHY
+    evaluator: INDEPENDENT ASSESSOR
+    evaluator_identifier: CERTIFIED ASSESSOR 1

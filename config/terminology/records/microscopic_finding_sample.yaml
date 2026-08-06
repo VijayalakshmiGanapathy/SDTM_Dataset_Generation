@@ -1,0 +1,61 @@
+version: sample-microscopic-findings-v1
+source: representative configurable microscopic-finding terminology
+
+records:
+  - group_identifier: HIST-GRP-01
+    reference_identifier: TISSUE-SPEC-01
+    code: TUMCELL
+    name: TUMOR CELL PERCENTAGE
+    detail: PERCENTAGE OF VIABLE TUMOR CELLS
+    category: HISTOPATHOLOGY
+    subcategory: TUMOR CONTENT
+    original_result: "65"
+    unit: "%"
+    standardized_result: "65"
+    standardized_numeric_result: 65
+    result_category: ADEQUATE
+    vendor: CENTRAL PATHOLOGY LABORATORY
+    specimen: TISSUE
+    specimen_condition: ACCEPTABLE
+    location: LUNG
+    laterality: LEFT
+    directionality: UPPER
+    method: HEMATOXYLIN AND EOSIN MICROSCOPY
+  - group_identifier: IHC-GRP-01
+    reference_identifier: TISSUE-SPEC-02
+    code: KI67IDX
+    name: KI-67 PROLIFERATION INDEX
+    detail: POSITIVE TUMOR CELL NUCLEI
+    category: IMMUNOHISTOCHEMISTRY
+    subcategory: PROLIFERATION MARKER
+    original_result: "35"
+    unit: "%"
+    standardized_result: "35"
+    standardized_numeric_result: 35
+    result_category: POSITIVE
+    vendor: CENTRAL PATHOLOGY LABORATORY
+    specimen: TISSUE
+    specimen_condition: ACCEPTABLE
+    location: LUNG
+    laterality: RIGHT
+    directionality: LOWER
+    method: IMMUNOHISTOCHEMISTRY
+  - group_identifier: GRADE-GRP-01
+    reference_identifier: TISSUE-SPEC-03
+    code: HISTGRD
+    name: HISTOLOGIC GRADE
+    detail: DIFFERENTIATION GRADE SCORE
+    category: HISTOPATHOLOGY
+    subcategory: TUMOR GRADE
+    original_result: "2"
+    unit: grade
+    standardized_result: "2"
+    standardized_numeric_result: 2
+    result_category: INTERMEDIATE
+    vendor: CENTRAL PATHOLOGY LABORATORY
+    specimen: TISSUE
+    specimen_condition: ACCEPTABLE
+    location: LYMPH NODE
+    laterality: null
+    directionality: null
+    method: LIGHT MICROSCOPY

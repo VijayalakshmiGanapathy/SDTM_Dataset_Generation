@@ -1,0 +1,14 @@
+version: sample-trial-arms-v1
+source: configurable trial-arm element paths aligned with study configuration
+
+records:
+  - {arm_code: A, arm: XYZ-001 100mg, element_order: 1, element_code: SCRN, element: SCREENING, branch: null, transition: SUBJECT MEETS RANDOMIZATION CRITERIA, epoch: SCREENING}
+  - {arm_code: A, arm: XYZ-001 100mg, element_order: 2, element_code: TRT100, element: XYZ-001 100MG TREATMENT, branch: null, transition: COMPLETION OF PLANNED TREATMENT, epoch: TREATMENT}
+  - {arm_code: A, arm: XYZ-001 100mg, element_order: 3, element_code: FU, element: SAFETY FOLLOW-UP, branch: null, transition: null, epoch: FOLLOW-UP}
+  - {arm_code: B, arm: XYZ-001 200mg, element_order: 1, element_code: SCRN, element: SCREENING, branch: null, transition: SUBJECT MEETS RANDOMIZATION CRITERIA, epoch: SCREENING}
+  - {arm_code: B, arm: XYZ-001 200mg, element_order: 2, element_code: TRT200, element: XYZ-001 200MG TREATMENT, branch: null, transition: COMPLETION OF PLANNED TREATMENT, epoch: TREATMENT}
+  - {arm_code: B, arm: XYZ-001 200mg, element_order: 3, element_code: FU, element: SAFETY FOLLOW-UP, branch: null, transition: null, epoch: FOLLOW-UP}
+  - {arm_code: P, arm: Placebo, element_order: 1, element_code: SCRN, element: SCREENING, branch: null, transition: SUBJECT MEETS RANDOMIZATION CRITERIA, epoch: SCREENING}
+  - {arm_code: P, arm: Placebo, element_order: 2, element_code: PBO, element: PLACEBO TREATMENT, branch: null, transition: COMPLETION OF PLANNED TREATMENT, epoch: TREATMENT}
+  - {arm_code: P, arm: Placebo, element_order: 3, element_code: FU, element: SAFETY FOLLOW-UP, branch: null, transition: null, epoch: FOLLOW-UP}
+  - {arm_code: SCRNFAIL, arm: Screen Failure, element_order: 1, element_code: SCRN, element: SCREENING, branch: SUBJECT DOES NOT MEET RANDOMIZATION CRITERIA, transition: null, epoch: SCREENING}

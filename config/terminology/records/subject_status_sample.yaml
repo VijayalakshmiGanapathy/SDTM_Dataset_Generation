@@ -1,0 +1,8 @@
+version: sample-subject-status-v1
+source: representative configurable subject-status terminology
+
+records:
+  - {group_identifier: SURVIVAL-FOLLOWUP, code: SURVSTAT, name: SURVIVAL STATUS, category: SUBJECT STATUS, subcategory: SURVIVAL FOLLOW-UP, original_result: ALIVE, standardized_result: ALIVE, status: null, reason_not_done: null, evaluator: INVESTIGATOR}
+  - {group_identifier: SURVIVAL-FOLLOWUP, code: SURVSTAT, name: SURVIVAL STATUS, category: SUBJECT STATUS, subcategory: SURVIVAL FOLLOW-UP, original_result: DEAD, standardized_result: DEAD, status: null, reason_not_done: null, evaluator: INVESTIGATOR}
+  - {group_identifier: SURVIVAL-FOLLOWUP, code: SURVSTAT, name: SURVIVAL STATUS, category: SUBJECT STATUS, subcategory: SURVIVAL FOLLOW-UP, original_result: LOST TO FOLLOW-UP, standardized_result: LOST TO FOLLOW-UP, status: null, reason_not_done: null, evaluator: INVESTIGATOR}
+  - {group_identifier: SURVIVAL-FOLLOWUP, code: SURVSTAT, name: SURVIVAL STATUS, category: SUBJECT STATUS, subcategory: SURVIVAL FOLLOW-UP, original_result: UNKNOWN, standardized_result: UNKNOWN, status: null, reason_not_done: null, evaluator: INVESTIGATOR}

@@ -1,0 +1,400 @@
+
+
+
+
+EG:
+  STUDYID:
+    label: Study Identifier
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  DOMAIN:
+    label: Domain Abbreviation
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: EG
+    length: 2
+
+  USUBJID:
+    label: Unique Subject Identifier
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  SPDEVID:
+    label: Sponsor Device Identifier
+    role: Identifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  EGSEQ:
+    label: Sequence Number
+    role: Identifier
+    core: Req
+    data_type: Num
+    origin: Assigned
+    codelist: null
+    length: 8
+
+  EGGRPID:
+    label: Group ID
+    role: Identifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  EGREFID:
+    label: ECG Reference ID
+    role: Identifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  EGSPID:
+    label: Sponsor-Defined Identifier
+    role: Identifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 200
+
+  EGBEATNO:
+    label: ECG Beat Number
+    role: Identifier
+    core: Perm
+    data_type: Num
+    origin: Assigned
+    codelist: null
+    length: 8
+
+  EGTESTCD:
+    label: ECG Test or Examination Short Name
+    role: Topic
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: ECG TEST
+    length: 8
+
+  EGTEST:
+    label: ECG Test or Examination Name
+    role: Synonym Qualifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: ECG TEST
+    length: 40
+
+  EGCAT:
+    label: Category for ECG
+    role: Grouping Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: ECG TEST
+    length: 200
+
+  EGSCAT:
+    label: Subcategory for ECG
+    role: Grouping Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: ECG TEST
+    length: 200
+
+  EGPOS:
+    label: ECG Position of Subject
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: POSITION
+    length: 40
+
+  EGORRES:
+    label: Result or Finding in Original Units
+    role: Result Qualifier
+    core: Exp
+    data_type: Char
+    origin: CRF
+    codelist: ECG TEST
+    length: 200
+
+  EGORRESU:
+    label: Original Units
+    role: Variable Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: ECG TEST
+    length: 40
+
+  EGSTRESC:
+    label: Character Result/Finding in Std Format
+    role: Result Qualifier
+    core: Exp
+    data_type: Char
+    origin: Derived
+    codelist: ECG TEST
+    length: 200
+
+  EGSTRESN:
+    label: Numeric Result/Finding in Standard Units
+    role: Result Qualifier
+    core: Perm
+    data_type: Num
+    origin: Derived
+    codelist: ECG TEST
+    length: 8
+
+  EGSTRESU:
+    label: Standard Units
+    role: Variable Qualifier
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: ECG TEST
+    length: 40
+
+  EGSTAT:
+    label: Completion Status
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: ND
+    length: 20
+
+  EGREASND:
+    label: Reason ECG Not Done
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 200
+
+  EGXFN:
+    label: ECG External File Path
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: Vendor
+    codelist: null
+    length: 200
+
+  EGNAM:
+    label: Vendor Name
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: Vendor
+    codelist: ECG TEST
+    length: 200
+
+  EGMETHOD:
+    label: Method of Test or Examination
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: ECG TEST
+    length: 40
+
+  EGLEAD:
+    label: Lead Location Used for Measurement
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: ECG TEST
+    length: 40
+
+  EGLOBXFL:
+    label: Last Observation Before Exposure Flag
+    role: Record Qualifier
+    core: Exp
+    data_type: Char
+    origin: Derived
+    codelist: NY
+    length: 1
+
+  EGBLFL:
+    label: Baseline Flag
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: NY
+    length: 1
+
+  EGDRVFL:
+    label: Derived Flag
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: NY
+    length: 1
+
+  EGEVAL:
+    label: Evaluator
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: EVAL
+    length: 40
+
+  EGEVALID:
+    label: Evaluator Identifier
+    role: Variable Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: MEDEVAL
+    length: 40
+
+  EGCLSIG:
+    label: Clinically Significant, Collected
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: NY
+    length: 1
+
+  EGREPNUM:
+    label: Repetition Number
+    role: Record Qualifier
+    core: Perm
+    data_type: Num
+    origin: Assigned
+    codelist: null
+    length: 8
+
+  VISITNUM:
+    label: Visit Number
+    role: Timing
+    core: Exp
+    data_type: Num
+    origin: Assigned
+    codelist: null
+    length: 8
+
+  VISIT:
+    label: Visit Name
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  VISITDY:
+    label: Planned Study Day of Visit
+    role: Timing
+    core: Perm
+    data_type: Num
+    origin: Derived
+    codelist: null
+    length: 8
+
+  TAETORD:
+    label: Planned Order of Element within Arm
+    role: Timing
+    core: Perm
+    data_type: Num
+    origin: Assigned
+    codelist: null
+    length: 8
+
+  EPOCH:
+    label: Epoch
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: EPOCH
+    length: 40
+
+  EGDTC:
+    label: Date/Time of ECG
+    role: Timing
+    core: Exp
+    data_type: Char
+    origin: CRF
+    codelist: ISO 8601 datetime or interval
+    length: 19
+
+  EGDY:
+    label: Study Day of ECG
+    role: Timing
+    core: Perm
+    data_type: Num
+    origin: Derived
+    codelist: null
+    length: 8
+
+  EGTPT:
+    label: Planned Time Point Name
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  EGTPTNUM:
+    label: Planned Time Point Number
+    role: Timing
+    core: Perm
+    data_type: Num
+    origin: Assigned
+    codelist: null
+    length: 8
+
+  EGELTM:
+    label: Planned Elapsed Time from Time Point Ref
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: ISO 8601 duration
+    length: 20
+
+  EGTPTREF:
+    label: Time Point Reference
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  EGRFTDTC:
+    label: Date/Time of Reference Time Point
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: ISO 8601 datetime or interval
+    length: 19

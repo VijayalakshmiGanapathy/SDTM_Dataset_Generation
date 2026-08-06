@@ -1,0 +1,25 @@
+version: sample-biospecimen-events-v1
+source: representative configurable biospecimen-event terminology
+
+records:
+  - reported_term: RECEIPT AT CENTRAL LABORATORY
+    standardized_term: SPECIMEN RECEIPT
+    category: TRANSPORT
+    subcategory: RECEIPT
+    location: OTHER
+    accountable_party: CENTRAL LABORATORY
+    party_identifier: CENTRAL-LAB-01
+  - reported_term: CENTRIFUGATION
+    standardized_term: SPECIMEN PROCESSING
+    category: PREPARATION
+    subcategory: CENTRIFUGATION
+    location: OTHER
+    accountable_party: SITE LABORATORY
+    party_identifier: SITE-LAB-01
+  - reported_term: CRYOPRESERVATION
+    standardized_term: SPECIMEN STORAGE
+    category: STORAGE
+    subcategory: FROZEN STORAGE
+    location: OTHER
+    accountable_party: BIOREPOSITORY
+    party_identifier: BIOBANK-01

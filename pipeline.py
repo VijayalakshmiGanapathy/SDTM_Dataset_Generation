@@ -29,6 +29,7 @@ from models.domain_model import DomainModel
 from mutators.sd0002_mutator import SD0002Mutator
 from utils.exceptions import ConfigurationError, DatasetGenerationError, FrameworkError
 from utils.file_utils import assert_file_exists, ensure_dir
+from utils.logger import Timer
 
 _log = logging.getLogger(__name__)
 
@@ -166,11 +167,14 @@ class ValidDatasetPipeline:
         output_dir = settings.csv_valid_dir(rule_id)
         _log.info("ValidDatasetPipeline: output directory=%s", output_dir)
 
-        csv_path = self._generator.generate(domain_model, study_config, output_dir)
+        with Timer(f"{domain.upper()} dataset generated"):
+            csv_path = self._generator.generate(
+                domain_model, study_config, output_dir
+            )
         _log.info("ValidDatasetPipeline: dataset written to %s", csv_path)
 
         _log.info(
-            "ValidDatasetPipeline: completed rule=%s domain=%s",
+            "ValidDatasetPipeline:  rule=%s domain=%s",
             rule_id, domain,
         )
         return csv_path
@@ -252,15 +256,20 @@ class InvalidDatasetPipeline:
             len(records), valid_csv,
         )
 
-        mutated = self._mutator.mutate(records, domain_model.rule_variable_names)
-        _log.info(
-            "InvalidDatasetPipeline: mutator produced %d invalid record(s)",
-            len(mutated),
-        )
+        with Timer(f"{domain.upper()} dataset generated"):
+            mutated = self._mutator.mutate(
+                records, domain_model.rule_variable_names
+            )
+            _log.info(
+                "InvalidDatasetPipeline: mutator produced %d invalid record(s)",
+                len(mutated),
+            )
 
-        output_path = settings.csv_invalid_dir(rule_id) / f"{domain.upper()}.csv"
-        gen_cfg = study_config.get("generation", {})
-        csv_path = _write_csv(mutated, fieldnames, output_path, gen_cfg)
+            output_path = (
+                settings.csv_invalid_dir(rule_id) / f"{domain.upper()}.csv"
+            )
+            gen_cfg = study_config.get("generation", {})
+            csv_path = _write_csv(mutated, fieldnames, output_path, gen_cfg)
         _log.info("InvalidDatasetPipeline: invalid dataset written to %s", csv_path)
 
         _log.info(

@@ -1,0 +1,7 @@
+version: sample-collected-exposure-v1
+source: representative configurable study-treatment terminology
+
+records:
+  - treatment_name: INVESTIGATIONAL PRODUCT A
+  - treatment_name: INVESTIGATIONAL PRODUCT B
+  - treatment_name: PLACEBO

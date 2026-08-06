@@ -26,6 +26,6 @@ variable_filter:
   core: Req
 
 # --- SHACL Shapes File ---
-# Filename of the SHACL shapes graph that encodes this rule's constraints.
+# Project-relative path to the SHACL graph that encodes this rule's constraints.
 # Resolved to an absolute path at runtime by config/settings.py.
-shacl_file: "SD0002 1.ttl"
+shacl_file: "data/input/SD0002.ttl"

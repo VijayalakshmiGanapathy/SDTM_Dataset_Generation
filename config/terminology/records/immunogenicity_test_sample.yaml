@@ -1,0 +1,70 @@
+version: sample-immunogenicity-tests-v1
+source: representative configurable immunogenicity-test terminology
+
+records:
+  - group_identifier: ADA-GRP-01
+    reference_identifier: IMMUNO-SPEC-01
+    code: ADATITR
+    name: ANTI-DRUG ANTIBODY TITER
+    test_condition: POST-DOSE
+    binding_agent: THERAPEUTIC PROTEIN
+    operational_objective: SCREENING
+    detail: SCREENING ASSAY TITER
+    category: ANTI-DRUG ANTIBODY
+    subcategory: HUMORAL IMMUNITY
+    original_result: "80"
+    unit: titer
+    original_lower_limit: "10"
+    original_upper_limit: "1280"
+    standardized_result: "80"
+    standardized_numeric_result: 80
+    standardized_lower_limit: 10
+    standardized_upper_limit: 1280
+    vendor: IMMUNOLOGY CENTRAL LABORATORY
+    specimen: SERUM
+    specimen_condition: ACCEPTABLE
+    method: ELECTROCHEMILUMINESCENCE IMMUNOASSAY
+  - group_identifier: NAB-GRP-01
+    reference_identifier: IMMUNO-SPEC-02
+    code: NABTITR
+    name: NEUTRALIZING ANTIBODY TITER
+    test_condition: POST-DOSE
+    binding_agent: THERAPEUTIC PROTEIN
+    operational_objective: CONFIRMATION
+    detail: CONFIRMATORY NEUTRALIZATION TITER
+    category: NEUTRALIZING ANTIBODY
+    subcategory: FUNCTIONAL IMMUNITY
+    original_result: "40"
+    unit: titer
+    original_lower_limit: "5"
+    original_upper_limit: "640"
+    standardized_result: "40"
+    standardized_numeric_result: 40
+    standardized_lower_limit: 5
+    standardized_upper_limit: 640
+    vendor: IMMUNOLOGY CENTRAL LABORATORY
+    specimen: SERUM
+    specimen_condition: ACCEPTABLE
+    method: CELL-BASED NEUTRALIZATION ASSAY
+  - group_identifier: IGG-GRP-01
+    reference_identifier: IMMUNO-SPEC-03
+    code: IGGCONC
+    name: ANTIGEN-SPECIFIC IGG CONCENTRATION
+    test_condition: POST-DOSE
+    binding_agent: RECOMBINANT ANTIGEN
+    operational_objective: QUANTIFICATION
+    detail: ANTIGEN-SPECIFIC IGG QUANTIFICATION
+    category: BINDING ANTIBODY
+    subcategory: HUMORAL IMMUNITY
+    original_result: "125"
+    unit: ug/mL
+    original_lower_limit: "1"
+    original_upper_limit: "500"
+    standardized_result: "125"
+    standardized_numeric_result: 125
+    standardized_lower_limit: 1
+    standardized_upper_limit: 500
+    vendor: IMMUNOLOGY CENTRAL LABORATORY
+    specimen: PLASMA
+    specimen_condition: ACCEPTABLE
+    method: ENZYME-LINKED IMMUNOSORBENT ASSAY

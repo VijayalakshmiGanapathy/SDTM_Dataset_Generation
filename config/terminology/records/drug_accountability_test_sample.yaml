@@ -1,0 +1,28 @@
+version: sample-drug-accountability-tests-v1
+source: representative configurable drug-accountability terminology
+
+records:
+  - code: RETQTY
+    name: RETURNED QUANTITY
+    category: DRUG ACCOUNTABILITY
+    subcategory: RETURNED INVENTORY
+    original_result: "18"
+    standardized_result: "18"
+    standardized_numeric_result: 18
+    unit: TABLET
+  - code: USEDQTY
+    name: USED QUANTITY
+    category: DRUG ACCOUNTABILITY
+    subcategory: CONSUMED INVENTORY
+    original_result: "12"
+    standardized_result: "12"
+    standardized_numeric_result: 12
+    unit: CAPSULE
+  - code: LOSTQTY
+    name: LOST QUANTITY
+    category: DRUG ACCOUNTABILITY
+    subcategory: UNRECONCILED INVENTORY
+    original_result: "1"
+    standardized_result: "1"
+    standardized_numeric_result: 1
+    unit: KIT

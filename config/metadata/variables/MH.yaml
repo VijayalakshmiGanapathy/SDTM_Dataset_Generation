@@ -1,0 +1,265 @@
+
+
+
+
+MH:
+  STUDYID:
+    label: Study Identifier
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  DOMAIN:
+    label: Domain Abbreviation
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: MH
+    length: 2
+
+  USUBJID:
+    label: Unique Subject Identifier
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  MHSEQ:
+    label: Sequence Number
+    role: Identifier
+    core: Req
+    data_type: Num
+    origin: Assigned
+    codelist: null
+    length: 8
+
+  MHGRPID:
+    label: Group ID
+    role: Identifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  MHREFID:
+    label: Reference ID
+    role: Identifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  MHSPID:
+    label: Sponsor-Defined Identifier
+    role: Identifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 200
+
+  MHTERM:
+    label: Reported Term for the Medical History
+    role: Topic
+    core: Req
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 200
+
+  MHMODIFY:
+    label: Modified Reported Term
+    role: Synonym Qualifier
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: null
+    length: 200
+
+  MHDECOD:
+    label: Dictionary-Derived Term
+    role: Synonym Qualifier
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: MedDRA
+    length: 200
+
+  MHEVDTYP:
+    label: Medical History Event Date Type
+    role: Variable Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: MHEDTTYP
+    length: 40
+
+  MHCAT:
+    label: Category for Medical History
+    role: Grouping Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  MHSCAT:
+    label: Subcategory for Medical History
+    role: Grouping Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  MHPRESP:
+    label: Medical History Event Pre-Specified
+    role: Variable Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: NY
+    length: 1
+
+  MHOCCUR:
+    label: Medical History Occurrence
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: NY
+    length: 1
+
+  MHSTAT:
+    label: Completion Status
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: ND
+    length: 20
+
+  MHREASND:
+    label: Reason Medical History Not Collected
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 200
+
+  MHBODSYS:
+    label: Body System or Organ Class
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: MedDRA
+    length: 200
+
+  TAETORD:
+    label: Planned Order of Element within Arm
+    role: Timing
+    core: Perm
+    data_type: Num
+    origin: Assigned
+    codelist: null
+    length: 8
+
+  EPOCH:
+    label: Epoch
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: EPOCH
+    length: 40
+
+  MHDTC:
+    label: Date/Time of History Collection
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: ISO 8601 datetime or interval
+    length: 19
+
+  MHSTDTC:
+    label: Start Date/Time of Medical History Event
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: ISO 8601 datetime or interval
+    length: 19
+
+  MHENDTC:
+    label: End Date/Time of Medical History Event
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: ISO 8601 datetime or interval
+    length: 19
+
+  MHDY:
+    label: Study Day of History Collection
+    role: Timing
+    core: Perm
+    data_type: Num
+    origin: Derived
+    codelist: null
+    length: 8
+
+  MHSTDY:
+    label: Study Day of Start of Medical History Event
+    role: Timing
+    core: Perm
+    data_type: Num
+    origin: Derived
+    codelist: null
+    length: 8
+
+  MHENDY:
+    label: Study Day of End of Medical History Event
+    role: Timing
+    core: Perm
+    data_type: Num
+    origin: Derived
+    codelist: null
+    length: 8
+
+  MHENRF:
+    label: End Relative to Reference Period
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: STENRF
+    length: 20
+
+  MHENRTPT:
+    label: End Relative to Reference Time Point
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: STENRF
+    length: 20
+
+  MHENTPT:
+    label: End Reference Time Point
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200

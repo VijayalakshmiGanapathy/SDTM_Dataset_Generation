@@ -1,0 +1,60 @@
+RELSPEC:
+  STUDYID:
+    label: Study Identifier
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 20
+    format: null
+
+  USUBJID:
+    label: Unique Subject Identifier
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 40
+    format: null
+
+  REFID:
+    label: Specimen ID
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: SPECIMEN GENEALOGY
+    length: 40
+    format: null
+
+  SPEC:
+    label: Specimen Type
+    role: Variable Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: SPECIMEN GENEALOGY
+    length: 40
+    format: null
+
+  PARENT:
+    label: Specimen Parent
+    role: Identifier
+    core: Exp
+    data_type: Char
+    origin: Assigned
+    codelist: SPECIMEN GENEALOGY
+    length: 40
+    format: null
+
+  LEVEL:
+    label: Specimen Level
+    role: Variable Qualifier
+    core: Req
+    data_type: Num
+    origin: Assigned
+    codelist: SPECIMEN GENEALOGY
+    length: 8
+    format: null

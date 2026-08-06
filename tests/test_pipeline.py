@@ -92,7 +92,7 @@ def _make_pipeline(
 ) -> tuple[ValidDatasetPipeline, MagicMock, MagicMock, Path]:
     """Build a fully mocked pipeline and return (pipeline, analyzer, generator, yaml_path)."""
     model = domain_model or _make_domain_model()
-    out_path = csv_path or Path("/fake/output/DM.csv")
+    out_path = csv_path or Path("/fake/data/output/DM.csv")
 
     analyzer = MagicMock(spec=RuleAnalyzer)
     analyzer.analyze.return_value = model
@@ -124,7 +124,7 @@ class TestPipelineRunHappyPath:
         assert isinstance(result, Path)
 
     def test_returns_generator_output_path(self, tmp_path):
-        expected = Path("/some/output/DM.csv")
+        expected = Path("/some/data/output/DM.csv")
         pipeline, _, generator, _ = _make_pipeline(csv_path=expected, tmp_path=tmp_path)
         result = pipeline.run(RULE_ID, DOMAIN)
         assert result == expected

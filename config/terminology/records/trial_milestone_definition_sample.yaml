@@ -1,0 +1,14 @@
+version: sample-trial-milestone-definitions-v1
+source: configurable trial-level disease milestone definitions
+
+records:
+  - {type: DIAGNOSIS, definition: Initial confirmed diagnosis of the study disease, repeating: N}
+  - {type: DISEASE RELAPSE, definition: Recurrence of the study disease following a documented response, repeating: Y}
+  - {type: PROGRESSION, definition: Documented progression of the study disease under protocol criteria, repeating: Y}
+  - {type: TREATMENT RESPONSE, definition: Protocol-defined response of the study disease to treatment, repeating: Y}
+  - {type: HOSPITALIZATION, definition: Inpatient admission related to the study disease or its treatment, repeating: Y}
+  - {type: DOSE INTERRUPTION, definition: Temporary interruption of study treatment due to a clinical event, repeating: Y}
+  - {type: SURGERY, definition: Surgical intervention associated with the study disease, repeating: Y}
+  - {type: TRANSPLANT, definition: First transplant procedure associated with the study disease, repeating: N}
+  - {type: DEATH, definition: Death from any cause during study participation, repeating: N}
+  - {type: STUDY COMPLETION, definition: Completion of all protocol-defined study participation, repeating: N}

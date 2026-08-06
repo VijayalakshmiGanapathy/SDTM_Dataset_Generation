@@ -1,0 +1,1880 @@
+2026-08-06 14:51:43,074 | INFO    | ttl_converter | TTL conversion execution started: output\SD0002\SD0002_Valid
+2026-08-06 14:51:43,075 | INFO    | ttl_converter | Starting Total execution
+2026-08-06 14:51:43,388 | INFO    | ttl_converter | Initialized shared RDF graph
+2026-08-06 14:51:43,389 | INFO    | ttl_converter | Starting TTL conversion
+2026-08-06 14:51:43,399 | INFO    | ttl_converter | Discovered 61 CSV dataset(s) in output\SD0002\SD0002_Valid
+2026-08-06 14:51:43,399 | INFO    | ttl_converter | Starting Dataset AE.csv
+2026-08-06 14:51:43,404 | INFO    | ttl_converter | Loaded AE.csv with 10 row(s)
+2026-08-06 14:51:43,529 | INFO    | ttl_converter | Loaded 59 metadata variable(s) for AE
+2026-08-06 14:51:43,961 | INFO    | ttl_converter | Added domain AE to graph (10 row(s))
+2026-08-06 14:51:43,964 | INFO    | ttl_converter | Processed dataset AE (10 cumulative rows)
+2026-08-06 14:51:43,965 | INFO    | ttl_converter | Dataset AE.csv completed in 0.57 sec
+2026-08-06 14:51:43,965 | INFO    | ttl_converter | Starting Dataset AG.csv
+2026-08-06 14:51:44,013 | INFO    | ttl_converter | Loaded AG.csv with 10 row(s)
+2026-08-06 14:51:44,076 | INFO    | ttl_converter | Loaded 41 metadata variable(s) for AG
+2026-08-06 14:51:44,101 | INFO    | ttl_converter | Added domain AG to graph (10 row(s))
+2026-08-06 14:51:44,102 | INFO    | ttl_converter | Processed dataset AG (20 cumulative rows)
+2026-08-06 14:51:44,102 | INFO    | ttl_converter | Dataset AG.csv completed in 0.14 sec
+2026-08-06 14:51:44,102 | INFO    | ttl_converter | Starting Dataset BE.csv
+2026-08-06 14:51:44,105 | INFO    | ttl_converter | Loaded BE.csv with 10 row(s)
+2026-08-06 14:51:44,141 | INFO    | ttl_converter | Loaded 25 metadata variable(s) for BE
+2026-08-06 14:51:44,156 | INFO    | ttl_converter | Added domain BE to graph (10 row(s))
+2026-08-06 14:51:44,156 | INFO    | ttl_converter | Processed dataset BE (30 cumulative rows)
+2026-08-06 14:51:44,157 | INFO    | ttl_converter | Dataset BE.csv completed in 0.05 sec
+2026-08-06 14:51:44,157 | INFO    | ttl_converter | Starting Dataset BS.csv
+2026-08-06 14:51:44,187 | INFO    | ttl_converter | Loaded BS.csv with 10 row(s)
+2026-08-06 14:51:44,247 | INFO    | ttl_converter | Loaded 35 metadata variable(s) for BS
+2026-08-06 14:51:44,273 | INFO    | ttl_converter | Added domain BS to graph (10 row(s))
+2026-08-06 14:51:44,274 | INFO    | ttl_converter | Processed dataset BS (40 cumulative rows)
+2026-08-06 14:51:44,274 | INFO    | ttl_converter | Dataset BS.csv completed in 0.12 sec
+2026-08-06 14:51:44,275 | INFO    | ttl_converter | Starting Dataset CE.csv
+2026-08-06 14:51:44,278 | INFO    | ttl_converter | Loaded CE.csv with 10 row(s)
+2026-08-06 14:51:44,353 | INFO    | ttl_converter | Loaded 32 metadata variable(s) for CE
+2026-08-06 14:51:44,383 | INFO    | ttl_converter | Added domain CE to graph (10 row(s))
+2026-08-06 14:51:44,384 | INFO    | ttl_converter | Processed dataset CE (50 cumulative rows)
+2026-08-06 14:51:44,384 | INFO    | ttl_converter | Dataset CE.csv completed in 0.11 sec
+2026-08-06 14:51:44,385 | INFO    | ttl_converter | Starting Dataset CM.csv
+2026-08-06 14:51:44,415 | INFO    | ttl_converter | Loaded CM.csv with 10 row(s)
+2026-08-06 14:51:44,524 | INFO    | ttl_converter | Loaded 41 metadata variable(s) for CM
+2026-08-06 14:51:44,559 | INFO    | ttl_converter | Added domain CM to graph (10 row(s))
+2026-08-06 14:51:44,560 | INFO    | ttl_converter | Processed dataset CM (60 cumulative rows)
+2026-08-06 14:51:44,561 | INFO    | ttl_converter | Dataset CM.csv completed in 0.18 sec
+2026-08-06 14:51:44,561 | INFO    | ttl_converter | Starting Dataset CO.csv
+2026-08-06 14:51:44,590 | INFO    | ttl_converter | Loaded CO.csv with 10 row(s)
+2026-08-06 14:51:44,612 | INFO    | ttl_converter | Loaded 13 metadata variable(s) for CO
+2026-08-06 14:51:44,627 | INFO    | ttl_converter | Added domain CO to graph (10 row(s))
+2026-08-06 14:51:44,627 | INFO    | ttl_converter | Processed dataset CO (70 cumulative rows)
+2026-08-06 14:51:44,627 | INFO    | ttl_converter | Dataset CO.csv completed in 0.07 sec
+2026-08-06 14:51:44,628 | INFO    | ttl_converter | Starting Dataset CP.csv
+2026-08-06 14:51:44,661 | INFO    | ttl_converter | Loaded CP.csv with 10 row(s)
+2026-08-06 14:51:44,773 | INFO    | ttl_converter | Loaded 62 metadata variable(s) for CP
+2026-08-06 14:51:44,810 | INFO    | ttl_converter | Added domain CP to graph (10 row(s))
+2026-08-06 14:51:44,810 | INFO    | ttl_converter | Processed dataset CP (80 cumulative rows)
+2026-08-06 14:51:44,811 | INFO    | ttl_converter | Dataset CP.csv completed in 0.18 sec
+2026-08-06 14:51:44,811 | INFO    | ttl_converter | Starting Dataset CV.csv
+2026-08-06 14:51:44,815 | INFO    | ttl_converter | Loaded CV.csv with 10 row(s)
+2026-08-06 14:51:44,896 | INFO    | ttl_converter | Loaded 42 metadata variable(s) for CV
+2026-08-06 14:51:44,929 | INFO    | ttl_converter | Added domain CV to graph (10 row(s))
+2026-08-06 14:51:44,929 | INFO    | ttl_converter | Processed dataset CV (90 cumulative rows)
+2026-08-06 14:51:44,930 | INFO    | ttl_converter | Dataset CV.csv completed in 0.12 sec
+2026-08-06 14:51:44,930 | INFO    | ttl_converter | Starting Dataset DA.csv
+2026-08-06 14:51:44,934 | INFO    | ttl_converter | Loaded DA.csv with 10 row(s)
+2026-08-06 14:51:44,986 | INFO    | ttl_converter | Loaded 27 metadata variable(s) for DA
+2026-08-06 14:51:45,008 | INFO    | ttl_converter | Added domain DA to graph (10 row(s))
+2026-08-06 14:51:45,008 | INFO    | ttl_converter | Processed dataset DA (100 cumulative rows)
+2026-08-06 14:51:45,009 | INFO    | ttl_converter | Dataset DA.csv completed in 0.08 sec
+2026-08-06 14:51:45,009 | INFO    | ttl_converter | Starting Dataset DD.csv
+2026-08-06 14:51:45,013 | INFO    | ttl_converter | Loaded DD.csv with 10 row(s)
+2026-08-06 14:51:45,052 | INFO    | ttl_converter | Loaded 12 metadata variable(s) for DD
+2026-08-06 14:51:45,059 | INFO    | ttl_converter | Added domain DD to graph (10 row(s))
+2026-08-06 14:51:45,059 | INFO    | ttl_converter | Processed dataset DD (110 cumulative rows)
+2026-08-06 14:51:45,060 | INFO    | ttl_converter | Dataset DD.csv completed in 0.05 sec
+2026-08-06 14:51:45,060 | INFO    | ttl_converter | Starting Dataset DM.csv
+2026-08-06 14:51:45,085 | INFO    | ttl_converter | Loaded DM.csv with 10 row(s)
+2026-08-06 14:51:45,141 | INFO    | ttl_converter | Loaded 32 metadata variable(s) for DM
+2026-08-06 14:51:45,161 | INFO    | ttl_converter | Added domain DM to graph (10 row(s))
+2026-08-06 14:51:45,161 | INFO    | ttl_converter | Processed dataset DM (120 cumulative rows)
+2026-08-06 14:51:45,162 | INFO    | ttl_converter | Dataset DM.csv completed in 0.10 sec
+2026-08-06 14:51:45,162 | INFO    | ttl_converter | Starting Dataset DS.csv
+2026-08-06 14:51:45,166 | INFO    | ttl_converter | Loaded DS.csv with 10 row(s)
+2026-08-06 14:51:45,198 | INFO    | ttl_converter | Loaded 16 metadata variable(s) for DS
+2026-08-06 14:51:45,208 | INFO    | ttl_converter | Added domain DS to graph (10 row(s))
+2026-08-06 14:51:45,209 | INFO    | ttl_converter | Processed dataset DS (130 cumulative rows)
+2026-08-06 14:51:45,209 | INFO    | ttl_converter | Dataset DS.csv completed in 0.05 sec
+2026-08-06 14:51:45,210 | INFO    | ttl_converter | Starting Dataset DV.csv
+2026-08-06 14:51:45,213 | INFO    | ttl_converter | Loaded DV.csv with 10 row(s)
+2026-08-06 14:51:45,267 | INFO    | ttl_converter | Loaded 16 metadata variable(s) for DV
+2026-08-06 14:51:45,276 | INFO    | ttl_converter | Added domain DV to graph (10 row(s))
+2026-08-06 14:51:45,277 | INFO    | ttl_converter | Processed dataset DV (140 cumulative rows)
+2026-08-06 14:51:45,277 | INFO    | ttl_converter | Dataset DV.csv completed in 0.07 sec
+2026-08-06 14:51:45,278 | INFO    | ttl_converter | Starting Dataset EC.csv
+2026-08-06 14:51:45,303 | INFO    | ttl_converter | Loaded EC.csv with 10 row(s)
+2026-08-06 14:51:45,367 | INFO    | ttl_converter | Loaded 44 metadata variable(s) for EC
+2026-08-06 14:51:45,401 | INFO    | ttl_converter | Added domain EC to graph (10 row(s))
+2026-08-06 14:51:45,402 | INFO    | ttl_converter | Processed dataset EC (150 cumulative rows)
+2026-08-06 14:51:45,404 | INFO    | ttl_converter | Dataset EC.csv completed in 0.13 sec
+2026-08-06 14:51:45,404 | INFO    | ttl_converter | Starting Dataset EG.csv
+2026-08-06 14:51:45,433 | INFO    | ttl_converter | Loaded EG.csv with 10 row(s)
+2026-08-06 14:51:45,503 | INFO    | ttl_converter | Loaded 44 metadata variable(s) for EG
+2026-08-06 14:51:45,535 | INFO    | ttl_converter | Added domain EG to graph (10 row(s))
+2026-08-06 14:51:45,536 | INFO    | ttl_converter | Processed dataset EG (160 cumulative rows)
+2026-08-06 14:51:45,536 | INFO    | ttl_converter | Dataset EG.csv completed in 0.13 sec
+2026-08-06 14:51:45,536 | INFO    | ttl_converter | Starting Dataset EX.csv
+2026-08-06 14:51:45,539 | INFO    | ttl_converter | Loaded EX.csv with 10 row(s)
+2026-08-06 14:51:45,596 | INFO    | ttl_converter | Loaded 37 metadata variable(s) for EX
+2026-08-06 14:51:45,620 | INFO    | ttl_converter | Added domain EX to graph (10 row(s))
+2026-08-06 14:51:45,620 | INFO    | ttl_converter | Processed dataset EX (170 cumulative rows)
+2026-08-06 14:51:45,621 | INFO    | ttl_converter | Dataset EX.csv completed in 0.08 sec
+2026-08-06 14:51:45,621 | INFO    | ttl_converter | Starting Dataset FA.csv
+2026-08-06 14:51:45,651 | INFO    | ttl_converter | Loaded FA.csv with 10 row(s)
+2026-08-06 14:51:45,705 | INFO    | ttl_converter | Loaded 30 metadata variable(s) for FA
+2026-08-06 14:51:45,726 | INFO    | ttl_converter | Added domain FA to graph (10 row(s))
+2026-08-06 14:51:45,726 | INFO    | ttl_converter | Processed dataset FA (180 cumulative rows)
+2026-08-06 14:51:45,727 | INFO    | ttl_converter | Dataset FA.csv completed in 0.11 sec
+2026-08-06 14:51:45,727 | INFO    | ttl_converter | Starting Dataset FT.csv
+2026-08-06 14:51:45,766 | INFO    | ttl_converter | Loaded FT.csv with 10 row(s)
+2026-08-06 14:51:45,868 | INFO    | ttl_converter | Loaded 38 metadata variable(s) for FT
+2026-08-06 14:51:45,908 | INFO    | ttl_converter | Added domain FT to graph (10 row(s))
+2026-08-06 14:51:45,909 | INFO    | ttl_converter | Processed dataset FT (190 cumulative rows)
+2026-08-06 14:51:45,910 | INFO    | ttl_converter | Dataset FT.csv completed in 0.18 sec
+2026-08-06 14:51:45,910 | INFO    | ttl_converter | Starting Dataset GF.csv
+2026-08-06 14:51:45,947 | INFO    | ttl_converter | Loaded GF.csv with 10 row(s)
+2026-08-06 14:51:46,071 | INFO    | ttl_converter | Loaded 57 metadata variable(s) for GF
+2026-08-06 14:51:46,110 | INFO    | ttl_converter | Added domain GF to graph (10 row(s))
+2026-08-06 14:51:46,110 | INFO    | ttl_converter | Processed dataset GF (200 cumulative rows)
+2026-08-06 14:51:46,111 | INFO    | ttl_converter | Dataset GF.csv completed in 0.20 sec
+2026-08-06 14:51:46,111 | INFO    | ttl_converter | Starting Dataset HO.csv
+2026-08-06 14:51:46,115 | INFO    | ttl_converter | Loaded HO.csv with 10 row(s)
+2026-08-06 14:51:46,176 | INFO    | ttl_converter | Loaded 28 metadata variable(s) for HO
+2026-08-06 14:51:46,194 | INFO    | ttl_converter | Added domain HO to graph (10 row(s))
+2026-08-06 14:51:46,195 | INFO    | ttl_converter | Processed dataset HO (210 cumulative rows)
+2026-08-06 14:51:46,195 | INFO    | ttl_converter | Dataset HO.csv completed in 0.08 sec
+2026-08-06 14:51:46,195 | INFO    | ttl_converter | Starting Dataset IE.csv
+2026-08-06 14:51:46,199 | INFO    | ttl_converter | Loaded IE.csv with 10 row(s)
+2026-08-06 14:51:46,227 | INFO    | ttl_converter | Loaded 18 metadata variable(s) for IE
+2026-08-06 14:51:46,244 | INFO    | ttl_converter | Added domain IE to graph (10 row(s))
+2026-08-06 14:51:46,245 | INFO    | ttl_converter | Processed dataset IE (220 cumulative rows)
+2026-08-06 14:51:46,246 | INFO    | ttl_converter | Dataset IE.csv completed in 0.05 sec
+2026-08-06 14:51:46,247 | INFO    | ttl_converter | Starting Dataset IS.csv
+2026-08-06 14:51:46,281 | INFO    | ttl_converter | Loaded IS.csv with 10 row(s)
+2026-08-06 14:51:46,375 | INFO    | ttl_converter | Loaded 54 metadata variable(s) for IS
+2026-08-06 14:51:46,411 | INFO    | ttl_converter | Added domain IS to graph (10 row(s))
+2026-08-06 14:51:46,412 | INFO    | ttl_converter | Processed dataset IS (230 cumulative rows)
+2026-08-06 14:51:46,412 | INFO    | ttl_converter | Dataset IS.csv completed in 0.17 sec
+2026-08-06 14:51:46,413 | INFO    | ttl_converter | Starting Dataset LB.csv
+2026-08-06 14:51:46,438 | INFO    | ttl_converter | Loaded LB.csv with 10 row(s)
+2026-08-06 14:51:46,544 | INFO    | ttl_converter | Loaded 62 metadata variable(s) for LB
+2026-08-06 14:51:46,585 | INFO    | ttl_converter | Added domain LB to graph (10 row(s))
+2026-08-06 14:51:46,585 | INFO    | ttl_converter | Processed dataset LB (240 cumulative rows)
+2026-08-06 14:51:46,586 | INFO    | ttl_converter | Dataset LB.csv completed in 0.17 sec
+2026-08-06 14:51:46,586 | INFO    | ttl_converter | Starting Dataset MB.csv
+2026-08-06 14:51:46,609 | INFO    | ttl_converter | Loaded MB.csv with 10 row(s)
+2026-08-06 14:51:46,671 | INFO    | ttl_converter | Loaded 43 metadata variable(s) for MB
+2026-08-06 14:51:46,698 | INFO    | ttl_converter | Added domain MB to graph (10 row(s))
+2026-08-06 14:51:46,698 | INFO    | ttl_converter | Processed dataset MB (250 cumulative rows)
+2026-08-06 14:51:46,699 | INFO    | ttl_converter | Dataset MB.csv completed in 0.11 sec
+2026-08-06 14:51:46,700 | INFO    | ttl_converter | Starting Dataset MH.csv
+2026-08-06 14:51:46,729 | INFO    | ttl_converter | Loaded MH.csv with 10 row(s)
+2026-08-06 14:51:46,775 | INFO    | ttl_converter | Loaded 29 metadata variable(s) for MH
+2026-08-06 14:51:46,794 | INFO    | ttl_converter | Added domain MH to graph (10 row(s))
+2026-08-06 14:51:46,795 | INFO    | ttl_converter | Processed dataset MH (260 cumulative rows)
+2026-08-06 14:51:46,795 | INFO    | ttl_converter | Dataset MH.csv completed in 0.10 sec
+2026-08-06 14:51:46,796 | INFO    | ttl_converter | Starting Dataset MI.csv
+2026-08-06 14:51:46,800 | INFO    | ttl_converter | Loaded MI.csv with 10 row(s)
+2026-08-06 14:51:46,876 | INFO    | ttl_converter | Loaded 37 metadata variable(s) for MI
+2026-08-06 14:51:46,904 | INFO    | ttl_converter | Added domain MI to graph (10 row(s))
+2026-08-06 14:51:46,905 | INFO    | ttl_converter | Processed dataset MI (270 cumulative rows)
+2026-08-06 14:51:46,905 | INFO    | ttl_converter | Dataset MI.csv completed in 0.11 sec
+2026-08-06 14:51:46,906 | INFO    | ttl_converter | Starting Dataset MK.csv
+2026-08-06 14:51:46,937 | INFO    | ttl_converter | Loaded MK.csv with 10 row(s)
+2026-08-06 14:51:46,996 | INFO    | ttl_converter | Loaded 42 metadata variable(s) for MK
+2026-08-06 14:51:47,024 | INFO    | ttl_converter | Added domain MK to graph (10 row(s))
+2026-08-06 14:51:47,024 | INFO    | ttl_converter | Processed dataset MK (280 cumulative rows)
+2026-08-06 14:51:47,025 | INFO    | ttl_converter | Dataset MK.csv completed in 0.12 sec
+2026-08-06 14:51:47,025 | INFO    | ttl_converter | Starting Dataset ML.csv
+2026-08-06 14:51:47,029 | INFO    | ttl_converter | Loaded ML.csv with 10 row(s)
+2026-08-06 14:51:47,083 | INFO    | ttl_converter | Loaded 37 metadata variable(s) for ML
+2026-08-06 14:51:47,111 | INFO    | ttl_converter | Added domain ML to graph (10 row(s))
+2026-08-06 14:51:47,112 | INFO    | ttl_converter | Processed dataset ML (290 cumulative rows)
+2026-08-06 14:51:47,113 | INFO    | ttl_converter | Dataset ML.csv completed in 0.09 sec
+2026-08-06 14:51:47,113 | INFO    | ttl_converter | Starting Dataset MS.csv
+2026-08-06 14:51:47,121 | INFO    | ttl_converter | Loaded MS.csv with 10 row(s)
+2026-08-06 14:51:47,308 | INFO    | ttl_converter | Loaded 61 metadata variable(s) for MS
+2026-08-06 14:51:47,374 | INFO    | ttl_converter | Added domain MS to graph (10 row(s))
+2026-08-06 14:51:47,375 | INFO    | ttl_converter | Processed dataset MS (300 cumulative rows)
+2026-08-06 14:51:47,375 | INFO    | ttl_converter | Dataset MS.csv completed in 0.26 sec
+2026-08-06 14:51:47,375 | INFO    | ttl_converter | Starting Dataset NV.csv
+2026-08-06 14:51:47,404 | INFO    | ttl_converter | Loaded NV.csv with 10 row(s)
+2026-08-06 14:51:47,493 | INFO    | ttl_converter | Loaded 42 metadata variable(s) for NV
+2026-08-06 14:51:47,540 | INFO    | ttl_converter | Added domain NV to graph (10 row(s))
+2026-08-06 14:51:47,540 | INFO    | ttl_converter | Processed dataset NV (310 cumulative rows)
+2026-08-06 14:51:47,540 | INFO    | ttl_converter | Dataset NV.csv completed in 0.16 sec
+2026-08-06 14:51:47,541 | INFO    | ttl_converter | Starting Dataset OE.csv
+2026-08-06 14:51:47,544 | INFO    | ttl_converter | Loaded OE.csv with 10 row(s)
+2026-08-06 14:51:47,770 | INFO    | ttl_converter | Loaded 52 metadata variable(s) for OE
+2026-08-06 14:51:47,806 | INFO    | ttl_converter | Added domain OE to graph (10 row(s))
+2026-08-06 14:51:47,807 | INFO    | ttl_converter | Processed dataset OE (320 cumulative rows)
+2026-08-06 14:51:47,807 | INFO    | ttl_converter | Dataset OE.csv completed in 0.27 sec
+2026-08-06 14:51:47,808 | INFO    | ttl_converter | Starting Dataset PC.csv
+2026-08-06 14:51:47,811 | INFO    | ttl_converter | Loaded PC.csv with 10 row(s)
+2026-08-06 14:51:47,893 | INFO    | ttl_converter | Loaded 41 metadata variable(s) for PC
+2026-08-06 14:51:47,926 | INFO    | ttl_converter | Added domain PC to graph (10 row(s))
+2026-08-06 14:51:47,927 | INFO    | ttl_converter | Processed dataset PC (330 cumulative rows)
+2026-08-06 14:51:47,927 | INFO    | ttl_converter | Dataset PC.csv completed in 0.12 sec
+2026-08-06 14:51:47,928 | INFO    | ttl_converter | Starting Dataset PE.csv
+2026-08-06 14:51:47,931 | INFO    | ttl_converter | Loaded PE.csv with 10 row(s)
+2026-08-06 14:51:47,976 | INFO    | ttl_converter | Loaded 30 metadata variable(s) for PE
+2026-08-06 14:51:48,005 | INFO    | ttl_converter | Added domain PE to graph (10 row(s))
+2026-08-06 14:51:48,005 | INFO    | ttl_converter | Processed dataset PE (340 cumulative rows)
+2026-08-06 14:51:48,006 | INFO    | ttl_converter | Dataset PE.csv completed in 0.08 sec
+2026-08-06 14:51:48,007 | INFO    | ttl_converter | Starting Dataset PP.csv
+2026-08-06 14:51:48,032 | INFO    | ttl_converter | Loaded PP.csv with 10 row(s)
+2026-08-06 14:51:48,104 | INFO    | ttl_converter | Loaded 26 metadata variable(s) for PP
+2026-08-06 14:51:48,122 | INFO    | ttl_converter | Added domain PP to graph (10 row(s))
+2026-08-06 14:51:48,123 | INFO    | ttl_converter | Processed dataset PP (350 cumulative rows)
+2026-08-06 14:51:48,123 | INFO    | ttl_converter | Dataset PP.csv completed in 0.12 sec
+2026-08-06 14:51:48,123 | INFO    | ttl_converter | Starting Dataset PR.csv
+2026-08-06 14:51:48,154 | INFO    | ttl_converter | Loaded PR.csv with 10 row(s)
+2026-08-06 14:51:48,242 | INFO    | ttl_converter | Loaded 45 metadata variable(s) for PR
+2026-08-06 14:51:48,274 | INFO    | ttl_converter | Added domain PR to graph (10 row(s))
+2026-08-06 14:51:48,274 | INFO    | ttl_converter | Processed dataset PR (360 cumulative rows)
+2026-08-06 14:51:48,274 | INFO    | ttl_converter | Dataset PR.csv completed in 0.15 sec
+2026-08-06 14:51:48,275 | INFO    | ttl_converter | Starting Dataset QS.csv
+2026-08-06 14:51:48,278 | INFO    | ttl_converter | Loaded QS.csv with 10 row(s)
+2026-08-06 14:51:48,356 | INFO    | ttl_converter | Loaded 35 metadata variable(s) for QS
+2026-08-06 14:51:48,380 | INFO    | ttl_converter | Added domain QS to graph (10 row(s))
+2026-08-06 14:51:48,380 | INFO    | ttl_converter | Processed dataset QS (370 cumulative rows)
+2026-08-06 14:51:48,381 | INFO    | ttl_converter | Dataset QS.csv completed in 0.11 sec
+2026-08-06 14:51:48,382 | INFO    | ttl_converter | Starting Dataset RE.csv
+2026-08-06 14:51:48,386 | INFO    | ttl_converter | Loaded RE.csv with 10 row(s)
+2026-08-06 14:51:48,482 | INFO    | ttl_converter | Loaded 47 metadata variable(s) for RE
+2026-08-06 14:51:48,527 | INFO    | ttl_converter | Added domain RE to graph (10 row(s))
+2026-08-06 14:51:48,527 | INFO    | ttl_converter | Processed dataset RE (380 cumulative rows)
+2026-08-06 14:51:48,528 | INFO    | ttl_converter | Dataset RE.csv completed in 0.15 sec
+2026-08-06 14:51:48,528 | INFO    | ttl_converter | Starting Dataset RELREC.csv
+2026-08-06 14:51:48,532 | INFO    | ttl_converter | Loaded RELREC.csv with 10 row(s)
+2026-08-06 14:51:48,559 | INFO    | ttl_converter | Loaded 7 metadata variable(s) for RELREC
+2026-08-06 14:51:48,565 | INFO    | ttl_converter | Added domain RELREC to graph (10 row(s))
+2026-08-06 14:51:48,565 | INFO    | ttl_converter | Processed dataset RELREC (390 cumulative rows)
+2026-08-06 14:51:48,566 | INFO    | ttl_converter | Dataset RELREC.csv completed in 0.04 sec
+2026-08-06 14:51:48,566 | INFO    | ttl_converter | Starting Dataset RELSPEC.csv
+2026-08-06 14:51:48,569 | INFO    | ttl_converter | Loaded RELSPEC.csv with 10 row(s)
+2026-08-06 14:51:48,589 | INFO    | ttl_converter | Loaded 6 metadata variable(s) for RELSPEC
+2026-08-06 14:51:48,594 | INFO    | ttl_converter | Added domain RELSPEC to graph (10 row(s))
+2026-08-06 14:51:48,594 | INFO    | ttl_converter | Processed dataset RELSPEC (400 cumulative rows)
+2026-08-06 14:51:48,595 | INFO    | ttl_converter | Dataset RELSPEC.csv completed in 0.03 sec
+2026-08-06 14:51:48,595 | INFO    | ttl_converter | Starting Dataset RELSUB.csv
+2026-08-06 14:51:48,628 | INFO    | ttl_converter | Loaded RELSUB.csv with 10 row(s)
+2026-08-06 14:51:48,649 | INFO    | ttl_converter | Loaded 5 metadata variable(s) for RELSUB
+2026-08-06 14:51:48,658 | INFO    | ttl_converter | Added domain RELSUB to graph (10 row(s))
+2026-08-06 14:51:48,658 | INFO    | ttl_converter | Processed dataset RELSUB (410 cumulative rows)
+2026-08-06 14:51:48,659 | INFO    | ttl_converter | Dataset RELSUB.csv completed in 0.06 sec
+2026-08-06 14:51:48,659 | INFO    | ttl_converter | Starting Dataset RP.csv
+2026-08-06 14:51:48,690 | INFO    | ttl_converter | Loaded RP.csv with 10 row(s)
+2026-08-06 14:51:48,774 | INFO    | ttl_converter | Loaded 36 metadata variable(s) for RP
+2026-08-06 14:51:48,816 | INFO    | ttl_converter | Added domain RP to graph (10 row(s))
+2026-08-06 14:51:48,817 | INFO    | ttl_converter | Processed dataset RP (420 cumulative rows)
+2026-08-06 14:51:48,817 | INFO    | ttl_converter | Dataset RP.csv completed in 0.16 sec
+2026-08-06 14:51:48,818 | INFO    | ttl_converter | Starting Dataset RS.csv
+2026-08-06 14:51:48,822 | INFO    | ttl_converter | Loaded RS.csv with 10 row(s)
+2026-08-06 14:51:48,913 | INFO    | ttl_converter | Loaded 46 metadata variable(s) for RS
+2026-08-06 14:51:48,951 | INFO    | ttl_converter | Added domain RS to graph (10 row(s))
+2026-08-06 14:51:48,952 | INFO    | ttl_converter | Processed dataset RS (430 cumulative rows)
+2026-08-06 14:51:48,953 | INFO    | ttl_converter | Dataset RS.csv completed in 0.13 sec
+2026-08-06 14:51:48,953 | INFO    | ttl_converter | Starting Dataset SC.csv
+2026-08-06 14:51:48,981 | INFO    | ttl_converter | Loaded SC.csv with 10 row(s)
+2026-08-06 14:51:49,024 | INFO    | ttl_converter | Loaded 24 metadata variable(s) for SC
+2026-08-06 14:51:49,043 | INFO    | ttl_converter | Added domain SC to graph (10 row(s))
+2026-08-06 14:51:49,043 | INFO    | ttl_converter | Processed dataset SC (440 cumulative rows)
+2026-08-06 14:51:49,044 | INFO    | ttl_converter | Dataset SC.csv completed in 0.09 sec
+2026-08-06 14:51:49,044 | INFO    | ttl_converter | Starting Dataset SE.csv
+2026-08-06 14:51:49,071 | INFO    | ttl_converter | Loaded SE.csv with 10 row(s)
+2026-08-06 14:51:49,104 | INFO    | ttl_converter | Loaded 13 metadata variable(s) for SE
+2026-08-06 14:51:49,118 | INFO    | ttl_converter | Added domain SE to graph (10 row(s))
+2026-08-06 14:51:49,119 | INFO    | ttl_converter | Processed dataset SE (450 cumulative rows)
+2026-08-06 14:51:49,120 | INFO    | ttl_converter | Dataset SE.csv completed in 0.08 sec
+2026-08-06 14:51:49,120 | INFO    | ttl_converter | Starting Dataset SM.csv
+2026-08-06 14:51:49,123 | INFO    | ttl_converter | Loaded SM.csv with 10 row(s)
+2026-08-06 14:51:49,161 | INFO    | ttl_converter | Loaded 10 metadata variable(s) for SM
+2026-08-06 14:51:49,170 | INFO    | ttl_converter | Added domain SM to graph (10 row(s))
+2026-08-06 14:51:49,170 | INFO    | ttl_converter | Processed dataset SM (460 cumulative rows)
+2026-08-06 14:51:49,171 | INFO    | ttl_converter | Dataset SM.csv completed in 0.05 sec
+2026-08-06 14:51:49,171 | INFO    | ttl_converter | Starting Dataset SR.csv
+2026-08-06 14:51:49,175 | INFO    | ttl_converter | Loaded SR.csv with 10 row(s)
+2026-08-06 14:51:49,244 | INFO    | ttl_converter | Loaded 39 metadata variable(s) for SR
+2026-08-06 14:51:49,290 | INFO    | ttl_converter | Added domain SR to graph (10 row(s))
+2026-08-06 14:51:49,291 | INFO    | ttl_converter | Processed dataset SR (470 cumulative rows)
+2026-08-06 14:51:49,292 | INFO    | ttl_converter | Dataset SR.csv completed in 0.12 sec
+2026-08-06 14:51:49,293 | INFO    | ttl_converter | Starting Dataset SS.csv
+2026-08-06 14:51:49,316 | INFO    | ttl_converter | Loaded SS.csv with 10 row(s)
+2026-08-06 14:51:49,381 | INFO    | ttl_converter | Loaded 22 metadata variable(s) for SS
+2026-08-06 14:51:49,397 | INFO    | ttl_converter | Added domain SS to graph (10 row(s))
+2026-08-06 14:51:49,397 | INFO    | ttl_converter | Processed dataset SS (480 cumulative rows)
+2026-08-06 14:51:49,399 | INFO    | ttl_converter | Dataset SS.csv completed in 0.11 sec
+2026-08-06 14:51:49,400 | INFO    | ttl_converter | Starting Dataset SU.csv
+2026-08-06 14:51:49,427 | INFO    | ttl_converter | Loaded SU.csv with 10 row(s)
+2026-08-06 14:51:49,483 | INFO    | ttl_converter | Loaded 37 metadata variable(s) for SU
+2026-08-06 14:51:49,516 | INFO    | ttl_converter | Added domain SU to graph (10 row(s))
+2026-08-06 14:51:49,516 | INFO    | ttl_converter | Processed dataset SU (490 cumulative rows)
+2026-08-06 14:51:49,517 | INFO    | ttl_converter | Dataset SU.csv completed in 0.12 sec
+2026-08-06 14:51:49,517 | INFO    | ttl_converter | Starting Dataset SV.csv
+2026-08-06 14:51:49,523 | INFO    | ttl_converter | Loaded SV.csv with 10 row(s)
+2026-08-06 14:51:49,606 | INFO    | ttl_converter | Loaded 18 metadata variable(s) for SV
+2026-08-06 14:51:49,628 | INFO    | ttl_converter | Added domain SV to graph (10 row(s))
+2026-08-06 14:51:49,630 | INFO    | ttl_converter | Processed dataset SV (500 cumulative rows)
+2026-08-06 14:51:49,630 | INFO    | ttl_converter | Dataset SV.csv completed in 0.11 sec
+2026-08-06 14:51:49,631 | INFO    | ttl_converter | Starting Dataset TA.csv
+2026-08-06 14:51:49,636 | INFO    | ttl_converter | Loaded TA.csv with 10 row(s)
+2026-08-06 14:51:49,663 | INFO    | ttl_converter | Loaded 10 metadata variable(s) for TA
+2026-08-06 14:51:49,677 | INFO    | ttl_converter | Added domain TA to graph (10 row(s))
+2026-08-06 14:51:49,678 | INFO    | ttl_converter | Processed dataset TA (510 cumulative rows)
+2026-08-06 14:51:49,678 | INFO    | ttl_converter | Dataset TA.csv completed in 0.05 sec
+2026-08-06 14:51:49,679 | INFO    | ttl_converter | Starting Dataset TD.csv
+2026-08-06 14:51:49,684 | INFO    | ttl_converter | Loaded TD.csv with 10 row(s)
+2026-08-06 14:51:49,742 | INFO    | ttl_converter | Loaded 9 metadata variable(s) for TD
+2026-08-06 14:51:49,750 | INFO    | ttl_converter | Added domain TD to graph (10 row(s))
+2026-08-06 14:51:49,751 | INFO    | ttl_converter | Processed dataset TD (520 cumulative rows)
+2026-08-06 14:51:49,752 | INFO    | ttl_converter | Dataset TD.csv completed in 0.07 sec
+2026-08-06 14:51:49,752 | INFO    | ttl_converter | Starting Dataset TE.csv
+2026-08-06 14:51:49,783 | INFO    | ttl_converter | Loaded TE.csv with 10 row(s)
+2026-08-06 14:51:49,805 | INFO    | ttl_converter | Loaded 7 metadata variable(s) for TE
+2026-08-06 14:51:49,818 | INFO    | ttl_converter | Added domain TE to graph (10 row(s))
+2026-08-06 14:51:49,819 | INFO    | ttl_converter | Processed dataset TE (530 cumulative rows)
+2026-08-06 14:51:49,820 | INFO    | ttl_converter | Dataset TE.csv completed in 0.07 sec
+2026-08-06 14:51:49,821 | INFO    | ttl_converter | Starting Dataset TI.csv
+2026-08-06 14:51:49,826 | INFO    | ttl_converter | Loaded TI.csv with 10 row(s)
+2026-08-06 14:51:49,898 | INFO    | ttl_converter | Loaded 8 metadata variable(s) for TI
+2026-08-06 14:51:49,911 | INFO    | ttl_converter | Added domain TI to graph (10 row(s))
+2026-08-06 14:51:49,911 | INFO    | ttl_converter | Processed dataset TI (540 cumulative rows)
+2026-08-06 14:51:49,913 | INFO    | ttl_converter | Dataset TI.csv completed in 0.09 sec
+2026-08-06 14:51:49,914 | INFO    | ttl_converter | Starting Dataset TM.csv
+2026-08-06 14:51:49,957 | INFO    | ttl_converter | Loaded TM.csv with 10 row(s)
+2026-08-06 14:51:49,977 | INFO    | ttl_converter | Loaded 5 metadata variable(s) for TM
+2026-08-06 14:51:49,988 | INFO    | ttl_converter | Added domain TM to graph (10 row(s))
+2026-08-06 14:51:49,988 | INFO    | ttl_converter | Processed dataset TM (550 cumulative rows)
+2026-08-06 14:51:49,989 | INFO    | ttl_converter | Dataset TM.csv completed in 0.08 sec
+2026-08-06 14:51:49,990 | INFO    | ttl_converter | Starting Dataset TR.csv
+2026-08-06 14:51:50,026 | INFO    | ttl_converter | Loaded TR.csv with 10 row(s)
+2026-08-06 14:51:50,141 | INFO    | ttl_converter | Loaded 32 metadata variable(s) for TR
+2026-08-06 14:51:50,177 | INFO    | ttl_converter | Added domain TR to graph (10 row(s))
+2026-08-06 14:51:50,179 | INFO    | ttl_converter | Processed dataset TR (560 cumulative rows)
+2026-08-06 14:51:50,180 | INFO    | ttl_converter | Dataset TR.csv completed in 0.19 sec
+2026-08-06 14:51:50,180 | INFO    | ttl_converter | Starting Dataset TS.csv
+2026-08-06 14:51:50,213 | INFO    | ttl_converter | Loaded TS.csv with 10 row(s)
+2026-08-06 14:51:50,243 | INFO    | ttl_converter | Loaded 11 metadata variable(s) for TS
+2026-08-06 14:51:50,255 | INFO    | ttl_converter | Added domain TS to graph (10 row(s))
+2026-08-06 14:51:50,256 | INFO    | ttl_converter | Processed dataset TS (570 cumulative rows)
+2026-08-06 14:51:50,257 | INFO    | ttl_converter | Dataset TS.csv completed in 0.08 sec
+2026-08-06 14:51:50,257 | INFO    | ttl_converter | Starting Dataset TU.csv
+2026-08-06 14:51:50,291 | INFO    | ttl_converter | Loaded TU.csv with 10 row(s)
+2026-08-06 14:51:50,348 | INFO    | ttl_converter | Loaded 31 metadata variable(s) for TU
+2026-08-06 14:51:50,379 | INFO    | ttl_converter | Added domain TU to graph (10 row(s))
+2026-08-06 14:51:50,379 | INFO    | ttl_converter | Processed dataset TU (580 cumulative rows)
+2026-08-06 14:51:50,380 | INFO    | ttl_converter | Dataset TU.csv completed in 0.12 sec
+2026-08-06 14:51:50,380 | INFO    | ttl_converter | Starting Dataset TV.csv
+2026-08-06 14:51:50,411 | INFO    | ttl_converter | Loaded TV.csv with 10 row(s)
+2026-08-06 14:51:50,454 | INFO    | ttl_converter | Loaded 9 metadata variable(s) for TV
+2026-08-06 14:51:50,464 | INFO    | ttl_converter | Added domain TV to graph (10 row(s))
+2026-08-06 14:51:50,464 | INFO    | ttl_converter | Processed dataset TV (590 cumulative rows)
+2026-08-06 14:51:50,465 | INFO    | ttl_converter | Dataset TV.csv completed in 0.08 sec
+2026-08-06 14:51:50,466 | INFO    | ttl_converter | Starting Dataset UR.csv
+2026-08-06 14:51:50,498 | INFO    | ttl_converter | Loaded UR.csv with 10 row(s)
+2026-08-06 14:51:50,615 | INFO    | ttl_converter | Loaded 43 metadata variable(s) for UR
+2026-08-06 14:51:50,674 | INFO    | ttl_converter | Added domain UR to graph (10 row(s))
+2026-08-06 14:51:50,675 | INFO    | ttl_converter | Processed dataset UR (600 cumulative rows)
+2026-08-06 14:51:50,675 | INFO    | ttl_converter | Dataset UR.csv completed in 0.21 sec
+2026-08-06 14:51:50,676 | INFO    | ttl_converter | Starting Dataset VS.csv
+2026-08-06 14:51:50,680 | INFO    | ttl_converter | Loaded VS.csv with 10 row(s)
+2026-08-06 14:51:50,759 | INFO    | ttl_converter | Loaded 38 metadata variable(s) for VS
+2026-08-06 14:51:50,797 | INFO    | ttl_converter | Added domain VS to graph (10 row(s))
+2026-08-06 14:51:50,798 | INFO    | ttl_converter | Processed dataset VS (610 cumulative rows)
+2026-08-06 14:51:50,799 | INFO    | ttl_converter | Dataset VS.csv completed in 0.12 sec
+2026-08-06 14:51:53,926 | INFO    | ttl_converter | Serialized 19590 triples to output\SD0002\ttl\SD0002_valid.ttl
+2026-08-06 14:51:53,927 | INFO    | ttl_converter | TTL conversion completed in 10.54 sec
+2026-08-06 14:51:53,927 | INFO    | ttl_converter | Conversion complete: datasets=61 rows=610 triples=19590 output=output\SD0002\ttl\SD0002_valid.ttl elapsed=10.54 sec
+2026-08-06 14:51:53,930 | INFO    | ttl_converter | Total execution completed in 10.85 sec
+2026-08-06 14:51:53,930 | INFO    | ttl_converter | TTL conversion execution ended: datasets=61 rows=610 triples=19590 output=output\SD0002\ttl\SD0002_valid.ttl
+2026-08-06 14:52:51,928 | INFO    | ttl_converter | TTL conversion execution started: output\SD0002\SD0002_Invalid
+2026-08-06 14:52:51,928 | INFO    | ttl_converter | Starting Total execution
+2026-08-06 14:52:52,172 | INFO    | ttl_converter | Initialized shared RDF graph
+2026-08-06 14:52:52,172 | INFO    | ttl_converter | Starting TTL conversion
+2026-08-06 14:52:52,181 | INFO    | ttl_converter | Discovered 61 CSV dataset(s) in output\SD0002\SD0002_Invalid
+2026-08-06 14:52:52,182 | INFO    | ttl_converter | Starting Dataset AE.csv
+2026-08-06 14:52:52,209 | INFO    | ttl_converter | Loaded AE.csv with 42 row(s)
+2026-08-06 14:52:52,281 | INFO    | ttl_converter | Loaded 59 metadata variable(s) for AE
+2026-08-06 14:52:52,425 | INFO    | ttl_converter | Added domain AE to graph (42 row(s))
+2026-08-06 14:52:52,426 | INFO    | ttl_converter | Processed dataset AE (42 cumulative rows)
+2026-08-06 14:52:52,427 | INFO    | ttl_converter | Dataset AE.csv completed in 0.25 sec
+2026-08-06 14:52:52,427 | INFO    | ttl_converter | Starting Dataset AG.csv
+2026-08-06 14:52:52,461 | INFO    | ttl_converter | Loaded AG.csv with 26 row(s)
+2026-08-06 14:52:52,527 | INFO    | ttl_converter | Loaded 41 metadata variable(s) for AG
+2026-08-06 14:52:52,592 | INFO    | ttl_converter | Added domain AG to graph (26 row(s))
+2026-08-06 14:52:52,593 | INFO    | ttl_converter | Processed dataset AG (68 cumulative rows)
+2026-08-06 14:52:52,594 | INFO    | ttl_converter | Dataset AG.csv completed in 0.17 sec
+2026-08-06 14:52:52,594 | INFO    | ttl_converter | Starting Dataset BE.csv
+2026-08-06 14:52:52,597 | INFO    | ttl_converter | Loaded BE.csv with 26 row(s)
+2026-08-06 14:52:52,629 | INFO    | ttl_converter | Loaded 25 metadata variable(s) for BE
+2026-08-06 14:52:52,673 | INFO    | ttl_converter | Added domain BE to graph (26 row(s))
+2026-08-06 14:52:52,673 | INFO    | ttl_converter | Processed dataset BE (94 cumulative rows)
+2026-08-06 14:52:52,674 | INFO    | ttl_converter | Dataset BE.csv completed in 0.08 sec
+2026-08-06 14:52:52,674 | INFO    | ttl_converter | Starting Dataset BS.csv
+2026-08-06 14:52:52,697 | INFO    | ttl_converter | Loaded BS.csv with 42 row(s)
+2026-08-06 14:52:52,742 | INFO    | ttl_converter | Loaded 35 metadata variable(s) for BS
+2026-08-06 14:52:52,826 | INFO    | ttl_converter | Added domain BS to graph (42 row(s))
+2026-08-06 14:52:52,827 | INFO    | ttl_converter | Processed dataset BS (136 cumulative rows)
+2026-08-06 14:52:52,827 | INFO    | ttl_converter | Dataset BS.csv completed in 0.15 sec
+2026-08-06 14:52:52,828 | INFO    | ttl_converter | Starting Dataset CE.csv
+2026-08-06 14:52:52,856 | INFO    | ttl_converter | Loaded CE.csv with 26 row(s)
+2026-08-06 14:52:52,907 | INFO    | ttl_converter | Loaded 32 metadata variable(s) for CE
+2026-08-06 14:52:52,964 | INFO    | ttl_converter | Added domain CE to graph (26 row(s))
+2026-08-06 14:52:52,965 | INFO    | ttl_converter | Processed dataset CE (162 cumulative rows)
+2026-08-06 14:52:52,965 | INFO    | ttl_converter | Dataset CE.csv completed in 0.14 sec
+2026-08-06 14:52:52,965 | INFO    | ttl_converter | Starting Dataset CM.csv
+2026-08-06 14:52:52,991 | INFO    | ttl_converter | Loaded CM.csv with 26 row(s)
+2026-08-06 14:52:53,064 | INFO    | ttl_converter | Loaded 41 metadata variable(s) for CM
+2026-08-06 14:52:53,136 | INFO    | ttl_converter | Added domain CM to graph (26 row(s))
+2026-08-06 14:52:53,136 | INFO    | ttl_converter | Processed dataset CM (188 cumulative rows)
+2026-08-06 14:52:53,137 | INFO    | ttl_converter | Dataset CM.csv completed in 0.17 sec
+2026-08-06 14:52:53,137 | INFO    | ttl_converter | Starting Dataset CO.csv
+2026-08-06 14:52:53,161 | INFO    | ttl_converter | Loaded CO.csv with 26 row(s)
+2026-08-06 14:52:53,179 | INFO    | ttl_converter | Loaded 13 metadata variable(s) for CO
+2026-08-06 14:52:53,200 | INFO    | ttl_converter | Added domain CO to graph (26 row(s))
+2026-08-06 14:52:53,200 | INFO    | ttl_converter | Processed dataset CO (214 cumulative rows)
+2026-08-06 14:52:53,201 | INFO    | ttl_converter | Dataset CO.csv completed in 0.06 sec
+2026-08-06 14:52:53,201 | INFO    | ttl_converter | Starting Dataset CP.csv
+2026-08-06 14:52:53,236 | INFO    | ttl_converter | Loaded CP.csv with 42 row(s)
+2026-08-06 14:52:53,312 | INFO    | ttl_converter | Loaded 62 metadata variable(s) for CP
+2026-08-06 14:52:53,457 | INFO    | ttl_converter | Added domain CP to graph (42 row(s))
+2026-08-06 14:52:53,458 | INFO    | ttl_converter | Processed dataset CP (256 cumulative rows)
+2026-08-06 14:52:53,458 | INFO    | ttl_converter | Dataset CP.csv completed in 0.26 sec
+2026-08-06 14:52:53,459 | INFO    | ttl_converter | Starting Dataset CV.csv
+2026-08-06 14:52:53,492 | INFO    | ttl_converter | Loaded CV.csv with 42 row(s)
+2026-08-06 14:52:53,550 | INFO    | ttl_converter | Loaded 42 metadata variable(s) for CV
+2026-08-06 14:52:53,659 | INFO    | ttl_converter | Added domain CV to graph (42 row(s))
+2026-08-06 14:52:53,660 | INFO    | ttl_converter | Processed dataset CV (298 cumulative rows)
+2026-08-06 14:52:53,660 | INFO    | ttl_converter | Dataset CV.csv completed in 0.20 sec
+2026-08-06 14:52:53,661 | INFO    | ttl_converter | Starting Dataset DA.csv
+2026-08-06 14:52:53,693 | INFO    | ttl_converter | Loaded DA.csv with 42 row(s)
+2026-08-06 14:52:53,736 | INFO    | ttl_converter | Loaded 27 metadata variable(s) for DA
+2026-08-06 14:52:53,803 | INFO    | ttl_converter | Added domain DA to graph (42 row(s))
+2026-08-06 14:52:53,804 | INFO    | ttl_converter | Processed dataset DA (340 cumulative rows)
+2026-08-06 14:52:53,804 | INFO    | ttl_converter | Dataset DA.csv completed in 0.14 sec
+2026-08-06 14:52:53,805 | INFO    | ttl_converter | Starting Dataset DD.csv
+2026-08-06 14:52:53,829 | INFO    | ttl_converter | Loaded DD.csv with 42 row(s)
+2026-08-06 14:52:53,850 | INFO    | ttl_converter | Loaded 12 metadata variable(s) for DD
+2026-08-06 14:52:53,887 | INFO    | ttl_converter | Added domain DD to graph (42 row(s))
+2026-08-06 14:52:53,888 | INFO    | ttl_converter | Processed dataset DD (382 cumulative rows)
+2026-08-06 14:52:53,888 | INFO    | ttl_converter | Dataset DD.csv completed in 0.08 sec
+2026-08-06 14:52:53,888 | INFO    | ttl_converter | Starting Dataset DM.csv
+2026-08-06 14:52:53,922 | INFO    | ttl_converter | Loaded DM.csv with 48 row(s)
+2026-08-06 14:52:53,966 | INFO    | ttl_converter | Loaded 32 metadata variable(s) for DM
+2026-08-06 14:52:54,073 | INFO    | ttl_converter | Added domain DM to graph (48 row(s))
+2026-08-06 14:52:54,074 | INFO    | ttl_converter | Processed dataset DM (430 cumulative rows)
+2026-08-06 14:52:54,074 | INFO    | ttl_converter | Dataset DM.csv completed in 0.19 sec
+2026-08-06 14:52:54,075 | INFO    | ttl_converter | Starting Dataset DS.csv
+2026-08-06 14:52:54,098 | INFO    | ttl_converter | Loaded DS.csv with 42 row(s)
+2026-08-06 14:52:54,120 | INFO    | ttl_converter | Loaded 16 metadata variable(s) for DS
+2026-08-06 14:52:54,161 | INFO    | ttl_converter | Added domain DS to graph (42 row(s))
+2026-08-06 14:52:54,162 | INFO    | ttl_converter | Processed dataset DS (472 cumulative rows)
+2026-08-06 14:52:54,162 | INFO    | ttl_converter | Dataset DS.csv completed in 0.09 sec
+2026-08-06 14:52:54,163 | INFO    | ttl_converter | Starting Dataset DV.csv
+2026-08-06 14:52:54,167 | INFO    | ttl_converter | Loaded DV.csv with 26 row(s)
+2026-08-06 14:52:54,187 | INFO    | ttl_converter | Loaded 16 metadata variable(s) for DV
+2026-08-06 14:52:54,213 | INFO    | ttl_converter | Added domain DV to graph (26 row(s))
+2026-08-06 14:52:54,214 | INFO    | ttl_converter | Processed dataset DV (498 cumulative rows)
+2026-08-06 14:52:54,214 | INFO    | ttl_converter | Dataset DV.csv completed in 0.05 sec
+2026-08-06 14:52:54,215 | INFO    | ttl_converter | Starting Dataset EC.csv
+2026-08-06 14:52:54,245 | INFO    | ttl_converter | Loaded EC.csv with 26 row(s)
+2026-08-06 14:52:54,299 | INFO    | ttl_converter | Loaded 44 metadata variable(s) for EC
+2026-08-06 14:52:54,366 | INFO    | ttl_converter | Added domain EC to graph (26 row(s))
+2026-08-06 14:52:54,366 | INFO    | ttl_converter | Processed dataset EC (524 cumulative rows)
+2026-08-06 14:52:54,366 | INFO    | ttl_converter | Dataset EC.csv completed in 0.15 sec
+2026-08-06 14:52:54,367 | INFO    | ttl_converter | Starting Dataset EG.csv
+2026-08-06 14:52:54,388 | INFO    | ttl_converter | Loaded EG.csv with 42 row(s)
+2026-08-06 14:52:54,527 | INFO    | ttl_converter | Loaded 44 metadata variable(s) for EG
+2026-08-06 14:52:54,666 | INFO    | ttl_converter | Added domain EG to graph (42 row(s))
+2026-08-06 14:52:54,667 | INFO    | ttl_converter | Processed dataset EG (566 cumulative rows)
+2026-08-06 14:52:54,667 | INFO    | ttl_converter | Dataset EG.csv completed in 0.30 sec
+2026-08-06 14:52:54,667 | INFO    | ttl_converter | Starting Dataset EX.csv
+2026-08-06 14:52:54,698 | INFO    | ttl_converter | Loaded EX.csv with 26 row(s)
+2026-08-06 14:52:54,755 | INFO    | ttl_converter | Loaded 37 metadata variable(s) for EX
+2026-08-06 14:52:54,833 | INFO    | ttl_converter | Added domain EX to graph (26 row(s))
+2026-08-06 14:52:54,833 | INFO    | ttl_converter | Processed dataset EX (592 cumulative rows)
+2026-08-06 14:52:54,834 | INFO    | ttl_converter | Dataset EX.csv completed in 0.17 sec
+2026-08-06 14:52:54,834 | INFO    | ttl_converter | Starting Dataset FA.csv
+2026-08-06 14:52:54,867 | INFO    | ttl_converter | Loaded FA.csv with 48 row(s)
+2026-08-06 14:52:54,905 | INFO    | ttl_converter | Loaded 30 metadata variable(s) for FA
+2026-08-06 14:52:54,992 | INFO    | ttl_converter | Added domain FA to graph (48 row(s))
+2026-08-06 14:52:54,992 | INFO    | ttl_converter | Processed dataset FA (640 cumulative rows)
+2026-08-06 14:52:54,993 | INFO    | ttl_converter | Dataset FA.csv completed in 0.16 sec
+2026-08-06 14:52:54,993 | INFO    | ttl_converter | Starting Dataset FT.csv
+2026-08-06 14:52:55,023 | INFO    | ttl_converter | Loaded FT.csv with 48 row(s)
+2026-08-06 14:52:55,069 | INFO    | ttl_converter | Loaded 38 metadata variable(s) for FT
+2026-08-06 14:52:55,173 | INFO    | ttl_converter | Added domain FT to graph (48 row(s))
+2026-08-06 14:52:55,174 | INFO    | ttl_converter | Processed dataset FT (688 cumulative rows)
+2026-08-06 14:52:55,174 | INFO    | ttl_converter | Dataset FT.csv completed in 0.18 sec
+2026-08-06 14:52:55,175 | INFO    | ttl_converter | Starting Dataset GF.csv
+2026-08-06 14:52:55,203 | INFO    | ttl_converter | Loaded GF.csv with 42 row(s)
+2026-08-06 14:52:55,274 | INFO    | ttl_converter | Loaded 57 metadata variable(s) for GF
+2026-08-06 14:52:55,411 | INFO    | ttl_converter | Added domain GF to graph (42 row(s))
+2026-08-06 14:52:55,412 | INFO    | ttl_converter | Processed dataset GF (730 cumulative rows)
+2026-08-06 14:52:55,412 | INFO    | ttl_converter | Dataset GF.csv completed in 0.24 sec
+2026-08-06 14:52:55,412 | INFO    | ttl_converter | Starting Dataset HO.csv
+2026-08-06 14:52:55,416 | INFO    | ttl_converter | Loaded HO.csv with 26 row(s)
+2026-08-06 14:52:55,452 | INFO    | ttl_converter | Loaded 28 metadata variable(s) for HO
+2026-08-06 14:52:55,496 | INFO    | ttl_converter | Added domain HO to graph (26 row(s))
+2026-08-06 14:52:55,496 | INFO    | ttl_converter | Processed dataset HO (756 cumulative rows)
+2026-08-06 14:52:55,497 | INFO    | ttl_converter | Dataset HO.csv completed in 0.08 sec
+2026-08-06 14:52:55,497 | INFO    | ttl_converter | Starting Dataset IE.csv
+2026-08-06 14:52:55,526 | INFO    | ttl_converter | Loaded IE.csv with 50 row(s)
+2026-08-06 14:52:55,549 | INFO    | ttl_converter | Loaded 18 metadata variable(s) for IE
+2026-08-06 14:52:55,604 | INFO    | ttl_converter | Added domain IE to graph (50 row(s))
+2026-08-06 14:52:55,604 | INFO    | ttl_converter | Processed dataset IE (806 cumulative rows)
+2026-08-06 14:52:55,605 | INFO    | ttl_converter | Dataset IE.csv completed in 0.11 sec
+2026-08-06 14:52:55,605 | INFO    | ttl_converter | Starting Dataset IS.csv
+2026-08-06 14:52:55,640 | INFO    | ttl_converter | Loaded IS.csv with 42 row(s)
+2026-08-06 14:52:55,711 | INFO    | ttl_converter | Loaded 54 metadata variable(s) for IS
+2026-08-06 14:52:55,836 | INFO    | ttl_converter | Added domain IS to graph (42 row(s))
+2026-08-06 14:52:55,836 | INFO    | ttl_converter | Processed dataset IS (848 cumulative rows)
+2026-08-06 14:52:55,837 | INFO    | ttl_converter | Dataset IS.csv completed in 0.23 sec
+2026-08-06 14:52:55,837 | INFO    | ttl_converter | Starting Dataset LB.csv
+2026-08-06 14:52:55,860 | INFO    | ttl_converter | Loaded LB.csv with 42 row(s)
+2026-08-06 14:52:55,939 | INFO    | ttl_converter | Loaded 62 metadata variable(s) for LB
+2026-08-06 14:52:56,083 | INFO    | ttl_converter | Added domain LB to graph (42 row(s))
+2026-08-06 14:52:56,084 | INFO    | ttl_converter | Processed dataset LB (890 cumulative rows)
+2026-08-06 14:52:56,084 | INFO    | ttl_converter | Dataset LB.csv completed in 0.25 sec
+2026-08-06 14:52:56,084 | INFO    | ttl_converter | Starting Dataset MB.csv
+2026-08-06 14:52:56,113 | INFO    | ttl_converter | Loaded MB.csv with 42 row(s)
+2026-08-06 14:52:56,171 | INFO    | ttl_converter | Loaded 43 metadata variable(s) for MB
+2026-08-06 14:52:56,311 | INFO    | ttl_converter | Added domain MB to graph (42 row(s))
+2026-08-06 14:52:56,311 | INFO    | ttl_converter | Processed dataset MB (932 cumulative rows)
+2026-08-06 14:52:56,312 | INFO    | ttl_converter | Dataset MB.csv completed in 0.23 sec
+2026-08-06 14:52:56,312 | INFO    | ttl_converter | Starting Dataset MH.csv
+2026-08-06 14:52:56,316 | INFO    | ttl_converter | Loaded MH.csv with 26 row(s)
+2026-08-06 14:52:56,352 | INFO    | ttl_converter | Loaded 29 metadata variable(s) for MH
+2026-08-06 14:52:56,401 | INFO    | ttl_converter | Added domain MH to graph (26 row(s))
+2026-08-06 14:52:56,402 | INFO    | ttl_converter | Processed dataset MH (958 cumulative rows)
+2026-08-06 14:52:56,402 | INFO    | ttl_converter | Dataset MH.csv completed in 0.09 sec
+2026-08-06 14:52:56,403 | INFO    | ttl_converter | Starting Dataset MI.csv
+2026-08-06 14:52:56,430 | INFO    | ttl_converter | Loaded MI.csv with 48 row(s)
+2026-08-06 14:52:56,479 | INFO    | ttl_converter | Loaded 37 metadata variable(s) for MI
+2026-08-06 14:52:56,589 | INFO    | ttl_converter | Added domain MI to graph (48 row(s))
+2026-08-06 14:52:56,589 | INFO    | ttl_converter | Processed dataset MI (1006 cumulative rows)
+2026-08-06 14:52:56,590 | INFO    | ttl_converter | Dataset MI.csv completed in 0.19 sec
+2026-08-06 14:52:56,590 | INFO    | ttl_converter | Starting Dataset MK.csv
+2026-08-06 14:52:56,625 | INFO    | ttl_converter | Loaded MK.csv with 42 row(s)
+2026-08-06 14:52:56,691 | INFO    | ttl_converter | Loaded 42 metadata variable(s) for MK
+2026-08-06 14:52:56,800 | INFO    | ttl_converter | Added domain MK to graph (42 row(s))
+2026-08-06 14:52:56,801 | INFO    | ttl_converter | Processed dataset MK (1048 cumulative rows)
+2026-08-06 14:52:56,801 | INFO    | ttl_converter | Dataset MK.csv completed in 0.21 sec
+2026-08-06 14:52:56,801 | INFO    | ttl_converter | Starting Dataset ML.csv
+2026-08-06 14:52:56,831 | INFO    | ttl_converter | Loaded ML.csv with 26 row(s)
+2026-08-06 14:52:56,888 | INFO    | ttl_converter | Loaded 37 metadata variable(s) for ML
+2026-08-06 14:52:56,953 | INFO    | ttl_converter | Added domain ML to graph (26 row(s))
+2026-08-06 14:52:56,953 | INFO    | ttl_converter | Processed dataset ML (1074 cumulative rows)
+2026-08-06 14:52:56,953 | INFO    | ttl_converter | Dataset ML.csv completed in 0.15 sec
+2026-08-06 14:52:56,954 | INFO    | ttl_converter | Starting Dataset MS.csv
+2026-08-06 14:52:56,985 | INFO    | ttl_converter | Loaded MS.csv with 42 row(s)
+2026-08-06 14:52:57,092 | INFO    | ttl_converter | Loaded 61 metadata variable(s) for MS
+2026-08-06 14:52:57,262 | INFO    | ttl_converter | Added domain MS to graph (42 row(s))
+2026-08-06 14:52:57,263 | INFO    | ttl_converter | Processed dataset MS (1116 cumulative rows)
+2026-08-06 14:52:57,263 | INFO    | ttl_converter | Dataset MS.csv completed in 0.31 sec
+2026-08-06 14:52:57,264 | INFO    | ttl_converter | Starting Dataset NV.csv
+2026-08-06 14:52:57,307 | INFO    | ttl_converter | Loaded NV.csv with 42 row(s)
+2026-08-06 14:52:57,375 | INFO    | ttl_converter | Loaded 42 metadata variable(s) for NV
+2026-08-06 14:52:57,495 | INFO    | ttl_converter | Added domain NV to graph (42 row(s))
+2026-08-06 14:52:57,496 | INFO    | ttl_converter | Processed dataset NV (1158 cumulative rows)
+2026-08-06 14:52:57,496 | INFO    | ttl_converter | Dataset NV.csv completed in 0.23 sec
+2026-08-06 14:52:57,496 | INFO    | ttl_converter | Starting Dataset OE.csv
+2026-08-06 14:52:57,532 | INFO    | ttl_converter | Loaded OE.csv with 42 row(s)
+2026-08-06 14:52:57,607 | INFO    | ttl_converter | Loaded 52 metadata variable(s) for OE
+2026-08-06 14:52:57,759 | INFO    | ttl_converter | Added domain OE to graph (42 row(s))
+2026-08-06 14:52:57,759 | INFO    | ttl_converter | Processed dataset OE (1200 cumulative rows)
+2026-08-06 14:52:57,760 | INFO    | ttl_converter | Dataset OE.csv completed in 0.26 sec
+2026-08-06 14:52:57,760 | INFO    | ttl_converter | Starting Dataset PC.csv
+2026-08-06 14:52:57,790 | INFO    | ttl_converter | Loaded PC.csv with 42 row(s)
+2026-08-06 14:52:57,846 | INFO    | ttl_converter | Loaded 41 metadata variable(s) for PC
+2026-08-06 14:52:58,015 | INFO    | ttl_converter | Added domain PC to graph (42 row(s))
+2026-08-06 14:52:58,016 | INFO    | ttl_converter | Processed dataset PC (1242 cumulative rows)
+2026-08-06 14:52:58,016 | INFO    | ttl_converter | Dataset PC.csv completed in 0.26 sec
+2026-08-06 14:52:58,017 | INFO    | ttl_converter | Starting Dataset PE.csv
+2026-08-06 14:52:58,053 | INFO    | ttl_converter | Loaded PE.csv with 42 row(s)
+2026-08-06 14:52:58,128 | INFO    | ttl_converter | Loaded 30 metadata variable(s) for PE
+2026-08-06 14:52:58,248 | INFO    | ttl_converter | Added domain PE to graph (42 row(s))
+2026-08-06 14:52:58,248 | INFO    | ttl_converter | Processed dataset PE (1284 cumulative rows)
+2026-08-06 14:52:58,249 | INFO    | ttl_converter | Dataset PE.csv completed in 0.23 sec
+2026-08-06 14:52:58,249 | INFO    | ttl_converter | Starting Dataset PP.csv
+2026-08-06 14:52:58,279 | INFO    | ttl_converter | Loaded PP.csv with 42 row(s)
+2026-08-06 14:52:58,335 | INFO    | ttl_converter | Loaded 26 metadata variable(s) for PP
+2026-08-06 14:52:58,428 | INFO    | ttl_converter | Added domain PP to graph (42 row(s))
+2026-08-06 14:52:58,429 | INFO    | ttl_converter | Processed dataset PP (1326 cumulative rows)
+2026-08-06 14:52:58,429 | INFO    | ttl_converter | Dataset PP.csv completed in 0.18 sec
+2026-08-06 14:52:58,430 | INFO    | ttl_converter | Starting Dataset PR.csv
+2026-08-06 14:52:58,464 | INFO    | ttl_converter | Loaded PR.csv with 26 row(s)
+2026-08-06 14:52:58,535 | INFO    | ttl_converter | Loaded 45 metadata variable(s) for PR
+2026-08-06 14:52:58,613 | INFO    | ttl_converter | Added domain PR to graph (26 row(s))
+2026-08-06 14:52:58,614 | INFO    | ttl_converter | Processed dataset PR (1352 cumulative rows)
+2026-08-06 14:52:58,614 | INFO    | ttl_converter | Dataset PR.csv completed in 0.18 sec
+2026-08-06 14:52:58,615 | INFO    | ttl_converter | Starting Dataset QS.csv
+2026-08-06 14:52:58,648 | INFO    | ttl_converter | Loaded QS.csv with 48 row(s)
+2026-08-06 14:52:58,711 | INFO    | ttl_converter | Loaded 35 metadata variable(s) for QS
+2026-08-06 14:52:58,824 | INFO    | ttl_converter | Added domain QS to graph (48 row(s))
+2026-08-06 14:52:58,824 | INFO    | ttl_converter | Processed dataset QS (1400 cumulative rows)
+2026-08-06 14:52:58,825 | INFO    | ttl_converter | Dataset QS.csv completed in 0.21 sec
+2026-08-06 14:52:58,825 | INFO    | ttl_converter | Starting Dataset RE.csv
+2026-08-06 14:52:58,859 | INFO    | ttl_converter | Loaded RE.csv with 42 row(s)
+2026-08-06 14:52:58,926 | INFO    | ttl_converter | Loaded 47 metadata variable(s) for RE
+2026-08-06 14:52:59,055 | INFO    | ttl_converter | Added domain RE to graph (42 row(s))
+2026-08-06 14:52:59,056 | INFO    | ttl_converter | Processed dataset RE (1442 cumulative rows)
+2026-08-06 14:52:59,056 | INFO    | ttl_converter | Dataset RE.csv completed in 0.23 sec
+2026-08-06 14:52:59,057 | INFO    | ttl_converter | Starting Dataset RELREC.csv
+2026-08-06 14:52:59,085 | INFO    | ttl_converter | Loaded RELREC.csv with 15 row(s)
+2026-08-06 14:52:59,094 | INFO    | ttl_converter | Loaded 7 metadata variable(s) for RELREC
+2026-08-06 14:52:59,107 | INFO    | ttl_converter | Added domain RELREC to graph (15 row(s))
+2026-08-06 14:52:59,107 | INFO    | ttl_converter | Processed dataset RELREC (1457 cumulative rows)
+2026-08-06 14:52:59,107 | INFO    | ttl_converter | Dataset RELREC.csv completed in 0.05 sec
+2026-08-06 14:52:59,108 | INFO    | ttl_converter | Starting Dataset RELSPEC.csv
+2026-08-06 14:52:59,111 | INFO    | ttl_converter | Loaded RELSPEC.csv with 15 row(s)
+2026-08-06 14:52:59,123 | INFO    | ttl_converter | Loaded 6 metadata variable(s) for RELSPEC
+2026-08-06 14:52:59,130 | INFO    | ttl_converter | Added domain RELSPEC to graph (15 row(s))
+2026-08-06 14:52:59,130 | INFO    | ttl_converter | Processed dataset RELSPEC (1472 cumulative rows)
+2026-08-06 14:52:59,131 | INFO    | ttl_converter | Dataset RELSPEC.csv completed in 0.02 sec
+2026-08-06 14:52:59,132 | INFO    | ttl_converter | Starting Dataset RELSUB.csv
+2026-08-06 14:52:59,136 | INFO    | ttl_converter | Loaded RELSUB.csv with 8 row(s)
+2026-08-06 14:52:59,146 | INFO    | ttl_converter | Loaded 5 metadata variable(s) for RELSUB
+2026-08-06 14:52:59,151 | INFO    | ttl_converter | Added domain RELSUB to graph (8 row(s))
+2026-08-06 14:52:59,151 | INFO    | ttl_converter | Processed dataset RELSUB (1480 cumulative rows)
+2026-08-06 14:52:59,152 | INFO    | ttl_converter | Dataset RELSUB.csv completed in 0.02 sec
+2026-08-06 14:52:59,152 | INFO    | ttl_converter | Starting Dataset RP.csv
+2026-08-06 14:52:59,178 | INFO    | ttl_converter | Loaded RP.csv with 42 row(s)
+2026-08-06 14:52:59,237 | INFO    | ttl_converter | Loaded 36 metadata variable(s) for RP
+2026-08-06 14:52:59,419 | INFO    | ttl_converter | Added domain RP to graph (42 row(s))
+2026-08-06 14:52:59,420 | INFO    | ttl_converter | Processed dataset RP (1522 cumulative rows)
+2026-08-06 14:52:59,420 | INFO    | ttl_converter | Dataset RP.csv completed in 0.27 sec
+2026-08-06 14:52:59,421 | INFO    | ttl_converter | Starting Dataset RS.csv
+2026-08-06 14:52:59,460 | INFO    | ttl_converter | Loaded RS.csv with 42 row(s)
+2026-08-06 14:52:59,538 | INFO    | ttl_converter | Loaded 46 metadata variable(s) for RS
+2026-08-06 14:52:59,662 | INFO    | ttl_converter | Added domain RS to graph (42 row(s))
+2026-08-06 14:52:59,662 | INFO    | ttl_converter | Processed dataset RS (1564 cumulative rows)
+2026-08-06 14:52:59,663 | INFO    | ttl_converter | Dataset RS.csv completed in 0.24 sec
+2026-08-06 14:52:59,663 | INFO    | ttl_converter | Starting Dataset SC.csv
+2026-08-06 14:52:59,667 | INFO    | ttl_converter | Loaded SC.csv with 42 row(s)
+2026-08-06 14:52:59,705 | INFO    | ttl_converter | Loaded 24 metadata variable(s) for SC
+2026-08-06 14:52:59,774 | INFO    | ttl_converter | Added domain SC to graph (42 row(s))
+2026-08-06 14:52:59,774 | INFO    | ttl_converter | Processed dataset SC (1606 cumulative rows)
+2026-08-06 14:52:59,774 | INFO    | ttl_converter | Dataset SC.csv completed in 0.11 sec
+2026-08-06 14:52:59,775 | INFO    | ttl_converter | Starting Dataset SE.csv
+2026-08-06 14:52:59,778 | INFO    | ttl_converter | Loaded SE.csv with 42 row(s)
+2026-08-06 14:52:59,796 | INFO    | ttl_converter | Loaded 13 metadata variable(s) for SE
+2026-08-06 14:52:59,837 | INFO    | ttl_converter | Added domain SE to graph (42 row(s))
+2026-08-06 14:52:59,838 | INFO    | ttl_converter | Processed dataset SE (1648 cumulative rows)
+2026-08-06 14:52:59,839 | INFO    | ttl_converter | Dataset SE.csv completed in 0.06 sec
+2026-08-06 14:52:59,839 | INFO    | ttl_converter | Starting Dataset SM.csv
+2026-08-06 14:52:59,842 | INFO    | ttl_converter | Loaded SM.csv with 42 row(s)
+2026-08-06 14:52:59,857 | INFO    | ttl_converter | Loaded 10 metadata variable(s) for SM
+2026-08-06 14:52:59,987 | INFO    | ttl_converter | Added domain SM to graph (42 row(s))
+2026-08-06 14:52:59,998 | INFO    | ttl_converter | Processed dataset SM (1690 cumulative rows)
+2026-08-06 14:52:59,998 | INFO    | ttl_converter | Dataset SM.csv completed in 0.16 sec
+2026-08-06 14:52:59,999 | INFO    | ttl_converter | Starting Dataset SR.csv
+2026-08-06 14:53:00,071 | INFO    | ttl_converter | Loaded SR.csv with 48 row(s)
+2026-08-06 14:53:00,127 | INFO    | ttl_converter | Loaded 39 metadata variable(s) for SR
+2026-08-06 14:53:00,246 | INFO    | ttl_converter | Added domain SR to graph (48 row(s))
+2026-08-06 14:53:00,246 | INFO    | ttl_converter | Processed dataset SR (1738 cumulative rows)
+2026-08-06 14:53:00,247 | INFO    | ttl_converter | Dataset SR.csv completed in 0.25 sec
+2026-08-06 14:53:00,247 | INFO    | ttl_converter | Starting Dataset SS.csv
+2026-08-06 14:53:00,250 | INFO    | ttl_converter | Loaded SS.csv with 42 row(s)
+2026-08-06 14:53:00,285 | INFO    | ttl_converter | Loaded 22 metadata variable(s) for SS
+2026-08-06 14:53:00,341 | INFO    | ttl_converter | Added domain SS to graph (42 row(s))
+2026-08-06 14:53:00,341 | INFO    | ttl_converter | Processed dataset SS (1780 cumulative rows)
+2026-08-06 14:53:00,342 | INFO    | ttl_converter | Dataset SS.csv completed in 0.09 sec
+2026-08-06 14:53:00,342 | INFO    | ttl_converter | Starting Dataset SU.csv
+2026-08-06 14:53:00,367 | INFO    | ttl_converter | Loaded SU.csv with 26 row(s)
+2026-08-06 14:53:00,415 | INFO    | ttl_converter | Loaded 37 metadata variable(s) for SU
+2026-08-06 14:53:00,470 | INFO    | ttl_converter | Added domain SU to graph (26 row(s))
+2026-08-06 14:53:00,470 | INFO    | ttl_converter | Processed dataset SU (1806 cumulative rows)
+2026-08-06 14:53:00,470 | INFO    | ttl_converter | Dataset SU.csv completed in 0.13 sec
+2026-08-06 14:53:00,471 | INFO    | ttl_converter | Starting Dataset SV.csv
+2026-08-06 14:53:00,474 | INFO    | ttl_converter | Loaded SV.csv with 26 row(s)
+2026-08-06 14:53:00,497 | INFO    | ttl_converter | Loaded 18 metadata variable(s) for SV
+2026-08-06 14:53:00,526 | INFO    | ttl_converter | Added domain SV to graph (26 row(s))
+2026-08-06 14:53:00,526 | INFO    | ttl_converter | Processed dataset SV (1832 cumulative rows)
+2026-08-06 14:53:00,527 | INFO    | ttl_converter | Dataset SV.csv completed in 0.06 sec
+2026-08-06 14:53:00,527 | INFO    | ttl_converter | Starting Dataset TA.csv
+2026-08-06 14:53:00,531 | INFO    | ttl_converter | Loaded TA.csv with 48 row(s)
+2026-08-06 14:53:00,545 | INFO    | ttl_converter | Loaded 10 metadata variable(s) for TA
+2026-08-06 14:53:00,579 | INFO    | ttl_converter | Added domain TA to graph (48 row(s))
+2026-08-06 14:53:00,579 | INFO    | ttl_converter | Processed dataset TA (1880 cumulative rows)
+2026-08-06 14:53:00,580 | INFO    | ttl_converter | Dataset TA.csv completed in 0.05 sec
+2026-08-06 14:53:00,581 | INFO    | ttl_converter | Starting Dataset TD.csv
+2026-08-06 14:53:00,585 | INFO    | ttl_converter | Loaded TD.csv with 50 row(s)
+2026-08-06 14:53:00,600 | INFO    | ttl_converter | Loaded 9 metadata variable(s) for TD
+2026-08-06 14:53:00,629 | INFO    | ttl_converter | Added domain TD to graph (50 row(s))
+2026-08-06 14:53:00,630 | INFO    | ttl_converter | Processed dataset TD (1930 cumulative rows)
+2026-08-06 14:53:00,631 | INFO    | ttl_converter | Dataset TD.csv completed in 0.05 sec
+2026-08-06 14:53:00,631 | INFO    | ttl_converter | Starting Dataset TE.csv
+2026-08-06 14:53:00,656 | INFO    | ttl_converter | Loaded TE.csv with 26 row(s)
+2026-08-06 14:53:00,668 | INFO    | ttl_converter | Loaded 7 metadata variable(s) for TE
+2026-08-06 14:53:00,680 | INFO    | ttl_converter | Added domain TE to graph (26 row(s))
+2026-08-06 14:53:00,681 | INFO    | ttl_converter | Processed dataset TE (1956 cumulative rows)
+2026-08-06 14:53:00,681 | INFO    | ttl_converter | Dataset TE.csv completed in 0.05 sec
+2026-08-06 14:53:00,681 | INFO    | ttl_converter | Starting Dataset TI.csv
+2026-08-06 14:53:00,709 | INFO    | ttl_converter | Loaded TI.csv with 26 row(s)
+2026-08-06 14:53:00,722 | INFO    | ttl_converter | Loaded 8 metadata variable(s) for TI
+2026-08-06 14:53:00,737 | INFO    | ttl_converter | Added domain TI to graph (26 row(s))
+2026-08-06 14:53:00,738 | INFO    | ttl_converter | Processed dataset TI (1982 cumulative rows)
+2026-08-06 14:53:00,738 | INFO    | ttl_converter | Dataset TI.csv completed in 0.06 sec
+2026-08-06 14:53:00,739 | INFO    | ttl_converter | Starting Dataset TM.csv
+2026-08-06 14:53:00,763 | INFO    | ttl_converter | Loaded TM.csv with 26 row(s)
+2026-08-06 14:53:00,774 | INFO    | ttl_converter | Loaded 5 metadata variable(s) for TM
+2026-08-06 14:53:00,782 | INFO    | ttl_converter | Added domain TM to graph (26 row(s))
+2026-08-06 14:53:00,783 | INFO    | ttl_converter | Processed dataset TM (2008 cumulative rows)
+2026-08-06 14:53:00,784 | INFO    | ttl_converter | Dataset TM.csv completed in 0.05 sec
+2026-08-06 14:53:00,785 | INFO    | ttl_converter | Starting Dataset TR.csv
+2026-08-06 14:53:00,818 | INFO    | ttl_converter | Loaded TR.csv with 42 row(s)
+2026-08-06 14:53:00,860 | INFO    | ttl_converter | Loaded 32 metadata variable(s) for TR
+2026-08-06 14:53:00,941 | INFO    | ttl_converter | Added domain TR to graph (42 row(s))
+2026-08-06 14:53:00,941 | INFO    | ttl_converter | Processed dataset TR (2050 cumulative rows)
+2026-08-06 14:53:00,941 | INFO    | ttl_converter | Dataset TR.csv completed in 0.16 sec
+2026-08-06 14:53:00,942 | INFO    | ttl_converter | Starting Dataset TS.csv
+2026-08-06 14:53:00,945 | INFO    | ttl_converter | Loaded TS.csv with 26 row(s)
+2026-08-06 14:53:00,959 | INFO    | ttl_converter | Loaded 11 metadata variable(s) for TS
+2026-08-06 14:53:00,979 | INFO    | ttl_converter | Added domain TS to graph (26 row(s))
+2026-08-06 14:53:00,979 | INFO    | ttl_converter | Processed dataset TS (2076 cumulative rows)
+2026-08-06 14:53:00,979 | INFO    | ttl_converter | Dataset TS.csv completed in 0.04 sec
+2026-08-06 14:53:00,980 | INFO    | ttl_converter | Starting Dataset TU.csv
+2026-08-06 14:53:01,007 | INFO    | ttl_converter | Loaded TU.csv with 42 row(s)
+2026-08-06 14:53:01,052 | INFO    | ttl_converter | Loaded 31 metadata variable(s) for TU
+2026-08-06 14:53:01,128 | INFO    | ttl_converter | Added domain TU to graph (42 row(s))
+2026-08-06 14:53:01,128 | INFO    | ttl_converter | Processed dataset TU (2118 cumulative rows)
+2026-08-06 14:53:01,128 | INFO    | ttl_converter | Dataset TU.csv completed in 0.15 sec
+2026-08-06 14:53:01,129 | INFO    | ttl_converter | Starting Dataset TV.csv
+2026-08-06 14:53:01,132 | INFO    | ttl_converter | Loaded TV.csv with 26 row(s)
+2026-08-06 14:53:01,145 | INFO    | ttl_converter | Loaded 9 metadata variable(s) for TV
+2026-08-06 14:53:01,160 | INFO    | ttl_converter | Added domain TV to graph (26 row(s))
+2026-08-06 14:53:01,161 | INFO    | ttl_converter | Processed dataset TV (2144 cumulative rows)
+2026-08-06 14:53:01,161 | INFO    | ttl_converter | Dataset TV.csv completed in 0.03 sec
+2026-08-06 14:53:01,161 | INFO    | ttl_converter | Starting Dataset UR.csv
+2026-08-06 14:53:01,188 | INFO    | ttl_converter | Loaded UR.csv with 42 row(s)
+2026-08-06 14:53:01,242 | INFO    | ttl_converter | Loaded 43 metadata variable(s) for UR
+2026-08-06 14:53:01,358 | INFO    | ttl_converter | Added domain UR to graph (42 row(s))
+2026-08-06 14:53:01,359 | INFO    | ttl_converter | Processed dataset UR (2186 cumulative rows)
+2026-08-06 14:53:01,359 | INFO    | ttl_converter | Dataset UR.csv completed in 0.20 sec
+2026-08-06 14:53:01,359 | INFO    | ttl_converter | Starting Dataset VS.csv
+2026-08-06 14:53:01,387 | INFO    | ttl_converter | Loaded VS.csv with 42 row(s)
+2026-08-06 14:53:01,434 | INFO    | ttl_converter | Loaded 38 metadata variable(s) for VS
+2026-08-06 14:53:01,523 | INFO    | ttl_converter | Added domain VS to graph (42 row(s))
+2026-08-06 14:53:01,524 | INFO    | ttl_converter | Processed dataset VS (2228 cumulative rows)
+2026-08-06 14:53:01,524 | INFO    | ttl_converter | Dataset VS.csv completed in 0.16 sec
+2026-08-06 14:53:10,537 | INFO    | ttl_converter | Serialized 75237 triples to output\SD0002\ttl\SD0002_invalid.ttl
+2026-08-06 14:53:10,538 | INFO    | ttl_converter | TTL conversion completed in 18.37 sec
+2026-08-06 14:53:10,538 | INFO    | ttl_converter | Conversion complete: datasets=61 rows=2228 triples=75237 output=output\SD0002\ttl\SD0002_invalid.ttl elapsed=18.37 sec
+2026-08-06 14:53:10,540 | INFO    | ttl_converter | Total execution completed in 18.61 sec
+2026-08-06 14:53:10,540 | INFO    | ttl_converter | TTL conversion execution ended: datasets=61 rows=2228 triples=75237 output=output\SD0002\ttl\SD0002_invalid.ttl
+2026-08-06 14:56:28,216 | INFO    | ttl_converter | TTL conversion execution started: output\SD0002\SD0002_Valid
+2026-08-06 14:56:28,217 | INFO    | ttl_converter | Starting Total execution
+2026-08-06 14:56:28,566 | INFO    | ttl_converter | Initialized shared RDF graph
+2026-08-06 14:56:28,567 | INFO    | ttl_converter | Starting TTL conversion
+2026-08-06 14:56:28,577 | INFO    | ttl_converter | Discovered 61 CSV dataset(s) in output\SD0002\SD0002_Valid
+2026-08-06 14:56:28,578 | INFO    | ttl_converter | Starting Dataset AE.csv
+2026-08-06 14:56:28,579 | INFO    | ttl_converter | Loaded AE.csv with 10 row(s)
+2026-08-06 14:56:28,678 | INFO    | ttl_converter | Loaded 59 metadata variable(s) for AE
+2026-08-06 14:56:28,901 | INFO    | ttl_converter | Added domain AE to graph (10 row(s))
+2026-08-06 14:56:28,902 | INFO    | ttl_converter | Processed dataset AE (10 cumulative rows)
+2026-08-06 14:56:28,902 | INFO    | ttl_converter | Dataset AE.csv completed in 0.32 sec
+2026-08-06 14:56:28,902 | INFO    | ttl_converter | Starting Dataset AG.csv
+2026-08-06 14:56:28,904 | INFO    | ttl_converter | Loaded AG.csv with 10 row(s)
+2026-08-06 14:56:29,030 | INFO    | ttl_converter | Loaded 41 metadata variable(s) for AG
+2026-08-06 14:56:29,061 | INFO    | ttl_converter | Added domain AG to graph (10 row(s))
+2026-08-06 14:56:29,062 | INFO    | ttl_converter | Processed dataset AG (20 cumulative rows)
+2026-08-06 14:56:29,062 | INFO    | ttl_converter | Dataset AG.csv completed in 0.16 sec
+2026-08-06 14:56:29,062 | INFO    | ttl_converter | Starting Dataset BE.csv
+2026-08-06 14:56:29,063 | INFO    | ttl_converter | Loaded BE.csv with 10 row(s)
+2026-08-06 14:56:29,107 | INFO    | ttl_converter | Loaded 25 metadata variable(s) for BE
+2026-08-06 14:56:29,129 | INFO    | ttl_converter | Added domain BE to graph (10 row(s))
+2026-08-06 14:56:29,129 | INFO    | ttl_converter | Processed dataset BE (30 cumulative rows)
+2026-08-06 14:56:29,130 | INFO    | ttl_converter | Dataset BE.csv completed in 0.07 sec
+2026-08-06 14:56:29,130 | INFO    | ttl_converter | Starting Dataset BS.csv
+2026-08-06 14:56:29,131 | INFO    | ttl_converter | Loaded BS.csv with 10 row(s)
+2026-08-06 14:56:29,194 | INFO    | ttl_converter | Loaded 35 metadata variable(s) for BS
+2026-08-06 14:56:29,221 | INFO    | ttl_converter | Added domain BS to graph (10 row(s))
+2026-08-06 14:56:29,221 | INFO    | ttl_converter | Processed dataset BS (40 cumulative rows)
+2026-08-06 14:56:29,222 | INFO    | ttl_converter | Dataset BS.csv completed in 0.09 sec
+2026-08-06 14:56:29,222 | INFO    | ttl_converter | Starting Dataset CE.csv
+2026-08-06 14:56:29,223 | INFO    | ttl_converter | Loaded CE.csv with 10 row(s)
+2026-08-06 14:56:29,281 | INFO    | ttl_converter | Loaded 32 metadata variable(s) for CE
+2026-08-06 14:56:29,307 | INFO    | ttl_converter | Added domain CE to graph (10 row(s))
+2026-08-06 14:56:29,307 | INFO    | ttl_converter | Processed dataset CE (50 cumulative rows)
+2026-08-06 14:56:29,307 | INFO    | ttl_converter | Dataset CE.csv completed in 0.09 sec
+2026-08-06 14:56:29,308 | INFO    | ttl_converter | Starting Dataset CM.csv
+2026-08-06 14:56:29,310 | INFO    | ttl_converter | Loaded CM.csv with 10 row(s)
+2026-08-06 14:56:29,385 | INFO    | ttl_converter | Loaded 41 metadata variable(s) for CM
+2026-08-06 14:56:29,418 | INFO    | ttl_converter | Added domain CM to graph (10 row(s))
+2026-08-06 14:56:29,418 | INFO    | ttl_converter | Processed dataset CM (60 cumulative rows)
+2026-08-06 14:56:29,418 | INFO    | ttl_converter | Dataset CM.csv completed in 0.11 sec
+2026-08-06 14:56:29,419 | INFO    | ttl_converter | Starting Dataset CO.csv
+2026-08-06 14:56:29,419 | INFO    | ttl_converter | Loaded CO.csv with 10 row(s)
+2026-08-06 14:56:29,440 | INFO    | ttl_converter | Loaded 13 metadata variable(s) for CO
+2026-08-06 14:56:29,449 | INFO    | ttl_converter | Added domain CO to graph (10 row(s))
+2026-08-06 14:56:29,450 | INFO    | ttl_converter | Processed dataset CO (70 cumulative rows)
+2026-08-06 14:56:29,450 | INFO    | ttl_converter | Dataset CO.csv completed in 0.03 sec
+2026-08-06 14:56:29,450 | INFO    | ttl_converter | Starting Dataset CP.csv
+2026-08-06 14:56:29,451 | INFO    | ttl_converter | Loaded CP.csv with 10 row(s)
+2026-08-06 14:56:29,548 | INFO    | ttl_converter | Loaded 62 metadata variable(s) for CP
+2026-08-06 14:56:29,585 | INFO    | ttl_converter | Added domain CP to graph (10 row(s))
+2026-08-06 14:56:29,585 | INFO    | ttl_converter | Processed dataset CP (80 cumulative rows)
+2026-08-06 14:56:29,585 | INFO    | ttl_converter | Dataset CP.csv completed in 0.14 sec
+2026-08-06 14:56:29,585 | INFO    | ttl_converter | Starting Dataset CV.csv
+2026-08-06 14:56:29,587 | INFO    | ttl_converter | Loaded CV.csv with 10 row(s)
+2026-08-06 14:56:29,803 | INFO    | ttl_converter | Loaded 42 metadata variable(s) for CV
+2026-08-06 14:56:29,831 | INFO    | ttl_converter | Added domain CV to graph (10 row(s))
+2026-08-06 14:56:29,831 | INFO    | ttl_converter | Processed dataset CV (90 cumulative rows)
+2026-08-06 14:56:29,831 | INFO    | ttl_converter | Dataset CV.csv completed in 0.25 sec
+2026-08-06 14:56:29,831 | INFO    | ttl_converter | Starting Dataset DA.csv
+2026-08-06 14:56:29,832 | INFO    | ttl_converter | Loaded DA.csv with 10 row(s)
+2026-08-06 14:56:29,872 | INFO    | ttl_converter | Loaded 27 metadata variable(s) for DA
+2026-08-06 14:56:29,893 | INFO    | ttl_converter | Added domain DA to graph (10 row(s))
+2026-08-06 14:56:29,893 | INFO    | ttl_converter | Processed dataset DA (100 cumulative rows)
+2026-08-06 14:56:29,894 | INFO    | ttl_converter | Dataset DA.csv completed in 0.06 sec
+2026-08-06 14:56:29,894 | INFO    | ttl_converter | Starting Dataset DD.csv
+2026-08-06 14:56:29,895 | INFO    | ttl_converter | Loaded DD.csv with 10 row(s)
+2026-08-06 14:56:29,921 | INFO    | ttl_converter | Loaded 12 metadata variable(s) for DD
+2026-08-06 14:56:29,930 | INFO    | ttl_converter | Added domain DD to graph (10 row(s))
+2026-08-06 14:56:29,931 | INFO    | ttl_converter | Processed dataset DD (110 cumulative rows)
+2026-08-06 14:56:29,931 | INFO    | ttl_converter | Dataset DD.csv completed in 0.04 sec
+2026-08-06 14:56:29,931 | INFO    | ttl_converter | Starting Dataset DM.csv
+2026-08-06 14:56:29,932 | INFO    | ttl_converter | Loaded DM.csv with 10 row(s)
+2026-08-06 14:56:29,983 | INFO    | ttl_converter | Loaded 32 metadata variable(s) for DM
+2026-08-06 14:56:30,003 | INFO    | ttl_converter | Added domain DM to graph (10 row(s))
+2026-08-06 14:56:30,004 | INFO    | ttl_converter | Processed dataset DM (120 cumulative rows)
+2026-08-06 14:56:30,004 | INFO    | ttl_converter | Dataset DM.csv completed in 0.07 sec
+2026-08-06 14:56:30,004 | INFO    | ttl_converter | Starting Dataset DS.csv
+2026-08-06 14:56:30,005 | INFO    | ttl_converter | Loaded DS.csv with 10 row(s)
+2026-08-06 14:56:30,029 | INFO    | ttl_converter | Loaded 16 metadata variable(s) for DS
+2026-08-06 14:56:30,038 | INFO    | ttl_converter | Added domain DS to graph (10 row(s))
+2026-08-06 14:56:30,038 | INFO    | ttl_converter | Processed dataset DS (130 cumulative rows)
+2026-08-06 14:56:30,039 | INFO    | ttl_converter | Dataset DS.csv completed in 0.03 sec
+2026-08-06 14:56:30,039 | INFO    | ttl_converter | Starting Dataset DV.csv
+2026-08-06 14:56:30,040 | INFO    | ttl_converter | Loaded DV.csv with 10 row(s)
+2026-08-06 14:56:30,067 | INFO    | ttl_converter | Loaded 16 metadata variable(s) for DV
+2026-08-06 14:56:30,081 | INFO    | ttl_converter | Added domain DV to graph (10 row(s))
+2026-08-06 14:56:30,081 | INFO    | ttl_converter | Processed dataset DV (140 cumulative rows)
+2026-08-06 14:56:30,081 | INFO    | ttl_converter | Dataset DV.csv completed in 0.04 sec
+2026-08-06 14:56:30,081 | INFO    | ttl_converter | Starting Dataset EC.csv
+2026-08-06 14:56:30,082 | INFO    | ttl_converter | Loaded EC.csv with 10 row(s)
+2026-08-06 14:56:30,153 | INFO    | ttl_converter | Loaded 44 metadata variable(s) for EC
+2026-08-06 14:56:30,182 | INFO    | ttl_converter | Added domain EC to graph (10 row(s))
+2026-08-06 14:56:30,182 | INFO    | ttl_converter | Processed dataset EC (150 cumulative rows)
+2026-08-06 14:56:30,182 | INFO    | ttl_converter | Dataset EC.csv completed in 0.10 sec
+2026-08-06 14:56:30,183 | INFO    | ttl_converter | Starting Dataset EG.csv
+2026-08-06 14:56:30,184 | INFO    | ttl_converter | Loaded EG.csv with 10 row(s)
+2026-08-06 14:56:30,249 | INFO    | ttl_converter | Loaded 44 metadata variable(s) for EG
+2026-08-06 14:56:30,289 | INFO    | ttl_converter | Added domain EG to graph (10 row(s))
+2026-08-06 14:56:30,289 | INFO    | ttl_converter | Processed dataset EG (160 cumulative rows)
+2026-08-06 14:56:30,289 | INFO    | ttl_converter | Dataset EG.csv completed in 0.11 sec
+2026-08-06 14:56:30,290 | INFO    | ttl_converter | Starting Dataset EX.csv
+2026-08-06 14:56:30,291 | INFO    | ttl_converter | Loaded EX.csv with 10 row(s)
+2026-08-06 14:56:30,400 | INFO    | ttl_converter | Loaded 37 metadata variable(s) for EX
+2026-08-06 14:56:30,448 | INFO    | ttl_converter | Added domain EX to graph (10 row(s))
+2026-08-06 14:56:30,448 | INFO    | ttl_converter | Processed dataset EX (170 cumulative rows)
+2026-08-06 14:56:30,449 | INFO    | ttl_converter | Dataset EX.csv completed in 0.16 sec
+2026-08-06 14:56:30,449 | INFO    | ttl_converter | Starting Dataset FA.csv
+2026-08-06 14:56:30,450 | INFO    | ttl_converter | Loaded FA.csv with 10 row(s)
+2026-08-06 14:56:30,523 | INFO    | ttl_converter | Loaded 30 metadata variable(s) for FA
+2026-08-06 14:56:30,546 | INFO    | ttl_converter | Added domain FA to graph (10 row(s))
+2026-08-06 14:56:30,546 | INFO    | ttl_converter | Processed dataset FA (180 cumulative rows)
+2026-08-06 14:56:30,546 | INFO    | ttl_converter | Dataset FA.csv completed in 0.10 sec
+2026-08-06 14:56:30,546 | INFO    | ttl_converter | Starting Dataset FT.csv
+2026-08-06 14:56:30,547 | INFO    | ttl_converter | Loaded FT.csv with 10 row(s)
+2026-08-06 14:56:30,613 | INFO    | ttl_converter | Loaded 38 metadata variable(s) for FT
+2026-08-06 14:56:30,638 | INFO    | ttl_converter | Added domain FT to graph (10 row(s))
+2026-08-06 14:56:30,639 | INFO    | ttl_converter | Processed dataset FT (190 cumulative rows)
+2026-08-06 14:56:30,639 | INFO    | ttl_converter | Dataset FT.csv completed in 0.09 sec
+2026-08-06 14:56:30,639 | INFO    | ttl_converter | Starting Dataset GF.csv
+2026-08-06 14:56:30,640 | INFO    | ttl_converter | Loaded GF.csv with 10 row(s)
+2026-08-06 14:56:30,751 | INFO    | ttl_converter | Loaded 57 metadata variable(s) for GF
+2026-08-06 14:56:30,791 | INFO    | ttl_converter | Added domain GF to graph (10 row(s))
+2026-08-06 14:56:30,791 | INFO    | ttl_converter | Processed dataset GF (200 cumulative rows)
+2026-08-06 14:56:30,791 | INFO    | ttl_converter | Dataset GF.csv completed in 0.15 sec
+2026-08-06 14:56:30,791 | INFO    | ttl_converter | Starting Dataset HO.csv
+2026-08-06 14:56:30,794 | INFO    | ttl_converter | Loaded HO.csv with 10 row(s)
+2026-08-06 14:56:30,840 | INFO    | ttl_converter | Loaded 28 metadata variable(s) for HO
+2026-08-06 14:56:30,868 | INFO    | ttl_converter | Added domain HO to graph (10 row(s))
+2026-08-06 14:56:30,868 | INFO    | ttl_converter | Processed dataset HO (210 cumulative rows)
+2026-08-06 14:56:30,869 | INFO    | ttl_converter | Dataset HO.csv completed in 0.08 sec
+2026-08-06 14:56:30,869 | INFO    | ttl_converter | Starting Dataset IE.csv
+2026-08-06 14:56:30,870 | INFO    | ttl_converter | Loaded IE.csv with 10 row(s)
+2026-08-06 14:56:30,911 | INFO    | ttl_converter | Loaded 18 metadata variable(s) for IE
+2026-08-06 14:56:30,929 | INFO    | ttl_converter | Added domain IE to graph (10 row(s))
+2026-08-06 14:56:30,929 | INFO    | ttl_converter | Processed dataset IE (220 cumulative rows)
+2026-08-06 14:56:30,929 | INFO    | ttl_converter | Dataset IE.csv completed in 0.06 sec
+2026-08-06 14:56:30,930 | INFO    | ttl_converter | Starting Dataset IS.csv
+2026-08-06 14:56:30,932 | INFO    | ttl_converter | Loaded IS.csv with 10 row(s)
+2026-08-06 14:56:31,047 | INFO    | ttl_converter | Loaded 54 metadata variable(s) for IS
+2026-08-06 14:56:31,090 | INFO    | ttl_converter | Added domain IS to graph (10 row(s))
+2026-08-06 14:56:31,091 | INFO    | ttl_converter | Processed dataset IS (230 cumulative rows)
+2026-08-06 14:56:31,091 | INFO    | ttl_converter | Dataset IS.csv completed in 0.16 sec
+2026-08-06 14:56:31,091 | INFO    | ttl_converter | Starting Dataset LB.csv
+2026-08-06 14:56:31,093 | INFO    | ttl_converter | Loaded LB.csv with 10 row(s)
+2026-08-06 14:56:31,208 | INFO    | ttl_converter | Loaded 62 metadata variable(s) for LB
+2026-08-06 14:56:31,264 | INFO    | ttl_converter | Added domain LB to graph (10 row(s))
+2026-08-06 14:56:31,264 | INFO    | ttl_converter | Processed dataset LB (240 cumulative rows)
+2026-08-06 14:56:31,265 | INFO    | ttl_converter | Dataset LB.csv completed in 0.17 sec
+2026-08-06 14:56:31,265 | INFO    | ttl_converter | Starting Dataset MB.csv
+2026-08-06 14:56:31,266 | INFO    | ttl_converter | Loaded MB.csv with 10 row(s)
+2026-08-06 14:56:31,344 | INFO    | ttl_converter | Loaded 43 metadata variable(s) for MB
+2026-08-06 14:56:31,385 | INFO    | ttl_converter | Added domain MB to graph (10 row(s))
+2026-08-06 14:56:31,385 | INFO    | ttl_converter | Processed dataset MB (250 cumulative rows)
+2026-08-06 14:56:31,385 | INFO    | ttl_converter | Dataset MB.csv completed in 0.12 sec
+2026-08-06 14:56:31,386 | INFO    | ttl_converter | Starting Dataset MH.csv
+2026-08-06 14:56:31,387 | INFO    | ttl_converter | Loaded MH.csv with 10 row(s)
+2026-08-06 14:56:31,457 | INFO    | ttl_converter | Loaded 29 metadata variable(s) for MH
+2026-08-06 14:56:31,492 | INFO    | ttl_converter | Added domain MH to graph (10 row(s))
+2026-08-06 14:56:31,493 | INFO    | ttl_converter | Processed dataset MH (260 cumulative rows)
+2026-08-06 14:56:31,494 | INFO    | ttl_converter | Dataset MH.csv completed in 0.11 sec
+2026-08-06 14:56:31,494 | INFO    | ttl_converter | Starting Dataset MI.csv
+2026-08-06 14:56:31,496 | INFO    | ttl_converter | Loaded MI.csv with 10 row(s)
+2026-08-06 14:56:31,573 | INFO    | ttl_converter | Loaded 37 metadata variable(s) for MI
+2026-08-06 14:56:31,618 | INFO    | ttl_converter | Added domain MI to graph (10 row(s))
+2026-08-06 14:56:31,618 | INFO    | ttl_converter | Processed dataset MI (270 cumulative rows)
+2026-08-06 14:56:31,619 | INFO    | ttl_converter | Dataset MI.csv completed in 0.12 sec
+2026-08-06 14:56:31,619 | INFO    | ttl_converter | Starting Dataset MK.csv
+2026-08-06 14:56:31,621 | INFO    | ttl_converter | Loaded MK.csv with 10 row(s)
+2026-08-06 14:56:31,729 | INFO    | ttl_converter | Loaded 42 metadata variable(s) for MK
+2026-08-06 14:56:31,772 | INFO    | ttl_converter | Added domain MK to graph (10 row(s))
+2026-08-06 14:56:31,772 | INFO    | ttl_converter | Processed dataset MK (280 cumulative rows)
+2026-08-06 14:56:31,772 | INFO    | ttl_converter | Dataset MK.csv completed in 0.15 sec
+2026-08-06 14:56:31,773 | INFO    | ttl_converter | Starting Dataset ML.csv
+2026-08-06 14:56:31,774 | INFO    | ttl_converter | Loaded ML.csv with 10 row(s)
+2026-08-06 14:56:31,861 | INFO    | ttl_converter | Loaded 37 metadata variable(s) for ML
+2026-08-06 14:56:31,891 | INFO    | ttl_converter | Added domain ML to graph (10 row(s))
+2026-08-06 14:56:31,892 | INFO    | ttl_converter | Processed dataset ML (290 cumulative rows)
+2026-08-06 14:56:31,892 | INFO    | ttl_converter | Dataset ML.csv completed in 0.12 sec
+2026-08-06 14:56:31,893 | INFO    | ttl_converter | Starting Dataset MS.csv
+2026-08-06 14:56:31,896 | INFO    | ttl_converter | Loaded MS.csv with 10 row(s)
+2026-08-06 14:56:32,080 | INFO    | ttl_converter | Loaded 61 metadata variable(s) for MS
+2026-08-06 14:56:32,151 | INFO    | ttl_converter | Added domain MS to graph (10 row(s))
+2026-08-06 14:56:32,151 | INFO    | ttl_converter | Processed dataset MS (300 cumulative rows)
+2026-08-06 14:56:32,151 | INFO    | ttl_converter | Dataset MS.csv completed in 0.26 sec
+2026-08-06 14:56:32,151 | INFO    | ttl_converter | Starting Dataset NV.csv
+2026-08-06 14:56:32,153 | INFO    | ttl_converter | Loaded NV.csv with 10 row(s)
+2026-08-06 14:56:32,264 | INFO    | ttl_converter | Loaded 42 metadata variable(s) for NV
+2026-08-06 14:56:32,325 | INFO    | ttl_converter | Added domain NV to graph (10 row(s))
+2026-08-06 14:56:32,327 | INFO    | ttl_converter | Processed dataset NV (310 cumulative rows)
+2026-08-06 14:56:32,328 | INFO    | ttl_converter | Dataset NV.csv completed in 0.18 sec
+2026-08-06 14:56:32,328 | INFO    | ttl_converter | Starting Dataset OE.csv
+2026-08-06 14:56:32,330 | INFO    | ttl_converter | Loaded OE.csv with 10 row(s)
+2026-08-06 14:56:32,476 | INFO    | ttl_converter | Loaded 52 metadata variable(s) for OE
+2026-08-06 14:56:32,525 | INFO    | ttl_converter | Added domain OE to graph (10 row(s))
+2026-08-06 14:56:32,525 | INFO    | ttl_converter | Processed dataset OE (320 cumulative rows)
+2026-08-06 14:56:32,526 | INFO    | ttl_converter | Dataset OE.csv completed in 0.20 sec
+2026-08-06 14:56:32,526 | INFO    | ttl_converter | Starting Dataset PC.csv
+2026-08-06 14:56:32,528 | INFO    | ttl_converter | Loaded PC.csv with 10 row(s)
+2026-08-06 14:56:32,637 | INFO    | ttl_converter | Loaded 41 metadata variable(s) for PC
+2026-08-06 14:56:32,704 | INFO    | ttl_converter | Added domain PC to graph (10 row(s))
+2026-08-06 14:56:32,705 | INFO    | ttl_converter | Processed dataset PC (330 cumulative rows)
+2026-08-06 14:56:32,705 | INFO    | ttl_converter | Dataset PC.csv completed in 0.18 sec
+2026-08-06 14:56:32,705 | INFO    | ttl_converter | Starting Dataset PE.csv
+2026-08-06 14:56:32,707 | INFO    | ttl_converter | Loaded PE.csv with 10 row(s)
+2026-08-06 14:56:32,808 | INFO    | ttl_converter | Loaded 30 metadata variable(s) for PE
+2026-08-06 14:56:32,852 | INFO    | ttl_converter | Added domain PE to graph (10 row(s))
+2026-08-06 14:56:32,852 | INFO    | ttl_converter | Processed dataset PE (340 cumulative rows)
+2026-08-06 14:56:32,853 | INFO    | ttl_converter | Dataset PE.csv completed in 0.15 sec
+2026-08-06 14:56:32,853 | INFO    | ttl_converter | Starting Dataset PP.csv
+2026-08-06 14:56:32,854 | INFO    | ttl_converter | Loaded PP.csv with 10 row(s)
+2026-08-06 14:56:32,921 | INFO    | ttl_converter | Loaded 26 metadata variable(s) for PP
+2026-08-06 14:56:32,940 | INFO    | ttl_converter | Added domain PP to graph (10 row(s))
+2026-08-06 14:56:32,941 | INFO    | ttl_converter | Processed dataset PP (350 cumulative rows)
+2026-08-06 14:56:32,941 | INFO    | ttl_converter | Dataset PP.csv completed in 0.09 sec
+2026-08-06 14:56:32,941 | INFO    | ttl_converter | Starting Dataset PR.csv
+2026-08-06 14:56:32,942 | INFO    | ttl_converter | Loaded PR.csv with 10 row(s)
+2026-08-06 14:56:33,015 | INFO    | ttl_converter | Loaded 45 metadata variable(s) for PR
+2026-08-06 14:56:33,047 | INFO    | ttl_converter | Added domain PR to graph (10 row(s))
+2026-08-06 14:56:33,047 | INFO    | ttl_converter | Processed dataset PR (360 cumulative rows)
+2026-08-06 14:56:33,048 | INFO    | ttl_converter | Dataset PR.csv completed in 0.11 sec
+2026-08-06 14:56:33,048 | INFO    | ttl_converter | Starting Dataset QS.csv
+2026-08-06 14:56:33,049 | INFO    | ttl_converter | Loaded QS.csv with 10 row(s)
+2026-08-06 14:56:33,105 | INFO    | ttl_converter | Loaded 35 metadata variable(s) for QS
+2026-08-06 14:56:33,132 | INFO    | ttl_converter | Added domain QS to graph (10 row(s))
+2026-08-06 14:56:33,133 | INFO    | ttl_converter | Processed dataset QS (370 cumulative rows)
+2026-08-06 14:56:33,133 | INFO    | ttl_converter | Dataset QS.csv completed in 0.09 sec
+2026-08-06 14:56:33,133 | INFO    | ttl_converter | Starting Dataset RE.csv
+2026-08-06 14:56:33,134 | INFO    | ttl_converter | Loaded RE.csv with 10 row(s)
+2026-08-06 14:56:33,204 | INFO    | ttl_converter | Loaded 47 metadata variable(s) for RE
+2026-08-06 14:56:33,240 | INFO    | ttl_converter | Added domain RE to graph (10 row(s))
+2026-08-06 14:56:33,240 | INFO    | ttl_converter | Processed dataset RE (380 cumulative rows)
+2026-08-06 14:56:33,240 | INFO    | ttl_converter | Dataset RE.csv completed in 0.11 sec
+2026-08-06 14:56:33,240 | INFO    | ttl_converter | Starting Dataset RELREC.csv
+2026-08-06 14:56:33,241 | INFO    | ttl_converter | Loaded RELREC.csv with 10 row(s)
+2026-08-06 14:56:33,254 | INFO    | ttl_converter | Loaded 7 metadata variable(s) for RELREC
+2026-08-06 14:56:33,258 | INFO    | ttl_converter | Added domain RELREC to graph (10 row(s))
+2026-08-06 14:56:33,259 | INFO    | ttl_converter | Processed dataset RELREC (390 cumulative rows)
+2026-08-06 14:56:33,259 | INFO    | ttl_converter | Dataset RELREC.csv completed in 0.02 sec
+2026-08-06 14:56:33,259 | INFO    | ttl_converter | Starting Dataset RELSPEC.csv
+2026-08-06 14:56:33,260 | INFO    | ttl_converter | Loaded RELSPEC.csv with 10 row(s)
+2026-08-06 14:56:33,273 | INFO    | ttl_converter | Loaded 6 metadata variable(s) for RELSPEC
+2026-08-06 14:56:33,278 | INFO    | ttl_converter | Added domain RELSPEC to graph (10 row(s))
+2026-08-06 14:56:33,279 | INFO    | ttl_converter | Processed dataset RELSPEC (400 cumulative rows)
+2026-08-06 14:56:33,279 | INFO    | ttl_converter | Dataset RELSPEC.csv completed in 0.02 sec
+2026-08-06 14:56:33,279 | INFO    | ttl_converter | Starting Dataset RELSUB.csv
+2026-08-06 14:56:33,281 | INFO    | ttl_converter | Loaded RELSUB.csv with 10 row(s)
+2026-08-06 14:56:33,291 | INFO    | ttl_converter | Loaded 5 metadata variable(s) for RELSUB
+2026-08-06 14:56:33,297 | INFO    | ttl_converter | Added domain RELSUB to graph (10 row(s))
+2026-08-06 14:56:33,297 | INFO    | ttl_converter | Processed dataset RELSUB (410 cumulative rows)
+2026-08-06 14:56:33,297 | INFO    | ttl_converter | Dataset RELSUB.csv completed in 0.02 sec
+2026-08-06 14:56:33,297 | INFO    | ttl_converter | Starting Dataset RP.csv
+2026-08-06 14:56:33,299 | INFO    | ttl_converter | Loaded RP.csv with 10 row(s)
+2026-08-06 14:56:33,348 | INFO    | ttl_converter | Loaded 36 metadata variable(s) for RP
+2026-08-06 14:56:33,370 | INFO    | ttl_converter | Added domain RP to graph (10 row(s))
+2026-08-06 14:56:33,370 | INFO    | ttl_converter | Processed dataset RP (420 cumulative rows)
+2026-08-06 14:56:33,370 | INFO    | ttl_converter | Dataset RP.csv completed in 0.07 sec
+2026-08-06 14:56:33,370 | INFO    | ttl_converter | Starting Dataset RS.csv
+2026-08-06 14:56:33,371 | INFO    | ttl_converter | Loaded RS.csv with 10 row(s)
+2026-08-06 14:56:33,440 | INFO    | ttl_converter | Loaded 46 metadata variable(s) for RS
+2026-08-06 14:56:33,471 | INFO    | ttl_converter | Added domain RS to graph (10 row(s))
+2026-08-06 14:56:33,472 | INFO    | ttl_converter | Processed dataset RS (430 cumulative rows)
+2026-08-06 14:56:33,472 | INFO    | ttl_converter | Dataset RS.csv completed in 0.10 sec
+2026-08-06 14:56:33,472 | INFO    | ttl_converter | Starting Dataset SC.csv
+2026-08-06 14:56:33,473 | INFO    | ttl_converter | Loaded SC.csv with 10 row(s)
+2026-08-06 14:56:33,508 | INFO    | ttl_converter | Loaded 24 metadata variable(s) for SC
+2026-08-06 14:56:33,525 | INFO    | ttl_converter | Added domain SC to graph (10 row(s))
+2026-08-06 14:56:33,525 | INFO    | ttl_converter | Processed dataset SC (440 cumulative rows)
+2026-08-06 14:56:33,525 | INFO    | ttl_converter | Dataset SC.csv completed in 0.05 sec
+2026-08-06 14:56:33,525 | INFO    | ttl_converter | Starting Dataset SE.csv
+2026-08-06 14:56:33,526 | INFO    | ttl_converter | Loaded SE.csv with 10 row(s)
+2026-08-06 14:56:33,550 | INFO    | ttl_converter | Loaded 13 metadata variable(s) for SE
+2026-08-06 14:56:33,561 | INFO    | ttl_converter | Added domain SE to graph (10 row(s))
+2026-08-06 14:56:33,562 | INFO    | ttl_converter | Processed dataset SE (450 cumulative rows)
+2026-08-06 14:56:33,562 | INFO    | ttl_converter | Dataset SE.csv completed in 0.04 sec
+2026-08-06 14:56:33,562 | INFO    | ttl_converter | Starting Dataset SM.csv
+2026-08-06 14:56:33,564 | INFO    | ttl_converter | Loaded SM.csv with 10 row(s)
+2026-08-06 14:56:33,586 | INFO    | ttl_converter | Loaded 10 metadata variable(s) for SM
+2026-08-06 14:56:33,596 | INFO    | ttl_converter | Added domain SM to graph (10 row(s))
+2026-08-06 14:56:33,596 | INFO    | ttl_converter | Processed dataset SM (460 cumulative rows)
+2026-08-06 14:56:33,597 | INFO    | ttl_converter | Dataset SM.csv completed in 0.03 sec
+2026-08-06 14:56:33,597 | INFO    | ttl_converter | Starting Dataset SR.csv
+2026-08-06 14:56:33,598 | INFO    | ttl_converter | Loaded SR.csv with 10 row(s)
+2026-08-06 14:56:33,667 | INFO    | ttl_converter | Loaded 39 metadata variable(s) for SR
+2026-08-06 14:56:33,698 | INFO    | ttl_converter | Added domain SR to graph (10 row(s))
+2026-08-06 14:56:33,699 | INFO    | ttl_converter | Processed dataset SR (470 cumulative rows)
+2026-08-06 14:56:33,699 | INFO    | ttl_converter | Dataset SR.csv completed in 0.10 sec
+2026-08-06 14:56:33,699 | INFO    | ttl_converter | Starting Dataset SS.csv
+2026-08-06 14:56:33,700 | INFO    | ttl_converter | Loaded SS.csv with 10 row(s)
+2026-08-06 14:56:33,741 | INFO    | ttl_converter | Loaded 22 metadata variable(s) for SS
+2026-08-06 14:56:33,758 | INFO    | ttl_converter | Added domain SS to graph (10 row(s))
+2026-08-06 14:56:33,758 | INFO    | ttl_converter | Processed dataset SS (480 cumulative rows)
+2026-08-06 14:56:33,758 | INFO    | ttl_converter | Dataset SS.csv completed in 0.06 sec
+2026-08-06 14:56:33,758 | INFO    | ttl_converter | Starting Dataset SU.csv
+2026-08-06 14:56:33,759 | INFO    | ttl_converter | Loaded SU.csv with 10 row(s)
+2026-08-06 14:56:33,815 | INFO    | ttl_converter | Loaded 37 metadata variable(s) for SU
+2026-08-06 14:56:33,842 | INFO    | ttl_converter | Added domain SU to graph (10 row(s))
+2026-08-06 14:56:33,842 | INFO    | ttl_converter | Processed dataset SU (490 cumulative rows)
+2026-08-06 14:56:33,842 | INFO    | ttl_converter | Dataset SU.csv completed in 0.08 sec
+2026-08-06 14:56:33,843 | INFO    | ttl_converter | Starting Dataset SV.csv
+2026-08-06 14:56:33,845 | INFO    | ttl_converter | Loaded SV.csv with 10 row(s)
+2026-08-06 14:56:33,873 | INFO    | ttl_converter | Loaded 18 metadata variable(s) for SV
+2026-08-06 14:56:33,889 | INFO    | ttl_converter | Added domain SV to graph (10 row(s))
+2026-08-06 14:56:33,890 | INFO    | ttl_converter | Processed dataset SV (500 cumulative rows)
+2026-08-06 14:56:33,890 | INFO    | ttl_converter | Dataset SV.csv completed in 0.05 sec
+2026-08-06 14:56:33,890 | INFO    | ttl_converter | Starting Dataset TA.csv
+2026-08-06 14:56:33,891 | INFO    | ttl_converter | Loaded TA.csv with 10 row(s)
+2026-08-06 14:56:33,919 | INFO    | ttl_converter | Loaded 10 metadata variable(s) for TA
+2026-08-06 14:56:33,931 | INFO    | ttl_converter | Added domain TA to graph (10 row(s))
+2026-08-06 14:56:33,931 | INFO    | ttl_converter | Processed dataset TA (510 cumulative rows)
+2026-08-06 14:56:33,932 | INFO    | ttl_converter | Dataset TA.csv completed in 0.04 sec
+2026-08-06 14:56:33,932 | INFO    | ttl_converter | Starting Dataset TD.csv
+2026-08-06 14:56:33,933 | INFO    | ttl_converter | Loaded TD.csv with 10 row(s)
+2026-08-06 14:56:33,952 | INFO    | ttl_converter | Loaded 9 metadata variable(s) for TD
+2026-08-06 14:56:33,959 | INFO    | ttl_converter | Added domain TD to graph (10 row(s))
+2026-08-06 14:56:33,959 | INFO    | ttl_converter | Processed dataset TD (520 cumulative rows)
+2026-08-06 14:56:33,959 | INFO    | ttl_converter | Dataset TD.csv completed in 0.03 sec
+2026-08-06 14:56:33,959 | INFO    | ttl_converter | Starting Dataset TE.csv
+2026-08-06 14:56:33,961 | INFO    | ttl_converter | Loaded TE.csv with 10 row(s)
+2026-08-06 14:56:33,974 | INFO    | ttl_converter | Loaded 7 metadata variable(s) for TE
+2026-08-06 14:56:33,983 | INFO    | ttl_converter | Added domain TE to graph (10 row(s))
+2026-08-06 14:56:33,983 | INFO    | ttl_converter | Processed dataset TE (530 cumulative rows)
+2026-08-06 14:56:33,983 | INFO    | ttl_converter | Dataset TE.csv completed in 0.02 sec
+2026-08-06 14:56:33,983 | INFO    | ttl_converter | Starting Dataset TI.csv
+2026-08-06 14:56:33,985 | INFO    | ttl_converter | Loaded TI.csv with 10 row(s)
+2026-08-06 14:56:34,001 | INFO    | ttl_converter | Loaded 8 metadata variable(s) for TI
+2026-08-06 14:56:34,006 | INFO    | ttl_converter | Added domain TI to graph (10 row(s))
+2026-08-06 14:56:34,006 | INFO    | ttl_converter | Processed dataset TI (540 cumulative rows)
+2026-08-06 14:56:34,006 | INFO    | ttl_converter | Dataset TI.csv completed in 0.02 sec
+2026-08-06 14:56:34,006 | INFO    | ttl_converter | Starting Dataset TM.csv
+2026-08-06 14:56:34,007 | INFO    | ttl_converter | Loaded TM.csv with 10 row(s)
+2026-08-06 14:56:34,016 | INFO    | ttl_converter | Loaded 5 metadata variable(s) for TM
+2026-08-06 14:56:34,020 | INFO    | ttl_converter | Added domain TM to graph (10 row(s))
+2026-08-06 14:56:34,020 | INFO    | ttl_converter | Processed dataset TM (550 cumulative rows)
+2026-08-06 14:56:34,020 | INFO    | ttl_converter | Dataset TM.csv completed in 0.01 sec
+2026-08-06 14:56:34,020 | INFO    | ttl_converter | Starting Dataset TR.csv
+2026-08-06 14:56:34,021 | INFO    | ttl_converter | Loaded TR.csv with 10 row(s)
+2026-08-06 14:56:34,070 | INFO    | ttl_converter | Loaded 32 metadata variable(s) for TR
+2026-08-06 14:56:34,096 | INFO    | ttl_converter | Added domain TR to graph (10 row(s))
+2026-08-06 14:56:34,096 | INFO    | ttl_converter | Processed dataset TR (560 cumulative rows)
+2026-08-06 14:56:34,097 | INFO    | ttl_converter | Dataset TR.csv completed in 0.08 sec
+2026-08-06 14:56:34,097 | INFO    | ttl_converter | Starting Dataset TS.csv
+2026-08-06 14:56:34,098 | INFO    | ttl_converter | Loaded TS.csv with 10 row(s)
+2026-08-06 14:56:34,117 | INFO    | ttl_converter | Loaded 11 metadata variable(s) for TS
+2026-08-06 14:56:34,125 | INFO    | ttl_converter | Added domain TS to graph (10 row(s))
+2026-08-06 14:56:34,126 | INFO    | ttl_converter | Processed dataset TS (570 cumulative rows)
+2026-08-06 14:56:34,126 | INFO    | ttl_converter | Dataset TS.csv completed in 0.03 sec
+2026-08-06 14:56:34,126 | INFO    | ttl_converter | Starting Dataset TU.csv
+2026-08-06 14:56:34,128 | INFO    | ttl_converter | Loaded TU.csv with 10 row(s)
+2026-08-06 14:56:34,184 | INFO    | ttl_converter | Loaded 31 metadata variable(s) for TU
+2026-08-06 14:56:34,208 | INFO    | ttl_converter | Added domain TU to graph (10 row(s))
+2026-08-06 14:56:34,209 | INFO    | ttl_converter | Processed dataset TU (580 cumulative rows)
+2026-08-06 14:56:34,209 | INFO    | ttl_converter | Dataset TU.csv completed in 0.08 sec
+2026-08-06 14:56:34,209 | INFO    | ttl_converter | Starting Dataset TV.csv
+2026-08-06 14:56:34,211 | INFO    | ttl_converter | Loaded TV.csv with 10 row(s)
+2026-08-06 14:56:34,226 | INFO    | ttl_converter | Loaded 9 metadata variable(s) for TV
+2026-08-06 14:56:34,235 | INFO    | ttl_converter | Added domain TV to graph (10 row(s))
+2026-08-06 14:56:34,235 | INFO    | ttl_converter | Processed dataset TV (590 cumulative rows)
+2026-08-06 14:56:34,235 | INFO    | ttl_converter | Dataset TV.csv completed in 0.03 sec
+2026-08-06 14:56:34,236 | INFO    | ttl_converter | Starting Dataset UR.csv
+2026-08-06 14:56:34,237 | INFO    | ttl_converter | Loaded UR.csv with 10 row(s)
+2026-08-06 14:56:34,312 | INFO    | ttl_converter | Loaded 43 metadata variable(s) for UR
+2026-08-06 14:56:34,346 | INFO    | ttl_converter | Added domain UR to graph (10 row(s))
+2026-08-06 14:56:34,346 | INFO    | ttl_converter | Processed dataset UR (600 cumulative rows)
+2026-08-06 14:56:34,346 | INFO    | ttl_converter | Dataset UR.csv completed in 0.11 sec
+2026-08-06 14:56:34,347 | INFO    | ttl_converter | Starting Dataset VS.csv
+2026-08-06 14:56:34,348 | INFO    | ttl_converter | Loaded VS.csv with 10 row(s)
+2026-08-06 14:56:34,421 | INFO    | ttl_converter | Loaded 38 metadata variable(s) for VS
+2026-08-06 14:56:34,449 | INFO    | ttl_converter | Added domain VS to graph (10 row(s))
+2026-08-06 14:56:34,449 | INFO    | ttl_converter | Processed dataset VS (610 cumulative rows)
+2026-08-06 14:56:34,449 | INFO    | ttl_converter | Dataset VS.csv completed in 0.10 sec
+2026-08-06 14:56:38,848 | INFO    | ttl_converter | Serialized 19590 triples to output\SD0002\ttl\SD0002_valid.ttl
+2026-08-06 14:56:38,849 | INFO    | ttl_converter | TTL conversion completed in 10.28 sec
+2026-08-06 14:56:38,849 | INFO    | ttl_converter | Conversion complete: datasets=61 rows=610 triples=19590 output=output\SD0002\ttl\SD0002_valid.ttl elapsed=10.28 sec
+2026-08-06 14:56:38,852 | INFO    | ttl_converter | Total execution completed in 10.63 sec
+2026-08-06 14:56:38,852 | INFO    | ttl_converter | TTL conversion execution ended: datasets=61 rows=610 triples=19590 output=output\SD0002\ttl\SD0002_valid.ttl
+2026-08-06 14:57:47,534 | INFO    | ttl_converter | TTL conversion execution started: output\SD0002\SD0002_Valid
+2026-08-06 14:57:47,534 | INFO    | ttl_converter | Starting Total execution
+2026-08-06 14:57:47,769 | INFO    | ttl_converter | Initialized shared RDF graph
+2026-08-06 14:57:47,770 | INFO    | ttl_converter | Starting TTL conversion
+2026-08-06 14:57:47,778 | INFO    | ttl_converter | Discovered 61 CSV dataset(s) in output\SD0002\SD0002_Valid
+2026-08-06 14:57:47,778 | INFO    | ttl_converter | Starting Dataset AE.csv
+2026-08-06 14:57:47,781 | INFO    | ttl_converter | Loaded AE.csv with 10 row(s)
+2026-08-06 14:57:47,878 | INFO    | ttl_converter | Loaded 59 metadata variable(s) for AE
+2026-08-06 14:57:47,919 | INFO    | ttl_converter | Added domain AE to graph (10 row(s))
+2026-08-06 14:57:47,920 | INFO    | ttl_converter | Processed dataset AE (10 cumulative rows)
+2026-08-06 14:57:47,920 | INFO    | ttl_converter | Dataset AE.csv completed in 0.14 sec
+2026-08-06 14:57:47,920 | INFO    | ttl_converter | Starting Dataset AG.csv
+2026-08-06 14:57:47,922 | INFO    | ttl_converter | Loaded AG.csv with 10 row(s)
+2026-08-06 14:57:48,012 | INFO    | ttl_converter | Loaded 41 metadata variable(s) for AG
+2026-08-06 14:57:48,054 | INFO    | ttl_converter | Added domain AG to graph (10 row(s))
+2026-08-06 14:57:48,054 | INFO    | ttl_converter | Processed dataset AG (20 cumulative rows)
+2026-08-06 14:57:48,055 | INFO    | ttl_converter | Dataset AG.csv completed in 0.13 sec
+2026-08-06 14:57:48,055 | INFO    | ttl_converter | Starting Dataset BE.csv
+2026-08-06 14:57:48,057 | INFO    | ttl_converter | Loaded BE.csv with 10 row(s)
+2026-08-06 14:57:48,124 | INFO    | ttl_converter | Loaded 25 metadata variable(s) for BE
+2026-08-06 14:57:48,151 | INFO    | ttl_converter | Added domain BE to graph (10 row(s))
+2026-08-06 14:57:48,151 | INFO    | ttl_converter | Processed dataset BE (30 cumulative rows)
+2026-08-06 14:57:48,152 | INFO    | ttl_converter | Dataset BE.csv completed in 0.10 sec
+2026-08-06 14:57:48,152 | INFO    | ttl_converter | Starting Dataset BS.csv
+2026-08-06 14:57:48,155 | INFO    | ttl_converter | Loaded BS.csv with 10 row(s)
+2026-08-06 14:57:48,247 | INFO    | ttl_converter | Loaded 35 metadata variable(s) for BS
+2026-08-06 14:57:48,280 | INFO    | ttl_converter | Added domain BS to graph (10 row(s))
+2026-08-06 14:57:48,280 | INFO    | ttl_converter | Processed dataset BS (40 cumulative rows)
+2026-08-06 14:57:48,281 | INFO    | ttl_converter | Dataset BS.csv completed in 0.13 sec
+2026-08-06 14:57:48,281 | INFO    | ttl_converter | Starting Dataset CE.csv
+2026-08-06 14:57:48,283 | INFO    | ttl_converter | Loaded CE.csv with 10 row(s)
+2026-08-06 14:57:48,367 | INFO    | ttl_converter | Loaded 32 metadata variable(s) for CE
+2026-08-06 14:57:48,408 | INFO    | ttl_converter | Added domain CE to graph (10 row(s))
+2026-08-06 14:57:48,409 | INFO    | ttl_converter | Processed dataset CE (50 cumulative rows)
+2026-08-06 14:57:48,409 | INFO    | ttl_converter | Dataset CE.csv completed in 0.13 sec
+2026-08-06 14:57:48,410 | INFO    | ttl_converter | Starting Dataset CM.csv
+2026-08-06 14:57:48,412 | INFO    | ttl_converter | Loaded CM.csv with 10 row(s)
+2026-08-06 14:57:48,500 | INFO    | ttl_converter | Loaded 41 metadata variable(s) for CM
+2026-08-06 14:57:48,537 | INFO    | ttl_converter | Added domain CM to graph (10 row(s))
+2026-08-06 14:57:48,538 | INFO    | ttl_converter | Processed dataset CM (60 cumulative rows)
+2026-08-06 14:57:48,538 | INFO    | ttl_converter | Dataset CM.csv completed in 0.13 sec
+2026-08-06 14:57:48,539 | INFO    | ttl_converter | Starting Dataset CO.csv
+2026-08-06 14:57:48,540 | INFO    | ttl_converter | Loaded CO.csv with 10 row(s)
+2026-08-06 14:57:48,570 | INFO    | ttl_converter | Loaded 13 metadata variable(s) for CO
+2026-08-06 14:57:48,587 | INFO    | ttl_converter | Added domain CO to graph (10 row(s))
+2026-08-06 14:57:48,587 | INFO    | ttl_converter | Processed dataset CO (70 cumulative rows)
+2026-08-06 14:57:48,588 | INFO    | ttl_converter | Dataset CO.csv completed in 0.05 sec
+2026-08-06 14:57:48,589 | INFO    | ttl_converter | Starting Dataset CP.csv
+2026-08-06 14:57:48,590 | INFO    | ttl_converter | Loaded CP.csv with 10 row(s)
+2026-08-06 14:57:48,728 | INFO    | ttl_converter | Loaded 62 metadata variable(s) for CP
+2026-08-06 14:57:48,801 | INFO    | ttl_converter | Added domain CP to graph (10 row(s))
+2026-08-06 14:57:48,802 | INFO    | ttl_converter | Processed dataset CP (80 cumulative rows)
+2026-08-06 14:57:48,803 | INFO    | ttl_converter | Dataset CP.csv completed in 0.21 sec
+2026-08-06 14:57:48,803 | INFO    | ttl_converter | Starting Dataset CV.csv
+2026-08-06 14:57:48,805 | INFO    | ttl_converter | Loaded CV.csv with 10 row(s)
+2026-08-06 14:57:48,950 | INFO    | ttl_converter | Loaded 42 metadata variable(s) for CV
+2026-08-06 14:57:48,998 | INFO    | ttl_converter | Added domain CV to graph (10 row(s))
+2026-08-06 14:57:48,998 | INFO    | ttl_converter | Processed dataset CV (90 cumulative rows)
+2026-08-06 14:57:48,999 | INFO    | ttl_converter | Dataset CV.csv completed in 0.20 sec
+2026-08-06 14:57:49,000 | INFO    | ttl_converter | Starting Dataset DA.csv
+2026-08-06 14:57:49,001 | INFO    | ttl_converter | Loaded DA.csv with 10 row(s)
+2026-08-06 14:57:49,059 | INFO    | ttl_converter | Loaded 27 metadata variable(s) for DA
+2026-08-06 14:57:49,082 | INFO    | ttl_converter | Added domain DA to graph (10 row(s))
+2026-08-06 14:57:49,083 | INFO    | ttl_converter | Processed dataset DA (100 cumulative rows)
+2026-08-06 14:57:49,083 | INFO    | ttl_converter | Dataset DA.csv completed in 0.08 sec
+2026-08-06 14:57:49,084 | INFO    | ttl_converter | Starting Dataset DD.csv
+2026-08-06 14:57:49,085 | INFO    | ttl_converter | Loaded DD.csv with 10 row(s)
+2026-08-06 14:57:49,113 | INFO    | ttl_converter | Loaded 12 metadata variable(s) for DD
+2026-08-06 14:57:49,124 | INFO    | ttl_converter | Added domain DD to graph (10 row(s))
+2026-08-06 14:57:49,124 | INFO    | ttl_converter | Processed dataset DD (110 cumulative rows)
+2026-08-06 14:57:49,125 | INFO    | ttl_converter | Dataset DD.csv completed in 0.04 sec
+2026-08-06 14:57:49,125 | INFO    | ttl_converter | Starting Dataset DM.csv
+2026-08-06 14:57:49,127 | INFO    | ttl_converter | Loaded DM.csv with 10 row(s)
+2026-08-06 14:57:49,289 | INFO    | ttl_converter | Loaded 32 metadata variable(s) for DM
+2026-08-06 14:57:49,359 | INFO    | ttl_converter | Added domain DM to graph (10 row(s))
+2026-08-06 14:57:49,360 | INFO    | ttl_converter | Processed dataset DM (120 cumulative rows)
+2026-08-06 14:57:49,361 | INFO    | ttl_converter | Dataset DM.csv completed in 0.24 sec
+2026-08-06 14:57:49,362 | INFO    | ttl_converter | Starting Dataset DS.csv
+2026-08-06 14:57:49,364 | INFO    | ttl_converter | Loaded DS.csv with 10 row(s)
+2026-08-06 14:57:49,405 | INFO    | ttl_converter | Loaded 16 metadata variable(s) for DS
+2026-08-06 14:57:49,426 | INFO    | ttl_converter | Added domain DS to graph (10 row(s))
+2026-08-06 14:57:49,426 | INFO    | ttl_converter | Processed dataset DS (130 cumulative rows)
+2026-08-06 14:57:49,427 | INFO    | ttl_converter | Dataset DS.csv completed in 0.06 sec
+2026-08-06 14:57:49,428 | INFO    | ttl_converter | Starting Dataset DV.csv
+2026-08-06 14:57:49,430 | INFO    | ttl_converter | Loaded DV.csv with 10 row(s)
+2026-08-06 14:57:49,479 | INFO    | ttl_converter | Loaded 16 metadata variable(s) for DV
+2026-08-06 14:57:49,496 | INFO    | ttl_converter | Added domain DV to graph (10 row(s))
+2026-08-06 14:57:49,497 | INFO    | ttl_converter | Processed dataset DV (140 cumulative rows)
+2026-08-06 14:57:49,497 | INFO    | ttl_converter | Dataset DV.csv completed in 0.07 sec
+2026-08-06 14:57:49,499 | INFO    | ttl_converter | Starting Dataset EC.csv
+2026-08-06 14:57:49,501 | INFO    | ttl_converter | Loaded EC.csv with 10 row(s)
+2026-08-06 14:57:49,592 | INFO    | ttl_converter | Loaded 44 metadata variable(s) for EC
+2026-08-06 14:57:49,636 | INFO    | ttl_converter | Added domain EC to graph (10 row(s))
+2026-08-06 14:57:49,636 | INFO    | ttl_converter | Processed dataset EC (150 cumulative rows)
+2026-08-06 14:57:49,638 | INFO    | ttl_converter | Dataset EC.csv completed in 0.14 sec
+2026-08-06 14:57:49,638 | INFO    | ttl_converter | Starting Dataset EG.csv
+2026-08-06 14:57:49,640 | INFO    | ttl_converter | Loaded EG.csv with 10 row(s)
+2026-08-06 14:57:49,731 | INFO    | ttl_converter | Loaded 44 metadata variable(s) for EG
+2026-08-06 14:57:49,764 | INFO    | ttl_converter | Added domain EG to graph (10 row(s))
+2026-08-06 14:57:49,765 | INFO    | ttl_converter | Processed dataset EG (160 cumulative rows)
+2026-08-06 14:57:49,766 | INFO    | ttl_converter | Dataset EG.csv completed in 0.13 sec
+2026-08-06 14:57:49,766 | INFO    | ttl_converter | Starting Dataset EX.csv
+2026-08-06 14:57:49,767 | INFO    | ttl_converter | Loaded EX.csv with 10 row(s)
+2026-08-06 14:57:49,833 | INFO    | ttl_converter | Loaded 37 metadata variable(s) for EX
+2026-08-06 14:57:50,151 | INFO    | ttl_converter | Added domain EX to graph (10 row(s))
+2026-08-06 14:57:50,152 | INFO    | ttl_converter | Processed dataset EX (170 cumulative rows)
+2026-08-06 14:57:50,152 | INFO    | ttl_converter | Dataset EX.csv completed in 0.39 sec
+2026-08-06 14:57:50,153 | INFO    | ttl_converter | Starting Dataset FA.csv
+2026-08-06 14:57:50,154 | INFO    | ttl_converter | Loaded FA.csv with 10 row(s)
+2026-08-06 14:57:50,195 | INFO    | ttl_converter | Loaded 30 metadata variable(s) for FA
+2026-08-06 14:57:50,212 | INFO    | ttl_converter | Added domain FA to graph (10 row(s))
+2026-08-06 14:57:50,213 | INFO    | ttl_converter | Processed dataset FA (180 cumulative rows)
+2026-08-06 14:57:50,213 | INFO    | ttl_converter | Dataset FA.csv completed in 0.06 sec
+2026-08-06 14:57:50,214 | INFO    | ttl_converter | Starting Dataset FT.csv
+2026-08-06 14:57:50,215 | INFO    | ttl_converter | Loaded FT.csv with 10 row(s)
+2026-08-06 14:57:50,266 | INFO    | ttl_converter | Loaded 38 metadata variable(s) for FT
+2026-08-06 14:57:50,291 | INFO    | ttl_converter | Added domain FT to graph (10 row(s))
+2026-08-06 14:57:50,292 | INFO    | ttl_converter | Processed dataset FT (190 cumulative rows)
+2026-08-06 14:57:50,292 | INFO    | ttl_converter | Dataset FT.csv completed in 0.08 sec
+2026-08-06 14:57:50,293 | INFO    | ttl_converter | Starting Dataset GF.csv
+2026-08-06 14:57:50,294 | INFO    | ttl_converter | Loaded GF.csv with 10 row(s)
+2026-08-06 14:57:50,371 | INFO    | ttl_converter | Loaded 57 metadata variable(s) for GF
+2026-08-06 14:57:50,410 | INFO    | ttl_converter | Added domain GF to graph (10 row(s))
+2026-08-06 14:57:50,410 | INFO    | ttl_converter | Processed dataset GF (200 cumulative rows)
+2026-08-06 14:57:50,411 | INFO    | ttl_converter | Dataset GF.csv completed in 0.12 sec
+2026-08-06 14:57:50,411 | INFO    | ttl_converter | Starting Dataset HO.csv
+2026-08-06 14:57:50,413 | INFO    | ttl_converter | Loaded HO.csv with 10 row(s)
+2026-08-06 14:57:50,456 | INFO    | ttl_converter | Loaded 28 metadata variable(s) for HO
+2026-08-06 14:57:50,473 | INFO    | ttl_converter | Added domain HO to graph (10 row(s))
+2026-08-06 14:57:50,473 | INFO    | ttl_converter | Processed dataset HO (210 cumulative rows)
+2026-08-06 14:57:50,474 | INFO    | ttl_converter | Dataset HO.csv completed in 0.06 sec
+2026-08-06 14:57:50,474 | INFO    | ttl_converter | Starting Dataset IE.csv
+2026-08-06 14:57:50,476 | INFO    | ttl_converter | Loaded IE.csv with 10 row(s)
+2026-08-06 14:57:50,507 | INFO    | ttl_converter | Loaded 18 metadata variable(s) for IE
+2026-08-06 14:57:50,518 | INFO    | ttl_converter | Added domain IE to graph (10 row(s))
+2026-08-06 14:57:50,519 | INFO    | ttl_converter | Processed dataset IE (220 cumulative rows)
+2026-08-06 14:57:50,519 | INFO    | ttl_converter | Dataset IE.csv completed in 0.04 sec
+2026-08-06 14:57:50,520 | INFO    | ttl_converter | Starting Dataset IS.csv
+2026-08-06 14:57:50,521 | INFO    | ttl_converter | Loaded IS.csv with 10 row(s)
+2026-08-06 14:57:50,591 | INFO    | ttl_converter | Loaded 54 metadata variable(s) for IS
+2026-08-06 14:57:50,625 | INFO    | ttl_converter | Added domain IS to graph (10 row(s))
+2026-08-06 14:57:50,625 | INFO    | ttl_converter | Processed dataset IS (230 cumulative rows)
+2026-08-06 14:57:50,626 | INFO    | ttl_converter | Dataset IS.csv completed in 0.11 sec
+2026-08-06 14:57:50,626 | INFO    | ttl_converter | Starting Dataset LB.csv
+2026-08-06 14:57:50,627 | INFO    | ttl_converter | Loaded LB.csv with 10 row(s)
+2026-08-06 14:57:50,704 | INFO    | ttl_converter | Loaded 62 metadata variable(s) for LB
+2026-08-06 14:57:50,739 | INFO    | ttl_converter | Added domain LB to graph (10 row(s))
+2026-08-06 14:57:50,739 | INFO    | ttl_converter | Processed dataset LB (240 cumulative rows)
+2026-08-06 14:57:50,740 | INFO    | ttl_converter | Dataset LB.csv completed in 0.11 sec
+2026-08-06 14:57:50,740 | INFO    | ttl_converter | Starting Dataset MB.csv
+2026-08-06 14:57:50,742 | INFO    | ttl_converter | Loaded MB.csv with 10 row(s)
+2026-08-06 14:57:50,794 | INFO    | ttl_converter | Loaded 43 metadata variable(s) for MB
+2026-08-06 14:57:50,821 | INFO    | ttl_converter | Added domain MB to graph (10 row(s))
+2026-08-06 14:57:50,822 | INFO    | ttl_converter | Processed dataset MB (250 cumulative rows)
+2026-08-06 14:57:50,822 | INFO    | ttl_converter | Dataset MB.csv completed in 0.08 sec
+2026-08-06 14:57:50,822 | INFO    | ttl_converter | Starting Dataset MH.csv
+2026-08-06 14:57:50,823 | INFO    | ttl_converter | Loaded MH.csv with 10 row(s)
+2026-08-06 14:57:50,861 | INFO    | ttl_converter | Loaded 29 metadata variable(s) for MH
+2026-08-06 14:57:50,880 | INFO    | ttl_converter | Added domain MH to graph (10 row(s))
+2026-08-06 14:57:50,881 | INFO    | ttl_converter | Processed dataset MH (260 cumulative rows)
+2026-08-06 14:57:50,881 | INFO    | ttl_converter | Dataset MH.csv completed in 0.06 sec
+2026-08-06 14:57:50,882 | INFO    | ttl_converter | Starting Dataset MI.csv
+2026-08-06 14:57:50,883 | INFO    | ttl_converter | Loaded MI.csv with 10 row(s)
+2026-08-06 14:57:50,933 | INFO    | ttl_converter | Loaded 37 metadata variable(s) for MI
+2026-08-06 14:57:50,963 | INFO    | ttl_converter | Added domain MI to graph (10 row(s))
+2026-08-06 14:57:50,963 | INFO    | ttl_converter | Processed dataset MI (270 cumulative rows)
+2026-08-06 14:57:50,964 | INFO    | ttl_converter | Dataset MI.csv completed in 0.08 sec
+2026-08-06 14:57:50,964 | INFO    | ttl_converter | Starting Dataset MK.csv
+2026-08-06 14:57:50,966 | INFO    | ttl_converter | Loaded MK.csv with 10 row(s)
+2026-08-06 14:57:51,028 | INFO    | ttl_converter | Loaded 42 metadata variable(s) for MK
+2026-08-06 14:57:51,059 | INFO    | ttl_converter | Added domain MK to graph (10 row(s))
+2026-08-06 14:57:51,060 | INFO    | ttl_converter | Processed dataset MK (280 cumulative rows)
+2026-08-06 14:57:51,060 | INFO    | ttl_converter | Dataset MK.csv completed in 0.10 sec
+2026-08-06 14:57:51,061 | INFO    | ttl_converter | Starting Dataset ML.csv
+2026-08-06 14:57:51,062 | INFO    | ttl_converter | Loaded ML.csv with 10 row(s)
+2026-08-06 14:57:51,126 | INFO    | ttl_converter | Loaded 37 metadata variable(s) for ML
+2026-08-06 14:57:51,151 | INFO    | ttl_converter | Added domain ML to graph (10 row(s))
+2026-08-06 14:57:51,151 | INFO    | ttl_converter | Processed dataset ML (290 cumulative rows)
+2026-08-06 14:57:51,152 | INFO    | ttl_converter | Dataset ML.csv completed in 0.09 sec
+2026-08-06 14:57:51,152 | INFO    | ttl_converter | Starting Dataset MS.csv
+2026-08-06 14:57:51,154 | INFO    | ttl_converter | Loaded MS.csv with 10 row(s)
+2026-08-06 14:57:51,234 | INFO    | ttl_converter | Loaded 61 metadata variable(s) for MS
+2026-08-06 14:57:51,274 | INFO    | ttl_converter | Added domain MS to graph (10 row(s))
+2026-08-06 14:57:51,274 | INFO    | ttl_converter | Processed dataset MS (300 cumulative rows)
+2026-08-06 14:57:51,275 | INFO    | ttl_converter | Dataset MS.csv completed in 0.12 sec
+2026-08-06 14:57:51,275 | INFO    | ttl_converter | Starting Dataset NV.csv
+2026-08-06 14:57:51,276 | INFO    | ttl_converter | Loaded NV.csv with 10 row(s)
+2026-08-06 14:57:51,333 | INFO    | ttl_converter | Loaded 42 metadata variable(s) for NV
+2026-08-06 14:57:51,374 | INFO    | ttl_converter | Added domain NV to graph (10 row(s))
+2026-08-06 14:57:51,374 | INFO    | ttl_converter | Processed dataset NV (310 cumulative rows)
+2026-08-06 14:57:51,375 | INFO    | ttl_converter | Dataset NV.csv completed in 0.10 sec
+2026-08-06 14:57:51,375 | INFO    | ttl_converter | Starting Dataset OE.csv
+2026-08-06 14:57:51,376 | INFO    | ttl_converter | Loaded OE.csv with 10 row(s)
+2026-08-06 14:57:51,493 | INFO    | ttl_converter | Loaded 52 metadata variable(s) for OE
+2026-08-06 14:57:51,556 | INFO    | ttl_converter | Added domain OE to graph (10 row(s))
+2026-08-06 14:57:51,557 | INFO    | ttl_converter | Processed dataset OE (320 cumulative rows)
+2026-08-06 14:57:51,557 | INFO    | ttl_converter | Dataset OE.csv completed in 0.18 sec
+2026-08-06 14:57:51,558 | INFO    | ttl_converter | Starting Dataset PC.csv
+2026-08-06 14:57:51,559 | INFO    | ttl_converter | Loaded PC.csv with 10 row(s)
+2026-08-06 14:57:51,659 | INFO    | ttl_converter | Loaded 41 metadata variable(s) for PC
+2026-08-06 14:57:51,707 | INFO    | ttl_converter | Added domain PC to graph (10 row(s))
+2026-08-06 14:57:51,707 | INFO    | ttl_converter | Processed dataset PC (330 cumulative rows)
+2026-08-06 14:57:51,708 | INFO    | ttl_converter | Dataset PC.csv completed in 0.15 sec
+2026-08-06 14:57:51,708 | INFO    | ttl_converter | Starting Dataset PE.csv
+2026-08-06 14:57:51,710 | INFO    | ttl_converter | Loaded PE.csv with 10 row(s)
+2026-08-06 14:57:51,761 | INFO    | ttl_converter | Loaded 30 metadata variable(s) for PE
+2026-08-06 14:57:51,787 | INFO    | ttl_converter | Added domain PE to graph (10 row(s))
+2026-08-06 14:57:51,788 | INFO    | ttl_converter | Processed dataset PE (340 cumulative rows)
+2026-08-06 14:57:51,788 | INFO    | ttl_converter | Dataset PE.csv completed in 0.08 sec
+2026-08-06 14:57:51,788 | INFO    | ttl_converter | Starting Dataset PP.csv
+2026-08-06 14:57:51,789 | INFO    | ttl_converter | Loaded PP.csv with 10 row(s)
+2026-08-06 14:57:51,844 | INFO    | ttl_converter | Loaded 26 metadata variable(s) for PP
+2026-08-06 14:57:51,873 | INFO    | ttl_converter | Added domain PP to graph (10 row(s))
+2026-08-06 14:57:51,873 | INFO    | ttl_converter | Processed dataset PP (350 cumulative rows)
+2026-08-06 14:57:51,874 | INFO    | ttl_converter | Dataset PP.csv completed in 0.09 sec
+2026-08-06 14:57:51,874 | INFO    | ttl_converter | Starting Dataset PR.csv
+2026-08-06 14:57:51,876 | INFO    | ttl_converter | Loaded PR.csv with 10 row(s)
+2026-08-06 14:57:51,983 | INFO    | ttl_converter | Loaded 45 metadata variable(s) for PR
+2026-08-06 14:57:52,051 | INFO    | ttl_converter | Added domain PR to graph (10 row(s))
+2026-08-06 14:57:52,051 | INFO    | ttl_converter | Processed dataset PR (360 cumulative rows)
+2026-08-06 14:57:52,052 | INFO    | ttl_converter | Dataset PR.csv completed in 0.18 sec
+2026-08-06 14:57:52,052 | INFO    | ttl_converter | Starting Dataset QS.csv
+2026-08-06 14:57:52,055 | INFO    | ttl_converter | Loaded QS.csv with 10 row(s)
+2026-08-06 14:57:52,159 | INFO    | ttl_converter | Loaded 35 metadata variable(s) for QS
+2026-08-06 14:57:52,216 | INFO    | ttl_converter | Added domain QS to graph (10 row(s))
+2026-08-06 14:57:52,218 | INFO    | ttl_converter | Processed dataset QS (370 cumulative rows)
+2026-08-06 14:57:52,220 | INFO    | ttl_converter | Dataset QS.csv completed in 0.17 sec
+2026-08-06 14:57:52,221 | INFO    | ttl_converter | Starting Dataset RE.csv
+2026-08-06 14:57:52,224 | INFO    | ttl_converter | Loaded RE.csv with 10 row(s)
+2026-08-06 14:57:52,413 | INFO    | ttl_converter | Loaded 47 metadata variable(s) for RE
+2026-08-06 14:57:52,725 | INFO    | ttl_converter | Added domain RE to graph (10 row(s))
+2026-08-06 14:57:52,726 | INFO    | ttl_converter | Processed dataset RE (380 cumulative rows)
+2026-08-06 14:57:52,726 | INFO    | ttl_converter | Dataset RE.csv completed in 0.51 sec
+2026-08-06 14:57:52,727 | INFO    | ttl_converter | Starting Dataset RELREC.csv
+2026-08-06 14:57:52,728 | INFO    | ttl_converter | Loaded RELREC.csv with 10 row(s)
+2026-08-06 14:57:52,795 | INFO    | ttl_converter | Loaded 7 metadata variable(s) for RELREC
+2026-08-06 14:57:52,811 | INFO    | ttl_converter | Added domain RELREC to graph (10 row(s))
+2026-08-06 14:57:52,811 | INFO    | ttl_converter | Processed dataset RELREC (390 cumulative rows)
+2026-08-06 14:57:52,812 | INFO    | ttl_converter | Dataset RELREC.csv completed in 0.09 sec
+2026-08-06 14:57:52,817 | INFO    | ttl_converter | Starting Dataset RELSPEC.csv
+2026-08-06 14:57:52,819 | INFO    | ttl_converter | Loaded RELSPEC.csv with 10 row(s)
+2026-08-06 14:57:52,843 | INFO    | ttl_converter | Loaded 6 metadata variable(s) for RELSPEC
+2026-08-06 14:57:52,852 | INFO    | ttl_converter | Added domain RELSPEC to graph (10 row(s))
+2026-08-06 14:57:52,853 | INFO    | ttl_converter | Processed dataset RELSPEC (400 cumulative rows)
+2026-08-06 14:57:52,853 | INFO    | ttl_converter | Dataset RELSPEC.csv completed in 0.04 sec
+2026-08-06 14:57:52,854 | INFO    | ttl_converter | Starting Dataset RELSUB.csv
+2026-08-06 14:57:52,855 | INFO    | ttl_converter | Loaded RELSUB.csv with 10 row(s)
+2026-08-06 14:57:52,875 | INFO    | ttl_converter | Loaded 5 metadata variable(s) for RELSUB
+2026-08-06 14:57:52,883 | INFO    | ttl_converter | Added domain RELSUB to graph (10 row(s))
+2026-08-06 14:57:52,884 | INFO    | ttl_converter | Processed dataset RELSUB (410 cumulative rows)
+2026-08-06 14:57:52,885 | INFO    | ttl_converter | Dataset RELSUB.csv completed in 0.03 sec
+2026-08-06 14:57:52,885 | INFO    | ttl_converter | Starting Dataset RP.csv
+2026-08-06 14:57:52,887 | INFO    | ttl_converter | Loaded RP.csv with 10 row(s)
+2026-08-06 14:57:52,968 | INFO    | ttl_converter | Loaded 36 metadata variable(s) for RP
+2026-08-06 14:57:53,002 | INFO    | ttl_converter | Added domain RP to graph (10 row(s))
+2026-08-06 14:57:53,003 | INFO    | ttl_converter | Processed dataset RP (420 cumulative rows)
+2026-08-06 14:57:53,003 | INFO    | ttl_converter | Dataset RP.csv completed in 0.12 sec
+2026-08-06 14:57:53,004 | INFO    | ttl_converter | Starting Dataset RS.csv
+2026-08-06 14:57:53,005 | INFO    | ttl_converter | Loaded RS.csv with 10 row(s)
+2026-08-06 14:57:53,107 | INFO    | ttl_converter | Loaded 46 metadata variable(s) for RS
+2026-08-06 14:57:53,158 | INFO    | ttl_converter | Added domain RS to graph (10 row(s))
+2026-08-06 14:57:53,158 | INFO    | ttl_converter | Processed dataset RS (430 cumulative rows)
+2026-08-06 14:57:53,159 | INFO    | ttl_converter | Dataset RS.csv completed in 0.15 sec
+2026-08-06 14:57:53,159 | INFO    | ttl_converter | Starting Dataset SC.csv
+2026-08-06 14:57:53,161 | INFO    | ttl_converter | Loaded SC.csv with 10 row(s)
+2026-08-06 14:57:53,217 | INFO    | ttl_converter | Loaded 24 metadata variable(s) for SC
+2026-08-06 14:57:53,253 | INFO    | ttl_converter | Added domain SC to graph (10 row(s))
+2026-08-06 14:57:53,254 | INFO    | ttl_converter | Processed dataset SC (440 cumulative rows)
+2026-08-06 14:57:53,254 | INFO    | ttl_converter | Dataset SC.csv completed in 0.09 sec
+2026-08-06 14:57:53,255 | INFO    | ttl_converter | Starting Dataset SE.csv
+2026-08-06 14:57:53,256 | INFO    | ttl_converter | Loaded SE.csv with 10 row(s)
+2026-08-06 14:57:53,294 | INFO    | ttl_converter | Loaded 13 metadata variable(s) for SE
+2026-08-06 14:57:53,322 | INFO    | ttl_converter | Added domain SE to graph (10 row(s))
+2026-08-06 14:57:53,323 | INFO    | ttl_converter | Processed dataset SE (450 cumulative rows)
+2026-08-06 14:57:53,324 | INFO    | ttl_converter | Dataset SE.csv completed in 0.07 sec
+2026-08-06 14:57:53,324 | INFO    | ttl_converter | Starting Dataset SM.csv
+2026-08-06 14:57:53,326 | INFO    | ttl_converter | Loaded SM.csv with 10 row(s)
+2026-08-06 14:57:53,369 | INFO    | ttl_converter | Loaded 10 metadata variable(s) for SM
+2026-08-06 14:57:53,388 | INFO    | ttl_converter | Added domain SM to graph (10 row(s))
+2026-08-06 14:57:53,389 | INFO    | ttl_converter | Processed dataset SM (460 cumulative rows)
+2026-08-06 14:57:53,389 | INFO    | ttl_converter | Dataset SM.csv completed in 0.07 sec
+2026-08-06 14:57:53,390 | INFO    | ttl_converter | Starting Dataset SR.csv
+2026-08-06 14:57:53,392 | INFO    | ttl_converter | Loaded SR.csv with 10 row(s)
+2026-08-06 14:57:53,523 | INFO    | ttl_converter | Loaded 39 metadata variable(s) for SR
+2026-08-06 14:57:53,570 | INFO    | ttl_converter | Added domain SR to graph (10 row(s))
+2026-08-06 14:57:53,571 | INFO    | ttl_converter | Processed dataset SR (470 cumulative rows)
+2026-08-06 14:57:53,571 | INFO    | ttl_converter | Dataset SR.csv completed in 0.18 sec
+2026-08-06 14:57:53,572 | INFO    | ttl_converter | Starting Dataset SS.csv
+2026-08-06 14:57:53,573 | INFO    | ttl_converter | Loaded SS.csv with 10 row(s)
+2026-08-06 14:57:53,620 | INFO    | ttl_converter | Loaded 22 metadata variable(s) for SS
+2026-08-06 14:57:53,648 | INFO    | ttl_converter | Added domain SS to graph (10 row(s))
+2026-08-06 14:57:53,648 | INFO    | ttl_converter | Processed dataset SS (480 cumulative rows)
+2026-08-06 14:57:53,649 | INFO    | ttl_converter | Dataset SS.csv completed in 0.08 sec
+2026-08-06 14:57:53,650 | INFO    | ttl_converter | Starting Dataset SU.csv
+2026-08-06 14:57:53,653 | INFO    | ttl_converter | Loaded SU.csv with 10 row(s)
+2026-08-06 14:57:53,742 | INFO    | ttl_converter | Loaded 37 metadata variable(s) for SU
+2026-08-06 14:57:53,776 | INFO    | ttl_converter | Added domain SU to graph (10 row(s))
+2026-08-06 14:57:53,776 | INFO    | ttl_converter | Processed dataset SU (490 cumulative rows)
+2026-08-06 14:57:53,776 | INFO    | ttl_converter | Dataset SU.csv completed in 0.13 sec
+2026-08-06 14:57:53,777 | INFO    | ttl_converter | Starting Dataset SV.csv
+2026-08-06 14:57:53,778 | INFO    | ttl_converter | Loaded SV.csv with 10 row(s)
+2026-08-06 14:57:53,804 | INFO    | ttl_converter | Loaded 18 metadata variable(s) for SV
+2026-08-06 14:57:53,822 | INFO    | ttl_converter | Added domain SV to graph (10 row(s))
+2026-08-06 14:57:53,823 | INFO    | ttl_converter | Processed dataset SV (500 cumulative rows)
+2026-08-06 14:57:53,823 | INFO    | ttl_converter | Dataset SV.csv completed in 0.05 sec
+2026-08-06 14:57:53,824 | INFO    | ttl_converter | Starting Dataset TA.csv
+2026-08-06 14:57:53,825 | INFO    | ttl_converter | Loaded TA.csv with 10 row(s)
+2026-08-06 14:57:53,848 | INFO    | ttl_converter | Loaded 10 metadata variable(s) for TA
+2026-08-06 14:57:53,855 | INFO    | ttl_converter | Added domain TA to graph (10 row(s))
+2026-08-06 14:57:53,855 | INFO    | ttl_converter | Processed dataset TA (510 cumulative rows)
+2026-08-06 14:57:53,856 | INFO    | ttl_converter | Dataset TA.csv completed in 0.03 sec
+2026-08-06 14:57:53,856 | INFO    | ttl_converter | Starting Dataset TD.csv
+2026-08-06 14:57:53,858 | INFO    | ttl_converter | Loaded TD.csv with 10 row(s)
+2026-08-06 14:57:53,871 | INFO    | ttl_converter | Loaded 9 metadata variable(s) for TD
+2026-08-06 14:57:53,877 | INFO    | ttl_converter | Added domain TD to graph (10 row(s))
+2026-08-06 14:57:53,878 | INFO    | ttl_converter | Processed dataset TD (520 cumulative rows)
+2026-08-06 14:57:53,878 | INFO    | ttl_converter | Dataset TD.csv completed in 0.02 sec
+2026-08-06 14:57:53,879 | INFO    | ttl_converter | Starting Dataset TE.csv
+2026-08-06 14:57:53,880 | INFO    | ttl_converter | Loaded TE.csv with 10 row(s)
+2026-08-06 14:57:53,893 | INFO    | ttl_converter | Loaded 7 metadata variable(s) for TE
+2026-08-06 14:57:53,900 | INFO    | ttl_converter | Added domain TE to graph (10 row(s))
+2026-08-06 14:57:53,900 | INFO    | ttl_converter | Processed dataset TE (530 cumulative rows)
+2026-08-06 14:57:53,901 | INFO    | ttl_converter | Dataset TE.csv completed in 0.02 sec
+2026-08-06 14:57:53,903 | INFO    | ttl_converter | Starting Dataset TI.csv
+2026-08-06 14:57:53,905 | INFO    | ttl_converter | Loaded TI.csv with 10 row(s)
+2026-08-06 14:57:53,921 | INFO    | ttl_converter | Loaded 8 metadata variable(s) for TI
+2026-08-06 14:57:53,927 | INFO    | ttl_converter | Added domain TI to graph (10 row(s))
+2026-08-06 14:57:53,928 | INFO    | ttl_converter | Processed dataset TI (540 cumulative rows)
+2026-08-06 14:57:53,928 | INFO    | ttl_converter | Dataset TI.csv completed in 0.02 sec
+2026-08-06 14:57:53,929 | INFO    | ttl_converter | Starting Dataset TM.csv
+2026-08-06 14:57:53,930 | INFO    | ttl_converter | Loaded TM.csv with 10 row(s)
+2026-08-06 14:57:53,945 | INFO    | ttl_converter | Loaded 5 metadata variable(s) for TM
+2026-08-06 14:57:53,956 | INFO    | ttl_converter | Added domain TM to graph (10 row(s))
+2026-08-06 14:57:53,957 | INFO    | ttl_converter | Processed dataset TM (550 cumulative rows)
+2026-08-06 14:57:53,957 | INFO    | ttl_converter | Dataset TM.csv completed in 0.03 sec
+2026-08-06 14:57:53,958 | INFO    | ttl_converter | Starting Dataset TR.csv
+2026-08-06 14:57:53,960 | INFO    | ttl_converter | Loaded TR.csv with 10 row(s)
+2026-08-06 14:57:54,011 | INFO    | ttl_converter | Loaded 32 metadata variable(s) for TR
+2026-08-06 14:57:54,033 | INFO    | ttl_converter | Added domain TR to graph (10 row(s))
+2026-08-06 14:57:54,034 | INFO    | ttl_converter | Processed dataset TR (560 cumulative rows)
+2026-08-06 14:57:54,034 | INFO    | ttl_converter | Dataset TR.csv completed in 0.08 sec
+2026-08-06 14:57:54,035 | INFO    | ttl_converter | Starting Dataset TS.csv
+2026-08-06 14:57:54,036 | INFO    | ttl_converter | Loaded TS.csv with 10 row(s)
+2026-08-06 14:57:54,055 | INFO    | ttl_converter | Loaded 11 metadata variable(s) for TS
+2026-08-06 14:57:54,062 | INFO    | ttl_converter | Added domain TS to graph (10 row(s))
+2026-08-06 14:57:54,062 | INFO    | ttl_converter | Processed dataset TS (570 cumulative rows)
+2026-08-06 14:57:54,062 | INFO    | ttl_converter | Dataset TS.csv completed in 0.03 sec
+2026-08-06 14:57:54,064 | INFO    | ttl_converter | Starting Dataset TU.csv
+2026-08-06 14:57:54,065 | INFO    | ttl_converter | Loaded TU.csv with 10 row(s)
+2026-08-06 14:57:54,116 | INFO    | ttl_converter | Loaded 31 metadata variable(s) for TU
+2026-08-06 14:57:54,134 | INFO    | ttl_converter | Added domain TU to graph (10 row(s))
+2026-08-06 14:57:54,135 | INFO    | ttl_converter | Processed dataset TU (580 cumulative rows)
+2026-08-06 14:57:54,135 | INFO    | ttl_converter | Dataset TU.csv completed in 0.07 sec
+2026-08-06 14:57:54,136 | INFO    | ttl_converter | Starting Dataset TV.csv
+2026-08-06 14:57:54,137 | INFO    | ttl_converter | Loaded TV.csv with 10 row(s)
+2026-08-06 14:57:54,151 | INFO    | ttl_converter | Loaded 9 metadata variable(s) for TV
+2026-08-06 14:57:54,161 | INFO    | ttl_converter | Added domain TV to graph (10 row(s))
+2026-08-06 14:57:54,161 | INFO    | ttl_converter | Processed dataset TV (590 cumulative rows)
+2026-08-06 14:57:54,162 | INFO    | ttl_converter | Dataset TV.csv completed in 0.03 sec
+2026-08-06 14:57:54,162 | INFO    | ttl_converter | Starting Dataset UR.csv
+2026-08-06 14:57:54,164 | INFO    | ttl_converter | Loaded UR.csv with 10 row(s)
+2026-08-06 14:57:54,244 | INFO    | ttl_converter | Loaded 43 metadata variable(s) for UR
+2026-08-06 14:57:54,331 | INFO    | ttl_converter | Added domain UR to graph (10 row(s))
+2026-08-06 14:57:54,335 | INFO    | ttl_converter | Processed dataset UR (600 cumulative rows)
+2026-08-06 14:57:54,336 | INFO    | ttl_converter | Dataset UR.csv completed in 0.17 sec
+2026-08-06 14:57:54,336 | INFO    | ttl_converter | Starting Dataset VS.csv
+2026-08-06 14:57:54,339 | INFO    | ttl_converter | Loaded VS.csv with 10 row(s)
+2026-08-06 14:57:54,451 | INFO    | ttl_converter | Loaded 38 metadata variable(s) for VS
+2026-08-06 14:57:54,496 | INFO    | ttl_converter | Added domain VS to graph (10 row(s))
+2026-08-06 14:57:54,496 | INFO    | ttl_converter | Processed dataset VS (610 cumulative rows)
+2026-08-06 14:57:54,497 | INFO    | ttl_converter | Dataset VS.csv completed in 0.16 sec
+2026-08-06 14:57:59,188 | INFO    | ttl_converter | Serialized 19590 triples to output\SD0002\ttl\SD0002_valid.ttl
+2026-08-06 14:57:59,188 | INFO    | ttl_converter | TTL conversion completed in 11.42 sec
+2026-08-06 14:57:59,189 | INFO    | ttl_converter | Conversion complete: datasets=61 rows=610 triples=19590 output=output\SD0002\ttl\SD0002_valid.ttl elapsed=11.42 sec
+2026-08-06 14:57:59,192 | INFO    | ttl_converter | Total execution completed in 11.66 sec
+2026-08-06 14:57:59,192 | INFO    | ttl_converter | TTL conversion execution ended: datasets=61 rows=610 triples=19590 output=output\SD0002\ttl\SD0002_valid.ttl
+2026-08-06 14:58:10,457 | INFO    | ttl_converter | TTL conversion execution started: output\SD0002\SD0002_Invalid
+2026-08-06 14:58:10,458 | INFO    | ttl_converter | Starting Total execution
+2026-08-06 14:58:10,874 | INFO    | ttl_converter | Initialized shared RDF graph
+2026-08-06 14:58:10,874 | INFO    | ttl_converter | Starting TTL conversion
+2026-08-06 14:58:10,882 | INFO    | ttl_converter | Discovered 61 CSV dataset(s) in output\SD0002\SD0002_Invalid
+2026-08-06 14:58:10,883 | INFO    | ttl_converter | Starting Dataset AE.csv
+2026-08-06 14:58:10,886 | INFO    | ttl_converter | Loaded AE.csv with 42 row(s)
+2026-08-06 14:58:10,970 | INFO    | ttl_converter | Loaded 59 metadata variable(s) for AE
+2026-08-06 14:58:11,113 | INFO    | ttl_converter | Added domain AE to graph (42 row(s))
+2026-08-06 14:58:11,113 | INFO    | ttl_converter | Processed dataset AE (42 cumulative rows)
+2026-08-06 14:58:11,114 | INFO    | ttl_converter | Dataset AE.csv completed in 0.23 sec
+2026-08-06 14:58:11,114 | INFO    | ttl_converter | Starting Dataset AG.csv
+2026-08-06 14:58:11,116 | INFO    | ttl_converter | Loaded AG.csv with 26 row(s)
+2026-08-06 14:58:11,170 | INFO    | ttl_converter | Loaded 41 metadata variable(s) for AG
+2026-08-06 14:58:11,236 | INFO    | ttl_converter | Added domain AG to graph (26 row(s))
+2026-08-06 14:58:11,237 | INFO    | ttl_converter | Processed dataset AG (68 cumulative rows)
+2026-08-06 14:58:11,237 | INFO    | ttl_converter | Dataset AG.csv completed in 0.12 sec
+2026-08-06 14:58:11,238 | INFO    | ttl_converter | Starting Dataset BE.csv
+2026-08-06 14:58:11,239 | INFO    | ttl_converter | Loaded BE.csv with 26 row(s)
+2026-08-06 14:58:11,272 | INFO    | ttl_converter | Loaded 25 metadata variable(s) for BE
+2026-08-06 14:58:11,313 | INFO    | ttl_converter | Added domain BE to graph (26 row(s))
+2026-08-06 14:58:11,314 | INFO    | ttl_converter | Processed dataset BE (94 cumulative rows)
+2026-08-06 14:58:11,314 | INFO    | ttl_converter | Dataset BE.csv completed in 0.08 sec
+2026-08-06 14:58:11,315 | INFO    | ttl_converter | Starting Dataset BS.csv
+2026-08-06 14:58:11,317 | INFO    | ttl_converter | Loaded BS.csv with 42 row(s)
+2026-08-06 14:58:11,369 | INFO    | ttl_converter | Loaded 35 metadata variable(s) for BS
+2026-08-06 14:58:11,460 | INFO    | ttl_converter | Added domain BS to graph (42 row(s))
+2026-08-06 14:58:11,460 | INFO    | ttl_converter | Processed dataset BS (136 cumulative rows)
+2026-08-06 14:58:11,461 | INFO    | ttl_converter | Dataset BS.csv completed in 0.15 sec
+2026-08-06 14:58:11,461 | INFO    | ttl_converter | Starting Dataset CE.csv
+2026-08-06 14:58:11,463 | INFO    | ttl_converter | Loaded CE.csv with 26 row(s)
+2026-08-06 14:58:11,507 | INFO    | ttl_converter | Loaded 32 metadata variable(s) for CE
+2026-08-06 14:58:11,561 | INFO    | ttl_converter | Added domain CE to graph (26 row(s))
+2026-08-06 14:58:11,561 | INFO    | ttl_converter | Processed dataset CE (162 cumulative rows)
+2026-08-06 14:58:11,562 | INFO    | ttl_converter | Dataset CE.csv completed in 0.10 sec
+2026-08-06 14:58:11,562 | INFO    | ttl_converter | Starting Dataset CM.csv
+2026-08-06 14:58:11,565 | INFO    | ttl_converter | Loaded CM.csv with 26 row(s)
+2026-08-06 14:58:11,621 | INFO    | ttl_converter | Loaded 41 metadata variable(s) for CM
+2026-08-06 14:58:11,693 | INFO    | ttl_converter | Added domain CM to graph (26 row(s))
+2026-08-06 14:58:11,693 | INFO    | ttl_converter | Processed dataset CM (188 cumulative rows)
+2026-08-06 14:58:11,694 | INFO    | ttl_converter | Dataset CM.csv completed in 0.13 sec
+2026-08-06 14:58:11,694 | INFO    | ttl_converter | Starting Dataset CO.csv
+2026-08-06 14:58:11,695 | INFO    | ttl_converter | Loaded CO.csv with 26 row(s)
+2026-08-06 14:58:11,715 | INFO    | ttl_converter | Loaded 13 metadata variable(s) for CO
+2026-08-06 14:58:11,737 | INFO    | ttl_converter | Added domain CO to graph (26 row(s))
+2026-08-06 14:58:11,738 | INFO    | ttl_converter | Processed dataset CO (214 cumulative rows)
+2026-08-06 14:58:11,738 | INFO    | ttl_converter | Dataset CO.csv completed in 0.04 sec
+2026-08-06 14:58:11,739 | INFO    | ttl_converter | Starting Dataset CP.csv
+2026-08-06 14:58:11,741 | INFO    | ttl_converter | Loaded CP.csv with 42 row(s)
+2026-08-06 14:58:11,831 | INFO    | ttl_converter | Loaded 62 metadata variable(s) for CP
+2026-08-06 14:58:11,976 | INFO    | ttl_converter | Added domain CP to graph (42 row(s))
+2026-08-06 14:58:11,977 | INFO    | ttl_converter | Processed dataset CP (256 cumulative rows)
+2026-08-06 14:58:11,977 | INFO    | ttl_converter | Dataset CP.csv completed in 0.24 sec
+2026-08-06 14:58:11,977 | INFO    | ttl_converter | Starting Dataset CV.csv
+2026-08-06 14:58:11,980 | INFO    | ttl_converter | Loaded CV.csv with 42 row(s)
+2026-08-06 14:58:12,034 | INFO    | ttl_converter | Loaded 42 metadata variable(s) for CV
+2026-08-06 14:58:12,145 | INFO    | ttl_converter | Added domain CV to graph (42 row(s))
+2026-08-06 14:58:12,145 | INFO    | ttl_converter | Processed dataset CV (298 cumulative rows)
+2026-08-06 14:58:12,146 | INFO    | ttl_converter | Dataset CV.csv completed in 0.17 sec
+2026-08-06 14:58:12,146 | INFO    | ttl_converter | Starting Dataset DA.csv
+2026-08-06 14:58:12,148 | INFO    | ttl_converter | Loaded DA.csv with 42 row(s)
+2026-08-06 14:58:12,185 | INFO    | ttl_converter | Loaded 27 metadata variable(s) for DA
+2026-08-06 14:58:12,252 | INFO    | ttl_converter | Added domain DA to graph (42 row(s))
+2026-08-06 14:58:12,252 | INFO    | ttl_converter | Processed dataset DA (340 cumulative rows)
+2026-08-06 14:58:12,253 | INFO    | ttl_converter | Dataset DA.csv completed in 0.11 sec
+2026-08-06 14:58:12,253 | INFO    | ttl_converter | Starting Dataset DD.csv
+2026-08-06 14:58:12,255 | INFO    | ttl_converter | Loaded DD.csv with 42 row(s)
+2026-08-06 14:58:12,270 | INFO    | ttl_converter | Loaded 12 metadata variable(s) for DD
+2026-08-06 14:58:12,301 | INFO    | ttl_converter | Added domain DD to graph (42 row(s))
+2026-08-06 14:58:12,302 | INFO    | ttl_converter | Processed dataset DD (382 cumulative rows)
+2026-08-06 14:58:12,302 | INFO    | ttl_converter | Dataset DD.csv completed in 0.05 sec
+2026-08-06 14:58:12,303 | INFO    | ttl_converter | Starting Dataset DM.csv
+2026-08-06 14:58:12,306 | INFO    | ttl_converter | Loaded DM.csv with 48 row(s)
+2026-08-06 14:58:12,347 | INFO    | ttl_converter | Loaded 32 metadata variable(s) for DM
+2026-08-06 14:58:12,452 | INFO    | ttl_converter | Added domain DM to graph (48 row(s))
+2026-08-06 14:58:12,452 | INFO    | ttl_converter | Processed dataset DM (430 cumulative rows)
+2026-08-06 14:58:12,453 | INFO    | ttl_converter | Dataset DM.csv completed in 0.15 sec
+2026-08-06 14:58:12,453 | INFO    | ttl_converter | Starting Dataset DS.csv
+2026-08-06 14:58:12,455 | INFO    | ttl_converter | Loaded DS.csv with 42 row(s)
+2026-08-06 14:58:12,476 | INFO    | ttl_converter | Loaded 16 metadata variable(s) for DS
+2026-08-06 14:58:12,518 | INFO    | ttl_converter | Added domain DS to graph (42 row(s))
+2026-08-06 14:58:12,519 | INFO    | ttl_converter | Processed dataset DS (472 cumulative rows)
+2026-08-06 14:58:12,519 | INFO    | ttl_converter | Dataset DS.csv completed in 0.07 sec
+2026-08-06 14:58:12,519 | INFO    | ttl_converter | Starting Dataset DV.csv
+2026-08-06 14:58:12,521 | INFO    | ttl_converter | Loaded DV.csv with 26 row(s)
+2026-08-06 14:58:12,542 | INFO    | ttl_converter | Loaded 16 metadata variable(s) for DV
+2026-08-06 14:58:12,567 | INFO    | ttl_converter | Added domain DV to graph (26 row(s))
+2026-08-06 14:58:12,567 | INFO    | ttl_converter | Processed dataset DV (498 cumulative rows)
+2026-08-06 14:58:12,568 | INFO    | ttl_converter | Dataset DV.csv completed in 0.05 sec
+2026-08-06 14:58:12,568 | INFO    | ttl_converter | Starting Dataset EC.csv
+2026-08-06 14:58:12,571 | INFO    | ttl_converter | Loaded EC.csv with 26 row(s)
+2026-08-06 14:58:12,625 | INFO    | ttl_converter | Loaded 44 metadata variable(s) for EC
+2026-08-06 14:58:12,690 | INFO    | ttl_converter | Added domain EC to graph (26 row(s))
+2026-08-06 14:58:12,690 | INFO    | ttl_converter | Processed dataset EC (524 cumulative rows)
+2026-08-06 14:58:12,690 | INFO    | ttl_converter | Dataset EC.csv completed in 0.12 sec
+2026-08-06 14:58:12,691 | INFO    | ttl_converter | Starting Dataset EG.csv
+2026-08-06 14:58:12,693 | INFO    | ttl_converter | Loaded EG.csv with 42 row(s)
+2026-08-06 14:58:12,752 | INFO    | ttl_converter | Loaded 44 metadata variable(s) for EG
+2026-08-06 14:58:12,865 | INFO    | ttl_converter | Added domain EG to graph (42 row(s))
+2026-08-06 14:58:12,865 | INFO    | ttl_converter | Processed dataset EG (566 cumulative rows)
+2026-08-06 14:58:12,866 | INFO    | ttl_converter | Dataset EG.csv completed in 0.17 sec
+2026-08-06 14:58:12,866 | INFO    | ttl_converter | Starting Dataset EX.csv
+2026-08-06 14:58:12,868 | INFO    | ttl_converter | Loaded EX.csv with 26 row(s)
+2026-08-06 14:58:12,917 | INFO    | ttl_converter | Loaded 37 metadata variable(s) for EX
+2026-08-06 14:58:12,982 | INFO    | ttl_converter | Added domain EX to graph (26 row(s))
+2026-08-06 14:58:12,983 | INFO    | ttl_converter | Processed dataset EX (592 cumulative rows)
+2026-08-06 14:58:12,983 | INFO    | ttl_converter | Dataset EX.csv completed in 0.12 sec
+2026-08-06 14:58:12,984 | INFO    | ttl_converter | Starting Dataset FA.csv
+2026-08-06 14:58:12,987 | INFO    | ttl_converter | Loaded FA.csv with 48 row(s)
+2026-08-06 14:58:13,045 | INFO    | ttl_converter | Loaded 30 metadata variable(s) for FA
+2026-08-06 14:58:13,136 | INFO    | ttl_converter | Added domain FA to graph (48 row(s))
+2026-08-06 14:58:13,136 | INFO    | ttl_converter | Processed dataset FA (640 cumulative rows)
+2026-08-06 14:58:13,137 | INFO    | ttl_converter | Dataset FA.csv completed in 0.15 sec
+2026-08-06 14:58:13,137 | INFO    | ttl_converter | Starting Dataset FT.csv
+2026-08-06 14:58:13,140 | INFO    | ttl_converter | Loaded FT.csv with 48 row(s)
+2026-08-06 14:58:13,190 | INFO    | ttl_converter | Loaded 38 metadata variable(s) for FT
+2026-08-06 14:58:13,293 | INFO    | ttl_converter | Added domain FT to graph (48 row(s))
+2026-08-06 14:58:13,294 | INFO    | ttl_converter | Processed dataset FT (688 cumulative rows)
+2026-08-06 14:58:13,294 | INFO    | ttl_converter | Dataset FT.csv completed in 0.16 sec
+2026-08-06 14:58:13,294 | INFO    | ttl_converter | Starting Dataset GF.csv
+2026-08-06 14:58:13,297 | INFO    | ttl_converter | Loaded GF.csv with 42 row(s)
+2026-08-06 14:58:13,495 | INFO    | ttl_converter | Loaded 57 metadata variable(s) for GF
+2026-08-06 14:58:13,743 | INFO    | ttl_converter | Added domain GF to graph (42 row(s))
+2026-08-06 14:58:13,743 | INFO    | ttl_converter | Processed dataset GF (730 cumulative rows)
+2026-08-06 14:58:13,744 | INFO    | ttl_converter | Dataset GF.csv completed in 0.45 sec
+2026-08-06 14:58:13,744 | INFO    | ttl_converter | Starting Dataset HO.csv
+2026-08-06 14:58:13,747 | INFO    | ttl_converter | Loaded HO.csv with 26 row(s)
+2026-08-06 14:58:13,802 | INFO    | ttl_converter | Loaded 28 metadata variable(s) for HO
+2026-08-06 14:58:13,857 | INFO    | ttl_converter | Added domain HO to graph (26 row(s))
+2026-08-06 14:58:13,857 | INFO    | ttl_converter | Processed dataset HO (756 cumulative rows)
+2026-08-06 14:58:13,858 | INFO    | ttl_converter | Dataset HO.csv completed in 0.11 sec
+2026-08-06 14:58:13,858 | INFO    | ttl_converter | Starting Dataset IE.csv
+2026-08-06 14:58:13,860 | INFO    | ttl_converter | Loaded IE.csv with 50 row(s)
+2026-08-06 14:58:13,891 | INFO    | ttl_converter | Loaded 18 metadata variable(s) for IE
+2026-08-06 14:58:13,953 | INFO    | ttl_converter | Added domain IE to graph (50 row(s))
+2026-08-06 14:58:13,954 | INFO    | ttl_converter | Processed dataset IE (806 cumulative rows)
+2026-08-06 14:58:13,954 | INFO    | ttl_converter | Dataset IE.csv completed in 0.10 sec
+2026-08-06 14:58:13,954 | INFO    | ttl_converter | Starting Dataset IS.csv
+2026-08-06 14:58:13,957 | INFO    | ttl_converter | Loaded IS.csv with 42 row(s)
+2026-08-06 14:58:14,027 | INFO    | ttl_converter | Loaded 54 metadata variable(s) for IS
+2026-08-06 14:58:14,160 | INFO    | ttl_converter | Added domain IS to graph (42 row(s))
+2026-08-06 14:58:14,161 | INFO    | ttl_converter | Processed dataset IS (848 cumulative rows)
+2026-08-06 14:58:14,161 | INFO    | ttl_converter | Dataset IS.csv completed in 0.21 sec
+2026-08-06 14:58:14,161 | INFO    | ttl_converter | Starting Dataset LB.csv
+2026-08-06 14:58:14,164 | INFO    | ttl_converter | Loaded LB.csv with 42 row(s)
+2026-08-06 14:58:14,241 | INFO    | ttl_converter | Loaded 62 metadata variable(s) for LB
+2026-08-06 14:58:14,397 | INFO    | ttl_converter | Added domain LB to graph (42 row(s))
+2026-08-06 14:58:14,397 | INFO    | ttl_converter | Processed dataset LB (890 cumulative rows)
+2026-08-06 14:58:14,398 | INFO    | ttl_converter | Dataset LB.csv completed in 0.24 sec
+2026-08-06 14:58:14,398 | INFO    | ttl_converter | Starting Dataset MB.csv
+2026-08-06 14:58:14,400 | INFO    | ttl_converter | Loaded MB.csv with 42 row(s)
+2026-08-06 14:58:14,456 | INFO    | ttl_converter | Loaded 43 metadata variable(s) for MB
+2026-08-06 14:58:14,604 | INFO    | ttl_converter | Added domain MB to graph (42 row(s))
+2026-08-06 14:58:14,604 | INFO    | ttl_converter | Processed dataset MB (932 cumulative rows)
+2026-08-06 14:58:14,605 | INFO    | ttl_converter | Dataset MB.csv completed in 0.21 sec
+2026-08-06 14:58:14,605 | INFO    | ttl_converter | Starting Dataset MH.csv
+2026-08-06 14:58:14,607 | INFO    | ttl_converter | Loaded MH.csv with 26 row(s)
+2026-08-06 14:58:14,645 | INFO    | ttl_converter | Loaded 29 metadata variable(s) for MH
+2026-08-06 14:58:14,691 | INFO    | ttl_converter | Added domain MH to graph (26 row(s))
+2026-08-06 14:58:14,691 | INFO    | ttl_converter | Processed dataset MH (958 cumulative rows)
+2026-08-06 14:58:14,691 | INFO    | ttl_converter | Dataset MH.csv completed in 0.09 sec
+2026-08-06 14:58:14,692 | INFO    | ttl_converter | Starting Dataset MI.csv
+2026-08-06 14:58:14,694 | INFO    | ttl_converter | Loaded MI.csv with 48 row(s)
+2026-08-06 14:58:14,749 | INFO    | ttl_converter | Loaded 37 metadata variable(s) for MI
+2026-08-06 14:58:14,852 | INFO    | ttl_converter | Added domain MI to graph (48 row(s))
+2026-08-06 14:58:14,852 | INFO    | ttl_converter | Processed dataset MI (1006 cumulative rows)
+2026-08-06 14:58:14,853 | INFO    | ttl_converter | Dataset MI.csv completed in 0.16 sec
+2026-08-06 14:58:14,853 | INFO    | ttl_converter | Starting Dataset MK.csv
+2026-08-06 14:58:14,856 | INFO    | ttl_converter | Loaded MK.csv with 42 row(s)
+2026-08-06 14:58:14,913 | INFO    | ttl_converter | Loaded 42 metadata variable(s) for MK
+2026-08-06 14:58:15,018 | INFO    | ttl_converter | Added domain MK to graph (42 row(s))
+2026-08-06 14:58:15,019 | INFO    | ttl_converter | Processed dataset MK (1048 cumulative rows)
+2026-08-06 14:58:15,019 | INFO    | ttl_converter | Dataset MK.csv completed in 0.17 sec
+2026-08-06 14:58:15,019 | INFO    | ttl_converter | Starting Dataset ML.csv
+2026-08-06 14:58:15,021 | INFO    | ttl_converter | Loaded ML.csv with 26 row(s)
+2026-08-06 14:58:15,074 | INFO    | ttl_converter | Loaded 37 metadata variable(s) for ML
+2026-08-06 14:58:15,134 | INFO    | ttl_converter | Added domain ML to graph (26 row(s))
+2026-08-06 14:58:15,134 | INFO    | ttl_converter | Processed dataset ML (1074 cumulative rows)
+2026-08-06 14:58:15,134 | INFO    | ttl_converter | Dataset ML.csv completed in 0.11 sec
+2026-08-06 14:58:15,135 | INFO    | ttl_converter | Starting Dataset MS.csv
+2026-08-06 14:58:15,138 | INFO    | ttl_converter | Loaded MS.csv with 42 row(s)
+2026-08-06 14:58:15,233 | INFO    | ttl_converter | Loaded 61 metadata variable(s) for MS
+2026-08-06 14:58:15,446 | INFO    | ttl_converter | Added domain MS to graph (42 row(s))
+2026-08-06 14:58:15,447 | INFO    | ttl_converter | Processed dataset MS (1116 cumulative rows)
+2026-08-06 14:58:15,447 | INFO    | ttl_converter | Dataset MS.csv completed in 0.31 sec
+2026-08-06 14:58:15,448 | INFO    | ttl_converter | Starting Dataset NV.csv
+2026-08-06 14:58:15,450 | INFO    | ttl_converter | Loaded NV.csv with 42 row(s)
+2026-08-06 14:58:15,511 | INFO    | ttl_converter | Loaded 42 metadata variable(s) for NV
+2026-08-06 14:58:15,635 | INFO    | ttl_converter | Added domain NV to graph (42 row(s))
+2026-08-06 14:58:15,635 | INFO    | ttl_converter | Processed dataset NV (1158 cumulative rows)
+2026-08-06 14:58:15,636 | INFO    | ttl_converter | Dataset NV.csv completed in 0.19 sec
+2026-08-06 14:58:15,636 | INFO    | ttl_converter | Starting Dataset OE.csv
+2026-08-06 14:58:15,640 | INFO    | ttl_converter | Loaded OE.csv with 42 row(s)
+2026-08-06 14:58:15,719 | INFO    | ttl_converter | Loaded 52 metadata variable(s) for OE
+2026-08-06 14:58:15,894 | INFO    | ttl_converter | Added domain OE to graph (42 row(s))
+2026-08-06 14:58:15,895 | INFO    | ttl_converter | Processed dataset OE (1200 cumulative rows)
+2026-08-06 14:58:15,895 | INFO    | ttl_converter | Dataset OE.csv completed in 0.26 sec
+2026-08-06 14:58:15,896 | INFO    | ttl_converter | Starting Dataset PC.csv
+2026-08-06 14:58:15,899 | INFO    | ttl_converter | Loaded PC.csv with 42 row(s)
+2026-08-06 14:58:15,998 | INFO    | ttl_converter | Loaded 41 metadata variable(s) for PC
+2026-08-06 14:58:16,150 | INFO    | ttl_converter | Added domain PC to graph (42 row(s))
+2026-08-06 14:58:16,150 | INFO    | ttl_converter | Processed dataset PC (1242 cumulative rows)
+2026-08-06 14:58:16,151 | INFO    | ttl_converter | Dataset PC.csv completed in 0.25 sec
+2026-08-06 14:58:16,151 | INFO    | ttl_converter | Starting Dataset PE.csv
+2026-08-06 14:58:16,153 | INFO    | ttl_converter | Loaded PE.csv with 42 row(s)
+2026-08-06 14:58:16,205 | INFO    | ttl_converter | Loaded 30 metadata variable(s) for PE
+2026-08-06 14:58:16,322 | INFO    | ttl_converter | Added domain PE to graph (42 row(s))
+2026-08-06 14:58:16,323 | INFO    | ttl_converter | Processed dataset PE (1284 cumulative rows)
+2026-08-06 14:58:16,323 | INFO    | ttl_converter | Dataset PE.csv completed in 0.17 sec
+2026-08-06 14:58:16,324 | INFO    | ttl_converter | Starting Dataset PP.csv
+2026-08-06 14:58:16,326 | INFO    | ttl_converter | Loaded PP.csv with 42 row(s)
+2026-08-06 14:58:16,396 | INFO    | ttl_converter | Loaded 26 metadata variable(s) for PP
+2026-08-06 14:58:16,600 | INFO    | ttl_converter | Added domain PP to graph (42 row(s))
+2026-08-06 14:58:16,604 | INFO    | ttl_converter | Processed dataset PP (1326 cumulative rows)
+2026-08-06 14:58:16,604 | INFO    | ttl_converter | Dataset PP.csv completed in 0.28 sec
+2026-08-06 14:58:16,605 | INFO    | ttl_converter | Starting Dataset PR.csv
+2026-08-06 14:58:16,609 | INFO    | ttl_converter | Loaded PR.csv with 26 row(s)
+2026-08-06 14:58:16,683 | INFO    | ttl_converter | Loaded 45 metadata variable(s) for PR
+2026-08-06 14:58:16,802 | INFO    | ttl_converter | Added domain PR to graph (26 row(s))
+2026-08-06 14:58:16,802 | INFO    | ttl_converter | Processed dataset PR (1352 cumulative rows)
+2026-08-06 14:58:16,803 | INFO    | ttl_converter | Dataset PR.csv completed in 0.20 sec
+2026-08-06 14:58:16,803 | INFO    | ttl_converter | Starting Dataset QS.csv
+2026-08-06 14:58:16,805 | INFO    | ttl_converter | Loaded QS.csv with 48 row(s)
+2026-08-06 14:58:16,853 | INFO    | ttl_converter | Loaded 35 metadata variable(s) for QS
+2026-08-06 14:58:16,956 | INFO    | ttl_converter | Added domain QS to graph (48 row(s))
+2026-08-06 14:58:16,957 | INFO    | ttl_converter | Processed dataset QS (1400 cumulative rows)
+2026-08-06 14:58:16,957 | INFO    | ttl_converter | Dataset QS.csv completed in 0.15 sec
+2026-08-06 14:58:16,958 | INFO    | ttl_converter | Starting Dataset RE.csv
+2026-08-06 14:58:16,960 | INFO    | ttl_converter | Loaded RE.csv with 42 row(s)
+2026-08-06 14:58:17,029 | INFO    | ttl_converter | Loaded 47 metadata variable(s) for RE
+2026-08-06 14:58:17,148 | INFO    | ttl_converter | Added domain RE to graph (42 row(s))
+2026-08-06 14:58:17,148 | INFO    | ttl_converter | Processed dataset RE (1442 cumulative rows)
+2026-08-06 14:58:17,149 | INFO    | ttl_converter | Dataset RE.csv completed in 0.19 sec
+2026-08-06 14:58:17,149 | INFO    | ttl_converter | Starting Dataset RELREC.csv
+2026-08-06 14:58:17,150 | INFO    | ttl_converter | Loaded RELREC.csv with 15 row(s)
+2026-08-06 14:58:17,161 | INFO    | ttl_converter | Loaded 7 metadata variable(s) for RELREC
+2026-08-06 14:58:17,169 | INFO    | ttl_converter | Added domain RELREC to graph (15 row(s))
+2026-08-06 14:58:17,169 | INFO    | ttl_converter | Processed dataset RELREC (1457 cumulative rows)
+2026-08-06 14:58:17,169 | INFO    | ttl_converter | Dataset RELREC.csv completed in 0.02 sec
+2026-08-06 14:58:17,170 | INFO    | ttl_converter | Starting Dataset RELSPEC.csv
+2026-08-06 14:58:17,171 | INFO    | ttl_converter | Loaded RELSPEC.csv with 15 row(s)
+2026-08-06 14:58:17,182 | INFO    | ttl_converter | Loaded 6 metadata variable(s) for RELSPEC
+2026-08-06 14:58:17,188 | INFO    | ttl_converter | Added domain RELSPEC to graph (15 row(s))
+2026-08-06 14:58:17,188 | INFO    | ttl_converter | Processed dataset RELSPEC (1472 cumulative rows)
+2026-08-06 14:58:17,189 | INFO    | ttl_converter | Dataset RELSPEC.csv completed in 0.02 sec
+2026-08-06 14:58:17,190 | INFO    | ttl_converter | Starting Dataset RELSUB.csv
+2026-08-06 14:58:17,192 | INFO    | ttl_converter | Loaded RELSUB.csv with 8 row(s)
+2026-08-06 14:58:17,202 | INFO    | ttl_converter | Loaded 5 metadata variable(s) for RELSUB
+2026-08-06 14:58:17,208 | INFO    | ttl_converter | Added domain RELSUB to graph (8 row(s))
+2026-08-06 14:58:17,208 | INFO    | ttl_converter | Processed dataset RELSUB (1480 cumulative rows)
+2026-08-06 14:58:17,209 | INFO    | ttl_converter | Dataset RELSUB.csv completed in 0.02 sec
+2026-08-06 14:58:17,209 | INFO    | ttl_converter | Starting Dataset RP.csv
+2026-08-06 14:58:17,212 | INFO    | ttl_converter | Loaded RP.csv with 42 row(s)
+2026-08-06 14:58:17,260 | INFO    | ttl_converter | Loaded 36 metadata variable(s) for RP
+2026-08-06 14:58:17,415 | INFO    | ttl_converter | Added domain RP to graph (42 row(s))
+2026-08-06 14:58:17,415 | INFO    | ttl_converter | Processed dataset RP (1522 cumulative rows)
+2026-08-06 14:58:17,416 | INFO    | ttl_converter | Dataset RP.csv completed in 0.21 sec
+2026-08-06 14:58:17,416 | INFO    | ttl_converter | Starting Dataset RS.csv
+2026-08-06 14:58:17,418 | INFO    | ttl_converter | Loaded RS.csv with 42 row(s)
+2026-08-06 14:58:17,481 | INFO    | ttl_converter | Loaded 46 metadata variable(s) for RS
+2026-08-06 14:58:17,615 | INFO    | ttl_converter | Added domain RS to graph (42 row(s))
+2026-08-06 14:58:17,615 | INFO    | ttl_converter | Processed dataset RS (1564 cumulative rows)
+2026-08-06 14:58:17,616 | INFO    | ttl_converter | Dataset RS.csv completed in 0.20 sec
+2026-08-06 14:58:17,616 | INFO    | ttl_converter | Starting Dataset SC.csv
+2026-08-06 14:58:17,618 | INFO    | ttl_converter | Loaded SC.csv with 42 row(s)
+2026-08-06 14:58:17,676 | INFO    | ttl_converter | Loaded 24 metadata variable(s) for SC
+2026-08-06 14:58:17,753 | INFO    | ttl_converter | Added domain SC to graph (42 row(s))
+2026-08-06 14:58:17,754 | INFO    | ttl_converter | Processed dataset SC (1606 cumulative rows)
+2026-08-06 14:58:17,754 | INFO    | ttl_converter | Dataset SC.csv completed in 0.14 sec
+2026-08-06 14:58:17,755 | INFO    | ttl_converter | Starting Dataset SE.csv
+2026-08-06 14:58:17,756 | INFO    | ttl_converter | Loaded SE.csv with 42 row(s)
+2026-08-06 14:58:17,778 | INFO    | ttl_converter | Loaded 13 metadata variable(s) for SE
+2026-08-06 14:58:17,812 | INFO    | ttl_converter | Added domain SE to graph (42 row(s))
+2026-08-06 14:58:17,812 | INFO    | ttl_converter | Processed dataset SE (1648 cumulative rows)
+2026-08-06 14:58:17,813 | INFO    | ttl_converter | Dataset SE.csv completed in 0.06 sec
+2026-08-06 14:58:17,813 | INFO    | ttl_converter | Starting Dataset SM.csv
+2026-08-06 14:58:17,815 | INFO    | ttl_converter | Loaded SM.csv with 42 row(s)
+2026-08-06 14:58:17,828 | INFO    | ttl_converter | Loaded 10 metadata variable(s) for SM
+2026-08-06 14:58:17,858 | INFO    | ttl_converter | Added domain SM to graph (42 row(s))
+2026-08-06 14:58:17,858 | INFO    | ttl_converter | Processed dataset SM (1690 cumulative rows)
+2026-08-06 14:58:17,858 | INFO    | ttl_converter | Dataset SM.csv completed in 0.05 sec
+2026-08-06 14:58:17,859 | INFO    | ttl_converter | Starting Dataset SR.csv
+2026-08-06 14:58:17,861 | INFO    | ttl_converter | Loaded SR.csv with 48 row(s)
+2026-08-06 14:58:17,914 | INFO    | ttl_converter | Loaded 39 metadata variable(s) for SR
+2026-08-06 14:58:18,022 | INFO    | ttl_converter | Added domain SR to graph (48 row(s))
+2026-08-06 14:58:18,023 | INFO    | ttl_converter | Processed dataset SR (1738 cumulative rows)
+2026-08-06 14:58:18,023 | INFO    | ttl_converter | Dataset SR.csv completed in 0.16 sec
+2026-08-06 14:58:18,023 | INFO    | ttl_converter | Starting Dataset SS.csv
+2026-08-06 14:58:18,025 | INFO    | ttl_converter | Loaded SS.csv with 42 row(s)
+2026-08-06 14:58:18,055 | INFO    | ttl_converter | Loaded 22 metadata variable(s) for SS
+2026-08-06 14:58:18,121 | INFO    | ttl_converter | Added domain SS to graph (42 row(s))
+2026-08-06 14:58:18,121 | INFO    | ttl_converter | Processed dataset SS (1780 cumulative rows)
+2026-08-06 14:58:18,122 | INFO    | ttl_converter | Dataset SS.csv completed in 0.10 sec
+2026-08-06 14:58:18,123 | INFO    | ttl_converter | Starting Dataset SU.csv
+2026-08-06 14:58:18,125 | INFO    | ttl_converter | Loaded SU.csv with 26 row(s)
+2026-08-06 14:58:18,174 | INFO    | ttl_converter | Loaded 37 metadata variable(s) for SU
+2026-08-06 14:58:18,229 | INFO    | ttl_converter | Added domain SU to graph (26 row(s))
+2026-08-06 14:58:18,230 | INFO    | ttl_converter | Processed dataset SU (1806 cumulative rows)
+2026-08-06 14:58:18,230 | INFO    | ttl_converter | Dataset SU.csv completed in 0.11 sec
+2026-08-06 14:58:18,231 | INFO    | ttl_converter | Starting Dataset SV.csv
+2026-08-06 14:58:18,232 | INFO    | ttl_converter | Loaded SV.csv with 26 row(s)
+2026-08-06 14:58:18,255 | INFO    | ttl_converter | Loaded 18 metadata variable(s) for SV
+2026-08-06 14:58:18,298 | INFO    | ttl_converter | Added domain SV to graph (26 row(s))
+2026-08-06 14:58:18,298 | INFO    | ttl_converter | Processed dataset SV (1832 cumulative rows)
+2026-08-06 14:58:18,299 | INFO    | ttl_converter | Dataset SV.csv completed in 0.07 sec
+2026-08-06 14:58:18,299 | INFO    | ttl_converter | Starting Dataset TA.csv
+2026-08-06 14:58:18,300 | INFO    | ttl_converter | Loaded TA.csv with 48 row(s)
+2026-08-06 14:58:18,315 | INFO    | ttl_converter | Loaded 10 metadata variable(s) for TA
+2026-08-06 14:58:18,347 | INFO    | ttl_converter | Added domain TA to graph (48 row(s))
+2026-08-06 14:58:18,348 | INFO    | ttl_converter | Processed dataset TA (1880 cumulative rows)
+2026-08-06 14:58:18,348 | INFO    | ttl_converter | Dataset TA.csv completed in 0.05 sec
+2026-08-06 14:58:18,349 | INFO    | ttl_converter | Starting Dataset TD.csv
+2026-08-06 14:58:18,350 | INFO    | ttl_converter | Loaded TD.csv with 50 row(s)
+2026-08-06 14:58:18,365 | INFO    | ttl_converter | Loaded 9 metadata variable(s) for TD
+2026-08-06 14:58:18,399 | INFO    | ttl_converter | Added domain TD to graph (50 row(s))
+2026-08-06 14:58:18,399 | INFO    | ttl_converter | Processed dataset TD (1930 cumulative rows)
+2026-08-06 14:58:18,400 | INFO    | ttl_converter | Dataset TD.csv completed in 0.05 sec
+2026-08-06 14:58:18,400 | INFO    | ttl_converter | Starting Dataset TE.csv
+2026-08-06 14:58:18,401 | INFO    | ttl_converter | Loaded TE.csv with 26 row(s)
+2026-08-06 14:58:18,414 | INFO    | ttl_converter | Loaded 7 metadata variable(s) for TE
+2026-08-06 14:58:18,429 | INFO    | ttl_converter | Added domain TE to graph (26 row(s))
+2026-08-06 14:58:18,429 | INFO    | ttl_converter | Processed dataset TE (1956 cumulative rows)
+2026-08-06 14:58:18,429 | INFO    | ttl_converter | Dataset TE.csv completed in 0.03 sec
+2026-08-06 14:58:18,430 | INFO    | ttl_converter | Starting Dataset TI.csv
+2026-08-06 14:58:18,431 | INFO    | ttl_converter | Loaded TI.csv with 26 row(s)
+2026-08-06 14:58:18,447 | INFO    | ttl_converter | Loaded 8 metadata variable(s) for TI
+2026-08-06 14:58:18,461 | INFO    | ttl_converter | Added domain TI to graph (26 row(s))
+2026-08-06 14:58:18,462 | INFO    | ttl_converter | Processed dataset TI (1982 cumulative rows)
+2026-08-06 14:58:18,462 | INFO    | ttl_converter | Dataset TI.csv completed in 0.03 sec
+2026-08-06 14:58:18,462 | INFO    | ttl_converter | Starting Dataset TM.csv
+2026-08-06 14:58:18,464 | INFO    | ttl_converter | Loaded TM.csv with 26 row(s)
+2026-08-06 14:58:18,472 | INFO    | ttl_converter | Loaded 5 metadata variable(s) for TM
+2026-08-06 14:58:18,486 | INFO    | ttl_converter | Added domain TM to graph (26 row(s))
+2026-08-06 14:58:18,486 | INFO    | ttl_converter | Processed dataset TM (2008 cumulative rows)
+2026-08-06 14:58:18,487 | INFO    | ttl_converter | Dataset TM.csv completed in 0.02 sec
+2026-08-06 14:58:18,487 | INFO    | ttl_converter | Starting Dataset TR.csv
+2026-08-06 14:58:18,489 | INFO    | ttl_converter | Loaded TR.csv with 42 row(s)
+2026-08-06 14:58:18,635 | INFO    | ttl_converter | Loaded 32 metadata variable(s) for TR
+2026-08-06 14:58:18,744 | INFO    | ttl_converter | Added domain TR to graph (42 row(s))
+2026-08-06 14:58:18,745 | INFO    | ttl_converter | Processed dataset TR (2050 cumulative rows)
+2026-08-06 14:58:18,745 | INFO    | ttl_converter | Dataset TR.csv completed in 0.26 sec
+2026-08-06 14:58:18,746 | INFO    | ttl_converter | Starting Dataset TS.csv
+2026-08-06 14:58:18,747 | INFO    | ttl_converter | Loaded TS.csv with 26 row(s)
+2026-08-06 14:58:18,763 | INFO    | ttl_converter | Loaded 11 metadata variable(s) for TS
+2026-08-06 14:58:18,785 | INFO    | ttl_converter | Added domain TS to graph (26 row(s))
+2026-08-06 14:58:18,786 | INFO    | ttl_converter | Processed dataset TS (2076 cumulative rows)
+2026-08-06 14:58:18,786 | INFO    | ttl_converter | Dataset TS.csv completed in 0.04 sec
+2026-08-06 14:58:18,787 | INFO    | ttl_converter | Starting Dataset TU.csv
+2026-08-06 14:58:18,788 | INFO    | ttl_converter | Loaded TU.csv with 42 row(s)
+2026-08-06 14:58:18,837 | INFO    | ttl_converter | Loaded 31 metadata variable(s) for TU
+2026-08-06 14:58:18,923 | INFO    | ttl_converter | Added domain TU to graph (42 row(s))
+2026-08-06 14:58:18,923 | INFO    | ttl_converter | Processed dataset TU (2118 cumulative rows)
+2026-08-06 14:58:18,924 | INFO    | ttl_converter | Dataset TU.csv completed in 0.14 sec
+2026-08-06 14:58:18,924 | INFO    | ttl_converter | Starting Dataset TV.csv
+2026-08-06 14:58:18,926 | INFO    | ttl_converter | Loaded TV.csv with 26 row(s)
+2026-08-06 14:58:18,938 | INFO    | ttl_converter | Loaded 9 metadata variable(s) for TV
+2026-08-06 14:58:18,956 | INFO    | ttl_converter | Added domain TV to graph (26 row(s))
+2026-08-06 14:58:18,957 | INFO    | ttl_converter | Processed dataset TV (2144 cumulative rows)
+2026-08-06 14:58:18,957 | INFO    | ttl_converter | Dataset TV.csv completed in 0.03 sec
+2026-08-06 14:58:18,958 | INFO    | ttl_converter | Starting Dataset UR.csv
+2026-08-06 14:58:18,962 | INFO    | ttl_converter | Loaded UR.csv with 42 row(s)
+2026-08-06 14:58:19,025 | INFO    | ttl_converter | Loaded 43 metadata variable(s) for UR
+2026-08-06 14:58:19,143 | INFO    | ttl_converter | Added domain UR to graph (42 row(s))
+2026-08-06 14:58:19,143 | INFO    | ttl_converter | Processed dataset UR (2186 cumulative rows)
+2026-08-06 14:58:19,144 | INFO    | ttl_converter | Dataset UR.csv completed in 0.19 sec
+2026-08-06 14:58:19,144 | INFO    | ttl_converter | Starting Dataset VS.csv
+2026-08-06 14:58:19,146 | INFO    | ttl_converter | Loaded VS.csv with 42 row(s)
+2026-08-06 14:58:19,196 | INFO    | ttl_converter | Loaded 38 metadata variable(s) for VS
+2026-08-06 14:58:19,290 | INFO    | ttl_converter | Added domain VS to graph (42 row(s))
+2026-08-06 14:58:19,290 | INFO    | ttl_converter | Processed dataset VS (2228 cumulative rows)
+2026-08-06 14:58:19,291 | INFO    | ttl_converter | Dataset VS.csv completed in 0.15 sec
+2026-08-06 14:58:28,384 | INFO    | ttl_converter | Serialized 75237 triples to output\SD0002\ttl\SD0002_invalid.ttl
+2026-08-06 14:58:28,384 | INFO    | ttl_converter | TTL conversion completed in 17.51 sec
+2026-08-06 14:58:28,385 | INFO    | ttl_converter | Conversion complete: datasets=61 rows=2228 triples=75237 output=output\SD0002\ttl\SD0002_invalid.ttl elapsed=17.51 sec
+2026-08-06 14:58:28,386 | INFO    | ttl_converter | Total execution completed in 17.93 sec
+2026-08-06 14:58:28,387 | INFO    | ttl_converter | TTL conversion execution ended: datasets=61 rows=2228 triples=75237 output=output\SD0002\ttl\SD0002_invalid.ttl

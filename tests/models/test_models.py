@@ -183,7 +183,7 @@ class TestValidationResult:
             status="FAIL",
             messages=["NULL value in STUDYID", "NULL value in DOMAIN"],
             execution_time_s=1.23,
-            report_path="output/SD0002/reports/SD0002_INVALID_shacl_report.ttl",
+            report_path="data/output/SD0002/reports/SD0002_INVALID_shacl_report.ttl",
         )
         defaults.update(kwargs)
         return ValidationResult(**defaults)
@@ -239,8 +239,8 @@ class TestDomainDataset:
         defaults = dict(
             rule_id="SD0002",
             dataset_type="VALID",
-            csv_dir=Path("output/SD0002/SD0002_VALID"),
-            ttl_file=Path("output/SD0002/ttl/SD0002_VALID.ttl"),
+            csv_dir=Path("data/output/SD0002/SD0002_VALID"),
+            ttl_file=Path("data/output/SD0002/ttl/SD0002_VALID.ttl"),
         )
         defaults.update(kwargs)
         return DomainDataset(**defaults)
@@ -260,8 +260,8 @@ class TestDomainDataset:
     def test_label_invalid(self):
         assert self._make(
             dataset_type="INVALID",
-            csv_dir=Path("output/SD0002/SD0002_INVALID"),
-            ttl_file=Path("output/SD0002/ttl/SD0002_INVALID.ttl"),
+            csv_dir=Path("data/output/SD0002/SD0002_INVALID"),
+            ttl_file=Path("data/output/SD0002/ttl/SD0002_INVALID.ttl"),
         ).label == "SD0002 INVALID"
 
     def test_equality(self):
@@ -269,11 +269,11 @@ class TestDomainDataset:
 
     def test_inequality_different_type(self):
         a = self._make(dataset_type="VALID",
-                       csv_dir=Path("output/SD0002/SD0002_VALID"),
-                       ttl_file=Path("output/SD0002/ttl/SD0002_VALID.ttl"))
+                       csv_dir=Path("data/output/SD0002/SD0002_VALID"),
+                       ttl_file=Path("data/output/SD0002/ttl/SD0002_VALID.ttl"))
         b = self._make(dataset_type="INVALID",
-                       csv_dir=Path("output/SD0002/SD0002_INVALID"),
-                       ttl_file=Path("output/SD0002/ttl/SD0002_INVALID.ttl"))
+                       csv_dir=Path("data/output/SD0002/SD0002_INVALID"),
+                       ttl_file=Path("data/output/SD0002/ttl/SD0002_INVALID.ttl"))
         assert a != b
 
 

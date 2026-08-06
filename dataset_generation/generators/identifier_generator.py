@@ -33,7 +33,7 @@ _log = logging.getLogger(__name__)
 
 # Variables this generator handles
 IDENTIFIER_VARIABLES: frozenset[str] = frozenset(
-    {"STUDYID", "DOMAIN", "USUBJID", "SUBJID", "SITEID", "INVID"}
+    {"STUDYID", "DOMAIN", "USUBJID", "SUBJID", "SITEID", "INVID", "RSUBJID"}
 )
 
 
@@ -82,6 +82,14 @@ class IdentifierGenerator(BaseGenerator):
         if name == "DOMAIN":
             return domain.upper()
 
+        if name == "RSUBJID":
+            related_num = self._related_identifier_subject_number(
+                cfg, domain, subject_num
+            )
+            return f"{study_id}-{related_num:0{width}d}"
+
+        subject_num = self._identifier_subject_number(cfg, domain, subject_num)
+
         if name == "USUBJID":
             return f"{study_id}-{subject_num:0{width}d}"
 
@@ -98,6 +106,54 @@ class IdentifierGenerator(BaseGenerator):
         raise ConfigurationError(
             f"IdentifierGenerator does not handle variable '{name}'."
         )
+
+    @staticmethod
+    def _identifier_subject_number(cfg: dict, domain: str, record_num: int) -> int:
+        """Resolve an optional row-to-subject mapping for subject identifiers."""
+        schedules = cfg.get("generation", {}).get("identifier_subject_schedule", {})
+        if schedules is None:
+            schedules = {}
+        if not isinstance(schedules, dict):
+            raise ConfigurationError(
+                "generation.identifier_subject_schedule must be a mapping."
+            )
+        schedule = schedules.get(domain)
+        if schedule is None:
+            return record_num
+        if (
+            not isinstance(schedule, list)
+            or record_num > len(schedule)
+            or any(not isinstance(value, int) or value < 1 for value in schedule)
+        ):
+            raise ConfigurationError(
+                f"generation.identifier_subject_schedule.{domain} must contain "
+                "positive integer subject numbers for every generated row."
+            )
+        return schedule[record_num - 1]
+
+    @staticmethod
+    def _related_identifier_subject_number(
+        cfg: dict, domain: str, record_num: int
+    ) -> int:
+        """Resolve an opt-in row-to-related-subject identifier mapping."""
+        schedules = cfg.get("generation", {}).get(
+            "related_identifier_subject_schedule", {}
+        )
+        if not isinstance(schedules, dict):
+            raise ConfigurationError(
+                "generation.related_identifier_subject_schedule must be a mapping."
+            )
+        schedule = schedules.get(domain)
+        if (
+            not isinstance(schedule, list)
+            or record_num > len(schedule)
+            or any(not isinstance(value, int) or value < 1 for value in schedule)
+        ):
+            raise ConfigurationError(
+                f"generation.related_identifier_subject_schedule.{domain} must "
+                "contain positive integer subject numbers for every generated row."
+            )
+        return schedule[record_num - 1]
 
     @staticmethod
     def _study_id(cfg: dict) -> str:

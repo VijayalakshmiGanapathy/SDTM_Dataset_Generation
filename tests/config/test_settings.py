@@ -37,18 +37,29 @@ class TestProjectRoot:
 
 
 class TestTopLevelPaths:
-    @pytest.mark.parametrize("attr", ["OUTPUT_DIR", "METADATA_DIR", "RULES_DIR", "LOG_DIR"])
+    @pytest.mark.parametrize(
+        "attr",
+        [
+            "DATA_DIR", "INPUT_DIR", "OUTPUT_DIR", "METADATA_DIR",
+            "RULES_DIR", "LOG_DIR",
+        ],
+    )
     def test_path_is_path_instance(self, attr):
         import config.settings as s
         assert isinstance(getattr(s, attr), Path)
 
     def test_output_dir_under_project_root(self):
         from config.settings import OUTPUT_DIR, PROJECT_ROOT
-        assert str(OUTPUT_DIR).startswith(str(PROJECT_ROOT))
+        assert OUTPUT_DIR == PROJECT_ROOT / "data" / "output"
+
+    def test_input_dir_under_project_root(self):
+        from config.settings import INPUT_DIR, PROJECT_ROOT
+        assert INPUT_DIR == PROJECT_ROOT / "data" / "input"
 
     def test_metadata_dir_under_project_root(self):
         from config.settings import METADATA_DIR, PROJECT_ROOT
         assert str(METADATA_DIR).startswith(str(PROJECT_ROOT))
+        assert METADATA_DIR == PROJECT_ROOT / "config" / "metadata"
 
     def test_rules_dir_under_config(self):
         from config.settings import RULES_DIR
@@ -134,10 +145,15 @@ class TestRulePathHelpers:
         from config.settings import rule_config_path
         assert rule_config_path("SD0002").name == "sd0002.yaml"
 
+    def test_shacl_input_path(self):
+        from config.settings import INPUT_DIR, shacl_input_path
+        assert shacl_input_path(self.RULE_ID) == INPUT_DIR / "SD0002.ttl"
+
     def test_helpers_return_path_instances(self):
         from config import settings as s
         for fn in [s.rule_output_dir, s.csv_valid_dir, s.csv_invalid_dir,
-                   s.ttl_dir, s.reports_dir, s.rule_config_path]:
+                   s.ttl_dir, s.reports_dir, s.rule_config_path,
+                   s.shacl_input_path]:
             assert isinstance(fn(self.RULE_ID), Path)
 
 

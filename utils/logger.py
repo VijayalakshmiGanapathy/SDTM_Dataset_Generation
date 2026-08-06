@@ -24,9 +24,12 @@ Format:
 import logging
 import random
 import string
+import time
 from datetime import datetime
 from logging.handlers import RotatingFileHandler
 from pathlib import Path
+from types import TracebackType
+from typing import Callable
 
 # ---------------------------------------------------------------------------
 # Custom SUCCESS level
@@ -85,7 +88,9 @@ def _resolve_log_dir() -> Path:
         from config.settings import LOG_DIR
         log_dir = Path(LOG_DIR)
     except (ImportError, AttributeError):
-        log_dir = Path(__file__).resolve().parents[1] / "output" / "logs"
+        log_dir = (
+            Path(__file__).resolve().parents[1] / "data" / "output" / "logs"
+        )
 
     log_dir.mkdir(parents=True, exist_ok=True)
     return log_dir
@@ -151,6 +156,36 @@ def info(message: str) -> None:
         message: The message to log.
     """
     _logger.info(message)
+
+
+class Timer:
+    """Measure and log a stage while allowing any failure to propagate."""
+
+    def __init__(
+        self,
+        message: str,
+        log: Callable[[str], None] | None = None,
+    ) -> None:
+        self._message = message
+        self._log = log or info
+        self._started_at: float | None = None
+        self.elapsed: float | None = None
+
+    def __enter__(self) -> "Timer":
+        self._started_at = time.perf_counter()
+        return self
+
+    def __exit__(
+        self,
+        exc_type: type[BaseException] | None,
+        exc_value: BaseException | None,
+        traceback: TracebackType | None,
+    ) -> bool:
+        if self._started_at is None:
+            raise RuntimeError("Timer must be started before it can be stopped.")
+        self.elapsed = time.perf_counter() - self._started_at
+        self._log(f"{self._message} in {self.elapsed:.2f} sec")
+        return False
 
 
 def success(message: str) -> None:

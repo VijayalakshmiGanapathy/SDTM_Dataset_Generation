@@ -6,7 +6,7 @@ Purpose:
     subset of variables identified as targets by the active rule's filter.
 
     - variables:      The FULL ordered set of domain variables from
-                      metadata/variables/<DOMAIN>.yaml.  DatasetGenerator and
+                      config/metadata/variables/<DOMAIN>.yaml. DatasetGenerator and
                       RecordBuilder always iterate this tuple — every column
                       in the output CSV comes from here.
 
@@ -31,7 +31,7 @@ class DomainModel:
     Attributes:
         domain:         SDTM domain name in uppercase (e.g. 'DM').
         variables:      Full ordered tuple of every SDTMVariable defined in
-                        metadata/variables/<DOMAIN>.yaml.  This is the
+                        config/metadata/variables/<DOMAIN>.yaml. This is the
                         authoritative column list for dataset generation.
         rule_variables: Filtered subset of variables that are targets of the
                         active rule (e.g. all Req variables for SD0002).

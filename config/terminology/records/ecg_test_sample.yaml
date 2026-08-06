@@ -1,0 +1,40 @@
+version: sample-ecg-tests-v1
+source: representative configurable electrocardiogram-test terminology
+
+records:
+  - code: HR
+    name: HEART RATE
+    category: MEASUREMENT
+    subcategory: RATE
+    original_result: "72"
+    original_unit: beats/min
+    standardized_result: "72"
+    standardized_numeric_result: 72
+    standardized_unit: beats/min
+    vendor: CENTRAL ECG LABORATORY
+    method: STANDARD 12-LEAD ECG
+    lead: GLOBAL
+  - code: PRAG
+    name: PR INTERVAL, AGGREGATE
+    category: INTERVAL
+    subcategory: ATRIOVENTRICULAR CONDUCTION
+    original_result: "0.16"
+    original_unit: sec
+    standardized_result: "160"
+    standardized_numeric_result: 160
+    standardized_unit: msec
+    vendor: CENTRAL ECG LABORATORY
+    method: STANDARD 12-LEAD ECG
+    lead: GLOBAL
+  - code: INTP
+    name: ECG INTERPRETATION
+    category: FINDING
+    subcategory: OVERALL INTERPRETATION
+    original_result: ABNORMAL
+    original_unit: null
+    standardized_result: ABNORMAL
+    standardized_numeric_result: null
+    standardized_unit: null
+    vendor: CENTRAL ECG LABORATORY
+    method: STANDARD 12-LEAD ECG
+    lead: GLOBAL

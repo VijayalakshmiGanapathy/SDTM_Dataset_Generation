@@ -1,0 +1,55 @@
+version: sample-musculoskeletal-tests-v1
+source: representative configurable musculoskeletal-test terminology
+
+records:
+  - group_identifier: ROM-GRP-01
+    reference_identifier: MK-ASSESS-01
+    code: SHLDFLX
+    name: SHOULDER FLEXION RANGE OF MOTION
+    category: JOINT MOBILITY
+    subcategory: RANGE OF MOTION
+    position: SITTING
+    original_result: "150"
+    unit: deg
+    standardized_result: "150"
+    standardized_numeric_result: 150
+    status: null
+    reason_not_done: null
+    location: SHOULDER JOINT
+    laterality: RIGHT
+    directionality: ANTERIOR
+    method: GONIOMETRY
+  - group_identifier: STR-GRP-01
+    reference_identifier: MK-ASSESS-02
+    code: GRIPSTR
+    name: HAND GRIP STRENGTH
+    category: MUSCLE FUNCTION
+    subcategory: UPPER LIMB STRENGTH
+    position: SITTING
+    original_result: "32"
+    unit: kg
+    standardized_result: "32"
+    standardized_numeric_result: 32
+    status: null
+    reason_not_done: null
+    location: HAND
+    laterality: LEFT
+    directionality: null
+    method: DYNAMOMETRY
+  - group_identifier: ROM-GRP-02
+    reference_identifier: MK-ASSESS-03
+    code: KNEEEXT
+    name: KNEE EXTENSION RANGE OF MOTION
+    category: JOINT MOBILITY
+    subcategory: RANGE OF MOTION
+    position: SITTING
+    original_result: null
+    unit: null
+    standardized_result: null
+    standardized_numeric_result: null
+    status: NOT DONE
+    reason_not_done: SUBJECT UNABLE TO PERFORM ASSESSMENT
+    location: KNEE JOINT
+    laterality: LEFT
+    directionality: null
+    method: GONIOMETRY

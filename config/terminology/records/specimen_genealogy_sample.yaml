@@ -1,0 +1,14 @@
+version: sample-specimen-genealogies-v1
+source: configurable subject-level specimen genealogies using CDISC specimen terminology
+
+records:
+  - {reference_identifier: SPC-001, specimen: TISSUE, parent_identifier: null, level: 1}
+  - {reference_identifier: SPC-001-A, specimen: DNA, parent_identifier: SPC-001, level: 2}
+  - {reference_identifier: SPC-002, specimen: BLOOD, parent_identifier: null, level: 1}
+  - {reference_identifier: SPC-002-A, specimen: PLASMA, parent_identifier: SPC-002, level: 2}
+  - {reference_identifier: SPC-003, specimen: TISSUE, parent_identifier: null, level: 1}
+  - {reference_identifier: SPC-003-A, specimen: RNA, parent_identifier: SPC-003, level: 2}
+  - {reference_identifier: SPC-004, specimen: URINE, parent_identifier: null, level: 1}
+  - {reference_identifier: SPC-004-A, specimen: URINE ALIQUOT, parent_identifier: SPC-004, level: 2}
+  - {reference_identifier: SPC-005, specimen: SERUM, parent_identifier: null, level: 1}
+  - {reference_identifier: SPC-005-A, specimen: SERUM ALIQUOT, parent_identifier: SPC-005, level: 2}

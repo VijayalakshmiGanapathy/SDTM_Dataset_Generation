@@ -1,0 +1,16 @@
+version: sample-protocol-deviations-v1
+source: representative configurable protocol-deviation terminology
+
+records:
+  - reported_term: STUDY PROCEDURE PERFORMED OUTSIDE PERMITTED WINDOW
+    standardized_term: PROCEDURE OUTSIDE WINDOW
+    category: MINOR
+    subcategory: PROCEDURE TIMING
+  - reported_term: REQUIRED ASSESSMENT WAS NOT PERFORMED
+    standardized_term: MISSED ASSESSMENT
+    category: MAJOR
+    subcategory: ASSESSMENT
+  - reported_term: INFORMED CONSENT DOCUMENTATION WAS INCOMPLETE
+    standardized_term: INFORMED CONSENT PROCESS DEVIATION
+    category: MAJOR
+    subcategory: INFORMED CONSENT

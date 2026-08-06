@@ -1,0 +1,14 @@
+version: sample-subject-relationships-v1
+source: configurable subject relationships using CDISC C100130 terminology
+
+records:
+  - {pool_identifier: null, relationship: SIBLING}
+  - {pool_identifier: null, relationship: SIBLING}
+  - {pool_identifier: null, relationship: PARENT}
+  - {pool_identifier: null, relationship: CHILD}
+  - {pool_identifier: null, relationship: SPOUSE}
+  - {pool_identifier: null, relationship: SPOUSE}
+  - {pool_identifier: null, relationship: TWIN}
+  - {pool_identifier: null, relationship: TWIN}
+  - {pool_identifier: null, relationship: PARENT}
+  - {pool_identifier: null, relationship: CHILD}

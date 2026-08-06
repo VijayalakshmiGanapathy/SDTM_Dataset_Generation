@@ -1,0 +1,14 @@
+version: sample-trial-disease-assessments-v1
+source: configurable planned assessment schedules aligned with trial visits
+
+records:
+  - {order: 1, anchor_variable: RFSTDTC, start_offset: P0D, target_interval: P1W, minimum_interval: P5D, maximum_interval: P9D, repeat_count: 2}
+  - {order: 2, anchor_variable: RFSTDTC, start_offset: P7D, target_interval: P1W, minimum_interval: P5D, maximum_interval: P9D, repeat_count: 1}
+  - {order: 3, anchor_variable: RFSTDTC, start_offset: P14D, target_interval: P2W, minimum_interval: P12D, maximum_interval: P16D, repeat_count: 1}
+  - {order: 4, anchor_variable: RFSTDTC, start_offset: P28D, target_interval: P4W, minimum_interval: P25D, maximum_interval: P31D, repeat_count: 1}
+  - {order: 5, anchor_variable: RFSTDTC, start_offset: P56D, target_interval: P4W, minimum_interval: P25D, maximum_interval: P31D, repeat_count: 1}
+  - {order: 6, anchor_variable: RFSTDTC, start_offset: P84D, target_interval: P4W, minimum_interval: P25D, maximum_interval: P31D, repeat_count: 3}
+  - {order: 7, anchor_variable: RFSTDTC, start_offset: P168D, target_interval: P8W, minimum_interval: P7W, maximum_interval: P9W, repeat_count: 2}
+  - {order: 8, anchor_variable: RFSTDTC, start_offset: P280D, target_interval: P12W, minimum_interval: P11W, maximum_interval: P13W, repeat_count: 2}
+  - {order: 9, anchor_variable: RFSTDTC, start_offset: P448D, target_interval: P12W, minimum_interval: P11W, maximum_interval: P13W, repeat_count: 1}
+  - {order: 10, anchor_variable: RFENDTC, start_offset: P30D, target_interval: P4W, minimum_interval: P3W, maximum_interval: P5W, repeat_count: 1}

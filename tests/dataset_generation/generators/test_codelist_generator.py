@@ -36,6 +36,24 @@ class TestCodelistResolution:
         result = gen.generate(make_variable("AGEU", codelist="AGEU"), study_config, "DM", 1)
         assert result == "YEARS"
 
+    @pytest.mark.parametrize(
+        ("codelist", "expected_values"),
+        [
+            ("LOC", {"ARM", "BACK", "CHEST", "HEAD", "LEG", "OTHER"}),
+            (
+                "DEACNDEV",
+                {"DEVICE REMOVED", "DEVICE REPLACED", "NOT APPLICABLE", "UNKNOWN"},
+            ),
+            ("STENRF", {"BEFORE", "DURING", "AFTER"}),
+        ],
+    )
+    def test_returns_value_from_ae_repository_codelists(
+        self, gen, study_config, codelist, expected_values
+    ):
+        result = gen.generate(make_variable("TEST", codelist=codelist), study_config, "AE", 1)
+
+        assert result in expected_values
+
     def test_missing_codelist_raises(self, gen, study_config):
         with pytest.raises(ConfigurationError, match="NONEXISTENT"):
             gen.generate(make_variable("X", codelist="NONEXISTENT"), study_config, "DM", 1)
@@ -79,8 +97,42 @@ class TestTerminologyProvider:
         provider = TerminologyProvider(study_config)
         assert provider.resolve("SEX") == ["M", "F", "U", "UNDIFFERENTIATED"]
 
-    def test_provider_resolves_repo_terminology(self, study_config):
+    def test_provider_resolves_study_config_terminology(self, study_config):
         from dataset_generation.generators.codelist_generator import TerminologyProvider
 
-        provider = TerminologyProvider(study_config)
-        assert provider.resolve("MEDDRA") == ["MEDDRA-TERM-1", "MEDDRA-TERM-2", "MEDDRA-TERM-3"]
+        provider = TerminologyProvider({**study_config, "epochs": ["Screening", "Treatment", "Follow-up"]})
+        assert provider.resolve("EPOCH") == ["Screening", "Treatment", "Follow-up"]
+
+    def test_provider_reports_unresolved_external_terminology(self, study_config):
+        from dataset_generation.generators.codelist_generator import TerminologyProvider
+
+        with pytest.raises(ConfigurationError, match="MEDDRA"):
+            TerminologyProvider(study_config).resolve("MEDDRA")
+
+    def test_provider_resolves_mapped_hierarchical_record_field(self, study_config):
+        from dataset_generation.generators.codelist_generator import TerminologyProvider
+
+        resolved, value = TerminologyProvider(study_config).resolve_record_field(
+            "MedDRA", "AEDECOD", 1
+        )
+
+        assert resolved
+        assert value == "Dyspnoea"
+
+
+class TestHierarchicalTerminologyGeneration:
+    def test_related_variables_use_values_from_the_same_meddra_record(self, gen, study_config):
+        term = gen.generate(make_variable("AELLT", codelist="MedDRA"), study_config, "AE", 2)
+        code = gen.generate(
+            make_variable("AEPTCD", data_type="Num", codelist="MedDRA"),
+            study_config,
+            "AE",
+            2,
+        )
+        soc = gen.generate(make_variable("AESOC", codelist="MedDRA"), study_config, "AE", 2)
+
+        assert (term, code, soc) == (
+            "Dyspnoea",
+            "10013968",
+            "Respiratory, thoracic and mediastinal disorders",
+        )

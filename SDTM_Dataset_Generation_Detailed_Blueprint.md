@@ -99,11 +99,15 @@ No generation logic belongs here.
 
 ------------------------------------------------------------------------
 
-## metadata/
+## config/metadata/
 
-### domains/
+### domain_metadata.yaml
 
 Contains domain registry.
+
+### providers/
+
+Contains metadata provider interfaces and filesystem implementations.
 
 ### variables/
 
@@ -186,7 +190,7 @@ Responsibilities: - Read record count - Call RecordBuilder - Preserve
 column order - Write CSV
 
 Output:
-output/`<RULE>`{=html}/`<RULE>`{=html}\_VALID/`<DOMAIN>`{=html}.csv
+data/output/`<RULE>`{=html}/`<RULE>`{=html}\_VALID/`<DOMAIN>`{=html}.csv
 
 ------------------------------------------------------------------------
 
@@ -222,7 +226,7 @@ Examples: - One required variable missing. - Multiple required variables
 missing. - All required variables missing.
 
 Output:
-output/`<RULE>`{=html}/`<RULE>`{=html}\_INVALID/`<DOMAIN>`{=html}.csv
+data/output/`<RULE>`{=html}/`<RULE>`{=html}\_INVALID/`<DOMAIN>`{=html}.csv
 
 ------------------------------------------------------------------------
 

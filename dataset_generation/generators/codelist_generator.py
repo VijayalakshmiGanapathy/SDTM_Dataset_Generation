@@ -28,6 +28,10 @@ import random
 from typing import Any
 
 from config import settings
+from config.terminology.providers import (
+    HierarchicalTerminologyProvider,
+    TerminologyProviderRegistry,
+)
 from config.terminology.repository import TerminologyRepository
 from models.variable import SDTMVariable
 from utils.exceptions import ConfigurationError, DatasetGenerationError
@@ -37,26 +41,60 @@ from .base_generator import BaseGenerator
 class TerminologyProvider:
     """Resolve controlled terminology values from the terminology repository."""
 
-    def __init__(self, study_config: dict | None = None) -> None:
+    def __init__(
+        self,
+        study_config: dict | None = None,
+        registry: TerminologyProviderRegistry | None = None,
+    ) -> None:
         self._study_config = study_config or {}
         self._repository = TerminologyRepository(settings.PROJECT_ROOT / "config" / "terminology")
+        self._registry = registry or TerminologyProviderRegistry.with_defaults()
+        self._registry.register(
+            HierarchicalTerminologyProvider.from_repository(
+                self._repository,
+                self._repository.record_terminology_names(),
+            )
+        )
 
     def resolve(self, codelist_name: str) -> list[str]:
         """Return the values configured for a codelist."""
-        values = self._resolve_from_repo(codelist_name)
-        if values is not None:
-            return values
-
-        ct: dict = self._study_config.get("controlled_terminology", {})
-        values = ct.get(codelist_name, [])
+        definition = self._repository.get_definition(codelist_name)
+        values = self._registry.resolve(codelist_name, definition, self._study_config)
         if not values:
             raise ConfigurationError(
                 f"Codelist '{codelist_name}' not found in terminology repository or study configuration."
             )
         return values
 
-    def _resolve_from_repo(self, codelist_name: str) -> list[str] | None:
-        return self._repository.load(codelist_name)
+    def resolve_record_field(
+        self, codelist_name: str, variable_name: str, record_index: int
+    ) -> tuple[bool, Any]:
+        """Resolve a mapped field from one configured hierarchy record.
+
+        The mapping is owned by terminology configuration, allowing any
+        hierarchical source to serve related metadata variables without
+        generator knowledge of a domain or terminology schema.
+        """
+        definition = self._repository.get_definition(codelist_name)
+        if definition is None or not definition.record_fields:
+            return False, None
+
+        field_name = definition.record_fields.get(variable_name)
+        if field_name is None:
+            return False, None
+
+        record = self._registry.resolve_record(
+            codelist_name, definition, self._study_config, record_index
+        )
+        if record is None:
+            raise ConfigurationError(
+                f"Codelist '{codelist_name}' has a record field mapping but no record provider."
+            )
+        if field_name not in record:
+            raise ConfigurationError(
+                f"Codelist '{codelist_name}' record does not contain mapped field '{field_name}'."
+            )
+        return True, record[field_name]
 
 _log = logging.getLogger(__name__)
 
@@ -100,6 +138,18 @@ class CodelistGenerator(BaseGenerator):
             )
 
         provider = TerminologyProvider(study_config)
+        resolved, record_value = provider.resolve_record_field(
+            codelist_name, variable.name, subject_num - 1
+        )
+        if resolved:
+            _log.debug(
+                "CodelistGenerator: %s = %r (hierarchical codelist=%s)",
+                variable.qualified_name,
+                record_value,
+                codelist_name,
+            )
+            return record_value
+
         values, weights = self._resolve(codelist_name, provider, study_config)
         rng = self._rng(study_config, subject_num)
         value = rng.choices(values, weights=weights, k=1)[0]

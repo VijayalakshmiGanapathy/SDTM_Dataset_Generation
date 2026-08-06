@@ -1,0 +1,34 @@
+version: sample-substance-use-v1
+source: representative configurable substance-use terminology
+
+records:
+  - reported_name: TEA
+    standardized_name: CAFFEINE
+    category: CAFFEINE
+    subcategory: BEVERAGE
+    substance_class: STIMULANT
+    class_code: STIMULANT
+    consumption_unit: CUPS/DAY
+    dose_form: LIQUID
+    frequency: QD
+    route: ORAL
+  - reported_name: CIGARS
+    standardized_name: TOBACCO
+    category: TOBACCO
+    subcategory: SMOKED TOBACCO
+    substance_class: NICOTINE
+    class_code: NICOTINE
+    consumption_unit: CIGARS/DAY
+    dose_form: SMOKING PRODUCT
+    frequency: QD
+    route: RESPIRATORY (INHALATION)
+  - reported_name: CIDER
+    standardized_name: ETHANOL
+    category: ALCOHOL
+    subcategory: FERMENTED BEVERAGE
+    substance_class: ALCOHOL
+    class_code: ALCOHOL
+    consumption_unit: DRINKS/WEEK
+    dose_form: LIQUID
+    frequency: QW
+    route: ORAL

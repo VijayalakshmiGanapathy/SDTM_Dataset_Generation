@@ -1,0 +1,50 @@
+RELSUB:
+  STUDYID:
+    label: Study Identifier
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 20
+    format: null
+
+  USUBJID:
+    label: Unique Subject Identifier
+    role: Identifier
+    core: Exp
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 40
+    format: null
+
+  POOLID:
+    label: Pool Identifier
+    role: Identifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: SUBJECT RELATIONSHIP
+    length: 40
+    format: null
+
+  RSUBJID:
+    label: Related Subject or Pool Identifier
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 40
+    format: null
+
+  SREL:
+    label: Subject Relationship
+    role: Record Qualifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: SUBJECT RELATIONSHIP
+    length: 20
+    format: null

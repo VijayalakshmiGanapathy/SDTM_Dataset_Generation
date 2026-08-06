@@ -1,0 +1,34 @@
+version: sample-functional-tests-v1
+source: representative configurable functional-test terminology
+
+records:
+  - code: 6MWDIST
+    name: SIX-MINUTE WALK DISTANCE
+    category: EXERCISE CAPACITY
+    subcategory: WALKING ENDURANCE
+    original_result: "480"
+    standardized_result: "480"
+    standardized_numeric_result: 480
+    unit: m
+    vendor: CLINICAL ASSESSMENT SITE
+    method: STANDARDIZED WALK TEST
+  - code: TUGTIME
+    name: TIMED UP AND GO TEST TIME
+    category: MOBILITY
+    subcategory: FUNCTIONAL MOBILITY
+    original_result: "9.5"
+    standardized_result: "9.5"
+    standardized_numeric_result: 9.5
+    unit: sec
+    vendor: CLINICAL ASSESSMENT SITE
+    method: TIMED PERFORMANCE TEST
+  - code: GRIPSTR
+    name: HAND GRIP STRENGTH
+    category: MUSCLE FUNCTION
+    subcategory: UPPER LIMB STRENGTH
+    original_result: "32"
+    standardized_result: "32"
+    standardized_numeric_result: 32
+    unit: kg
+    vendor: CLINICAL ASSESSMENT SITE
+    method: DYNAMOMETRY

@@ -1,0 +1,14 @@
+version: sample-trial-elements-v1
+source: configurable trial elements aligned with trial-arm terminology
+
+records:
+  - {element_code: SCRN, element: SCREENING, start_rule: INFORMED CONSENT IS OBTAINED, end_rule: SUBJECT IS RANDOMIZED OR DECLARED A SCREEN FAILURE, duration: P21D}
+  - {element_code: TRT100, element: XYZ-001 100MG TREATMENT, start_rule: FIRST 100MG DOSE IS ADMINISTERED, end_rule: LAST PLANNED 100MG DOSE IS ADMINISTERED, duration: P168D}
+  - {element_code: TRT200, element: XYZ-001 200MG TREATMENT, start_rule: FIRST 200MG DOSE IS ADMINISTERED, end_rule: LAST PLANNED 200MG DOSE IS ADMINISTERED, duration: P168D}
+  - {element_code: PBO, element: PLACEBO TREATMENT, start_rule: FIRST PLACEBO DOSE IS ADMINISTERED, end_rule: LAST PLANNED PLACEBO DOSE IS ADMINISTERED, duration: P168D}
+  - {element_code: FU, element: SAFETY FOLLOW-UP, start_rule: DAY AFTER LAST STUDY TREATMENT, end_rule: SAFETY FOLLOW-UP ASSESSMENT IS COMPLETED, duration: P30D}
+  - {element_code: RUNIN, element: RUN-IN, start_rule: SUBJECT ENTERS RUN-IN PERIOD, end_rule: RUN-IN ELIGIBILITY IS CONFIRMED, duration: P14D}
+  - {element_code: TITR, element: DOSE TITRATION, start_rule: TITRATION DOSE IS FIRST ADMINISTERED, end_rule: TARGET DOSE IS REACHED, duration: P14D}
+  - {element_code: MAINT, element: MAINTENANCE TREATMENT, start_rule: MAINTENANCE DOSE IS FIRST ADMINISTERED, end_rule: MAINTENANCE TREATMENT IS COMPLETED, duration: P84D}
+  - {element_code: WASHOUT, element: TREATMENT WASHOUT, start_rule: PRIOR TREATMENT IS DISCONTINUED, end_rule: REQUIRED WASHOUT INTERVAL IS COMPLETED, duration: P14D}
+  - {element_code: EXT, element: EXTENSION TREATMENT, start_rule: SUBJECT ENTERS EXTENSION PERIOD, end_rule: EXTENSION PARTICIPATION ENDS, duration: P168D}

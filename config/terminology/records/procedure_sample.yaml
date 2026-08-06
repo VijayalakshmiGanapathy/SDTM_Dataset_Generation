@@ -1,0 +1,10 @@
+version: sample-procedures-v1
+source: representative configurable procedure terminology
+
+records:
+  - reported_name: AMBULATORY ECG MONITORING
+    standardized_name: HOLTER MONITORING
+  - reported_name: UPPER GI ENDOSCOPY
+    standardized_name: UPPER GASTROINTESTINAL ENDOSCOPY
+  - reported_name: VENOUS ACCESS DEVICE INSERTION
+    standardized_name: CENTRAL VENOUS CATHETER INSERTION

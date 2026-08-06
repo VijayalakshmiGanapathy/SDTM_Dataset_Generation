@@ -1,0 +1,13 @@
+version: sample-study-elements-v1
+source: representative configurable study-design elements
+
+records:
+  - code: SCRN
+    name: Screening
+    epoch: Screening
+  - code: TRT
+    name: Treatment
+    epoch: Treatment
+  - code: FU
+    name: Follow-up
+    epoch: Follow-up

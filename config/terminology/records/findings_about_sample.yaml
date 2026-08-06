@@ -1,0 +1,8 @@
+version: sample-findings-about-v1
+source: representative configurable oncology findings-about terminology
+
+records:
+  - {group_identifier: TARGET-LESION-01, code: LDIAM, name: LONGEST DIAMETER, object: TARGET-LESION-01, category: TUMOR ASSESSMENT, subcategory: LESION MEASUREMENT, original_result: "28.6", original_unit: mm, standardized_result: "28.6", standardized_numeric_result: 28.6, standardized_unit: mm, status: null, reason_not_done: null, location: LUNG, laterality: RIGHT, evaluator: INDEPENDENT ASSESSOR}
+  - {group_identifier: TARGET-LESION-01, code: SAXIS, name: SHORT AXIS, object: TARGET-LESION-01, category: TUMOR ASSESSMENT, subcategory: LESION MEASUREMENT, original_result: "9.4", original_unit: mm, standardized_result: "9.4", standardized_numeric_result: 9.4, standardized_unit: mm, status: null, reason_not_done: null, location: LUNG, laterality: RIGHT, evaluator: INDEPENDENT ASSESSOR}
+  - {group_identifier: TARGET-LESION-02, code: LDIAM, name: LONGEST DIAMETER, object: TARGET-LESION-02, category: TUMOR ASSESSMENT, subcategory: LESION MEASUREMENT, original_result: "34.2", original_unit: mm, standardized_result: "34.2", standardized_numeric_result: 34.2, standardized_unit: mm, status: null, reason_not_done: null, location: LIVER, laterality: null, evaluator: INDEPENDENT ASSESSOR}
+  - {group_identifier: TARGET-LESION-02, code: SAXIS, name: SHORT AXIS, object: TARGET-LESION-02, category: TUMOR ASSESSMENT, subcategory: LESION MEASUREMENT, original_result: "11.1", original_unit: mm, standardized_result: "11.1", standardized_numeric_result: 11.1, standardized_unit: mm, status: null, reason_not_done: null, location: LIVER, laterality: null, evaluator: INDEPENDENT ASSESSOR}

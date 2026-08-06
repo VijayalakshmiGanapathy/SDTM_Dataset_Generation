@@ -1,0 +1,112 @@
+version: sample-microbiology-susceptibility-v1
+source: representative configurable microbiology-susceptibility terminology
+
+records:
+  - organism_identifier: NHO-E-COLI-01
+    group_identifier: SUSC-GRP-01
+    reference_identifier: MICRO-SPEC-01
+    link_identifier: MB-ISOLATE-01
+    code: MIC
+    name: MINIMUM INHIBITORY CONCENTRATION
+    agent: CEFTRIAXONE
+    agent_concentration: 0.25
+    agent_concentration_unit: ug/mL
+    detail: BROTH MICRODILUTION MIC
+    category: ANTIMICROBIAL SUSCEPTIBILITY
+    subcategory: QUANTITATIVE SUSCEPTIBILITY
+    original_result: "0.25"
+    original_unit: ug/mL
+    standardized_result: "0.25"
+    standardized_numeric_result: 0.25
+    standardized_unit: ug/mL
+    result_category: SUSCEPTIBLE
+    loinc: null
+    vendor: CENTRAL MICROBIOLOGY LABORATORY
+    specimen: BACTERIAL ISOLATE
+    specimen_condition: ACCEPTABLE
+    location: OTHER
+    laterality: null
+    directionality: null
+    method: BROTH MICRODILUTION
+    analysis_method: CLINICAL BREAKPOINT INTERPRETATION
+  - organism_identifier: NHO-E-COLI-01
+    group_identifier: SUSC-GRP-01
+    reference_identifier: MICRO-SPEC-01
+    link_identifier: MB-ISOLATE-01
+    code: MICINT
+    name: MIC SUSCEPTIBILITY INTERPRETATION
+    agent: CEFTRIAXONE
+    agent_concentration: 0.25
+    agent_concentration_unit: ug/mL
+    detail: CLINICAL MIC INTERPRETATION
+    category: ANTIMICROBIAL SUSCEPTIBILITY
+    subcategory: QUALITATIVE INTERPRETATION
+    original_result: SUSCEPTIBLE
+    original_unit: null
+    standardized_result: SUSCEPTIBLE
+    standardized_numeric_result: null
+    standardized_unit: null
+    result_category: SUSCEPTIBLE
+    loinc: null
+    vendor: CENTRAL MICROBIOLOGY LABORATORY
+    specimen: BACTERIAL ISOLATE
+    specimen_condition: ACCEPTABLE
+    location: OTHER
+    laterality: null
+    directionality: null
+    method: BROTH MICRODILUTION
+    analysis_method: CLINICAL BREAKPOINT INTERPRETATION
+  - organism_identifier: NHO-S-AUREUS-01
+    group_identifier: SUSC-GRP-02
+    reference_identifier: MICRO-SPEC-02
+    link_identifier: MB-ISOLATE-02
+    code: ZONEDIAM
+    name: INHIBITION ZONE DIAMETER
+    agent: CIPROFLOXACIN
+    agent_concentration: 5
+    agent_concentration_unit: ug
+    detail: DISK DIFFUSION ZONE DIAMETER
+    category: ANTIMICROBIAL SUSCEPTIBILITY
+    subcategory: QUANTITATIVE SUSCEPTIBILITY
+    original_result: "24"
+    original_unit: mm
+    standardized_result: "24"
+    standardized_numeric_result: 24
+    standardized_unit: mm
+    result_category: SUSCEPTIBLE
+    loinc: null
+    vendor: CENTRAL MICROBIOLOGY LABORATORY
+    specimen: BACTERIAL ISOLATE
+    specimen_condition: ACCEPTABLE
+    location: OTHER
+    laterality: null
+    directionality: null
+    method: DISK DIFFUSION
+    analysis_method: ZONE DIAMETER INTERPRETATION
+  - organism_identifier: NHO-S-AUREUS-01
+    group_identifier: SUSC-GRP-02
+    reference_identifier: MICRO-SPEC-02
+    link_identifier: MB-ISOLATE-02
+    code: SUSCINT
+    name: SUSCEPTIBILITY INTERPRETATION
+    agent: AMPICILLIN
+    agent_concentration: 10
+    agent_concentration_unit: ug
+    detail: DISK DIFFUSION INTERPRETATION
+    category: ANTIMICROBIAL SUSCEPTIBILITY
+    subcategory: QUALITATIVE INTERPRETATION
+    original_result: RESISTANT
+    original_unit: null
+    standardized_result: RESISTANT
+    standardized_numeric_result: null
+    standardized_unit: null
+    result_category: RESISTANT
+    loinc: null
+    vendor: CENTRAL MICROBIOLOGY LABORATORY
+    specimen: BACTERIAL ISOLATE
+    specimen_condition: ACCEPTABLE
+    location: OTHER
+    laterality: null
+    directionality: null
+    method: DISK DIFFUSION
+    analysis_method: CLINICAL BREAKPOINT INTERPRETATION

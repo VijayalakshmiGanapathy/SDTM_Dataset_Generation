@@ -1,0 +1,14 @@
+version: sample-record-relationships-v1
+source: configurable references to deterministic generated domain records
+
+records:
+  - {related_domain: AE, identifying_variable: AESEQ, identifying_value: "40", relationship_type: null, relationship_identifier: R1}
+  - {related_domain: CM, identifying_variable: CMSEQ, identifying_value: "40", relationship_type: null, relationship_identifier: R1}
+  - {related_domain: AE, identifying_variable: AESEQ, identifying_value: "419", relationship_type: null, relationship_identifier: R2}
+  - {related_domain: CM, identifying_variable: CMSEQ, identifying_value: "419", relationship_type: null, relationship_identifier: R2}
+  - {related_domain: AE, identifying_variable: AESEQ, identifying_value: "279", relationship_type: null, relationship_identifier: R3}
+  - {related_domain: CM, identifying_variable: CMSEQ, identifying_value: "279", relationship_type: null, relationship_identifier: R3}
+  - {related_domain: AE, identifying_variable: AESEQ, identifying_value: "910", relationship_type: null, relationship_identifier: R4}
+  - {related_domain: CM, identifying_variable: CMSEQ, identifying_value: "910", relationship_type: null, relationship_identifier: R4}
+  - {related_domain: AE, identifying_variable: AESEQ, identifying_value: "361", relationship_type: null, relationship_identifier: R5}
+  - {related_domain: CM, identifying_variable: CMSEQ, identifying_value: "361", relationship_type: null, relationship_identifier: R5}

@@ -1,0 +1,67 @@
+version: sample-microbiology-tests-v1
+source: representative configurable microbiology-test terminology
+
+records:
+  - group_identifier: CULTURE-GRP-01
+    reference_identifier: MICRO-SPEC-01
+    code: BACIDENT
+    name: BACTERIAL ORGANISM IDENTIFICATION
+    detail: AEROBIC CULTURE ORGANISM IDENTIFICATION
+    category: MICROBIOLOGY
+    subcategory: BACTERIAL CULTURE
+    original_result: ESCHERICHIA COLI
+    original_unit: null
+    standardized_result: ESCHERICHIA COLI
+    standardized_numeric_result: null
+    standardized_unit: null
+    result_category: DETECTED
+    vendor: CENTRAL MICROBIOLOGY LABORATORY
+    loinc: 634-6
+    specimen: URINE
+    specimen_condition: ACCEPTABLE
+    location: OTHER
+    laterality: null
+    directionality: null
+    method: AEROBIC CULTURE
+  - group_identifier: CULTURE-GRP-02
+    reference_identifier: MICRO-SPEC-02
+    code: FUNIDENT
+    name: FUNGAL ORGANISM IDENTIFICATION
+    detail: FUNGAL CULTURE ORGANISM IDENTIFICATION
+    category: MICROBIOLOGY
+    subcategory: FUNGAL CULTURE
+    original_result: CANDIDA ALBICANS
+    original_unit: null
+    standardized_result: CANDIDA ALBICANS
+    standardized_numeric_result: null
+    standardized_unit: null
+    result_category: DETECTED
+    vendor: CENTRAL MICROBIOLOGY LABORATORY
+    loinc: 580-1
+    specimen: SPUTUM
+    specimen_condition: ACCEPTABLE
+    location: CHEST
+    laterality: null
+    directionality: null
+    method: FUNGAL CULTURE
+  - group_identifier: LOAD-GRP-01
+    reference_identifier: MICRO-SPEC-03
+    code: BACTLOAD
+    name: TOTAL BACTERIAL LOAD
+    detail: QUANTITATIVE BACTERIAL CULTURE
+    category: MICROBIOLOGY
+    subcategory: QUANTITATIVE CULTURE
+    original_result: "250"
+    original_unit: CFU/mL
+    standardized_result: "250"
+    standardized_numeric_result: 250
+    standardized_unit: CFU/mL
+    result_category: QUANTIFIABLE
+    vendor: CENTRAL MICROBIOLOGY LABORATORY
+    loinc: 634-6
+    specimen: URINE
+    specimen_condition: ACCEPTABLE
+    location: OTHER
+    laterality: null
+    directionality: null
+    method: QUANTITATIVE CULTURE

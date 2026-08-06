@@ -1,0 +1,36 @@
+version: sample-vital-sign-test-v1
+source: representative values based on the supplied VS sample records
+
+records:
+  - code: BMI
+    name: BMI
+    standardized_result: "19.8"
+    unit: kg/m2
+  - code: DIABP
+    name: Diastolic Blood Pressure
+    standardized_result: "81.3"
+    unit: mmHg
+  - code: HEIGHT
+    name: Height
+    standardized_result: "159.8"
+    unit: cm
+  - code: PULSE
+    name: Pulse Rate
+    standardized_result: "71.5"
+    unit: beats/min
+  - code: RESP
+    name: Respiratory Rate
+    standardized_result: "16.6"
+    unit: breaths/min
+  - code: SYSBP
+    name: Systolic Blood Pressure
+    standardized_result: "111.8"
+    unit: mmHg
+  - code: TEMP
+    name: Temperature
+    standardized_result: "36.5"
+    unit: C
+  - code: WEIGHT
+    name: Weight
+    standardized_result: "50.5"
+    unit: kg

@@ -20,7 +20,10 @@ Expected Output: Resolved pathlib.Path and primitive configuration values.
 
 Environment Variable Overrides:
     SDTM_PROJECT_ROOT   Override the project root directory.
+    SDTM_DATA_DIR       Override the top-level data directory.
+    SDTM_INPUT_DIR      Override the top-level input directory.
     SDTM_OUTPUT_DIR     Override the top-level output directory.
+    SDTM_METADATA_DIR   Override the config/metadata directory.
     SDTM_LOG_DIR        Override the log directory (also read by logger.py).
     LOG_DIR             Alias for SDTM_LOG_DIR (logger.py compatibility).
 """
@@ -40,8 +43,12 @@ PROJECT_ROOT: Path = Path(
 # Top-level directories
 # ---------------------------------------------------------------------------
 
-OUTPUT_DIR: Path = Path(os.environ.get("SDTM_OUTPUT_DIR", PROJECT_ROOT / "output"))
-METADATA_DIR: Path = Path(os.environ.get("SDTM_METADATA_DIR", PROJECT_ROOT / "metadata"))
+DATA_DIR: Path = Path(os.environ.get("SDTM_DATA_DIR", PROJECT_ROOT / "data"))
+INPUT_DIR: Path = Path(os.environ.get("SDTM_INPUT_DIR", DATA_DIR / "input"))
+OUTPUT_DIR: Path = Path(os.environ.get("SDTM_OUTPUT_DIR", DATA_DIR / "output"))
+METADATA_DIR: Path = Path(
+    os.environ.get("SDTM_METADATA_DIR", PROJECT_ROOT / "config" / "metadata")
+)
 RULES_DIR: Path = Path(os.environ.get("SDTM_RULES_DIR", PROJECT_ROOT / "config" / "rules"))
 
 # ---------------------------------------------------------------------------
@@ -137,6 +144,11 @@ def rule_config_path(rule_id: str) -> Path:
     return RULES_DIR / f"{rule_id.lower()}.yaml"
 
 
+def shacl_input_path(rule_id: str) -> Path:
+    """Return the SHACL shapes graph path for a given rule."""
+    return INPUT_DIR / f"{rule_id.upper()}.ttl"
+
+
 # ---------------------------------------------------------------------------
 # Rule-scoped output file name helpers
 # Every output file embeds the rule ID so it is self-identifying.
@@ -182,7 +194,7 @@ def ttl_file_path(rule_id: str, dataset_type: str) -> Path:
     """Return the full path for a Turtle file.
 
     Format: <ttl_dir>/<RULE_ID>_<DATASET_TYPE>.ttl
-    Example: output/SD0002/ttl/SD0002_VALID.ttl
+    Example: data/output/SD0002/ttl/SD0002_VALID.ttl
 
     Args:
         rule_id:      FDA Validator rule identifier.
@@ -247,7 +259,7 @@ def shacl_report_path(rule_id: str, dataset_type: str) -> Path:
 
     One report is generated per Turtle file (i.e. per dataset type).
     Format: <reports_dir>/<RULE_ID>_<DATASET_TYPE>_shacl_report.ttl
-    Example: output/SD0002/reports/SD0002_VALID_shacl_report.ttl
+    Example: data/output/SD0002/reports/SD0002_VALID_shacl_report.ttl
 
     Args:
         rule_id:      FDA Validator rule identifier.

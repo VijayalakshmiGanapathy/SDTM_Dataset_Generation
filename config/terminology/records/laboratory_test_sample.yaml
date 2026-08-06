@@ -1,0 +1,34 @@
+version: sample-laboratory-test-v1
+source: representative values based on the supplied LB sample records
+
+# Generic laboratory terminology fields. Mappings to domain metadata variables
+# are declared by terminology definitions rather than Python code.
+records:
+  - code: ALT
+    name: Alanine Aminotransferase
+    standardized_result: "23.51"
+    loinc: "1742-6"
+  - code: AST
+    name: Aspartate Aminotransferase
+    standardized_result: "22.69"
+    loinc: "1920-8"
+  - code: CREAT
+    name: Creatinine
+    standardized_result: "75.61"
+    loinc: "2160-0"
+  - code: GLUC
+    name: Glucose
+    standardized_result: "5"
+    loinc: "2345-7"
+  - code: HGB
+    name: Hemoglobin
+    standardized_result: "127.7"
+    loinc: "718-7"
+  - code: PLAT
+    name: Platelets
+    standardized_result: "173.74"
+    loinc: "777-3"
+  - code: WBC
+    name: Leukocytes
+    standardized_result: "5.37"
+    loinc: "6690-2"

@@ -1,0 +1,16 @@
+version: sample-procedure-agents-v1
+source: representative configurable procedure-agent terminology
+
+records:
+  - reported_name: ALBUTEROL
+    standardized_name: ALBUTEROL
+    agent_class: BRONCHODILATOR
+    agent_class_code: BRONCHODILATOR
+  - reported_name: IODINATED CONTRAST
+    standardized_name: IODINATED CONTRAST MEDIA
+    agent_class: CONTRAST AGENT
+    agent_class_code: CONTRAST
+  - reported_name: TECHNETIUM TC-99M
+    standardized_name: TECHNETIUM TC-99M
+    agent_class: RADIOLABELED AGENT
+    agent_class_code: RADIOLABEL

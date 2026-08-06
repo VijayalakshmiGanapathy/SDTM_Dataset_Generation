@@ -31,8 +31,8 @@ Expected Input:  rule_id (str), domain (str).
 Expected Output: DomainModel instance.
 """
 
-from metadata.providers.base import MetadataProvider
-from metadata.providers.yaml_provider import YamlMetadataProvider
+from config.metadata.providers.base import MetadataProvider
+from config.metadata.providers.yaml_provider import YamlMetadataProvider
 from analyzers.rule_loader import RuleLoader
 from analyzers.variable_filter import VariableFilter
 from models.domain_model import DomainModel

@@ -1,0 +1,36 @@
+version: sample-meddra-hierarchy-v1
+source: representative values derived from the supplied AE sample dataset
+
+# This is a non-licensed sample repository. Field names describe generic
+# terminology concepts and intentionally do not reference an SDTM domain.
+records:
+  - llt: Oedema peripheral
+    llt_code: null
+    pt: Oedema peripheral
+    pt_code: "10030124"
+    hlt: Oedema NEC
+    hlt_code: "10030095"
+    hlgt: Oedema NEC
+    hlgt_code: "10064690"
+    soc: General disorders and administration site conditions
+    soc_code: "10018065"
+  - llt: Dyspnoea
+    llt_code: null
+    pt: Dyspnoea
+    pt_code: "10013968"
+    hlt: Breathing abnormalities
+    hlt_code: "10006486"
+    hlgt: Respiratory tract signs and symptoms
+    hlgt_code: "10038734"
+    soc: Respiratory, thoracic and mediastinal disorders
+    soc_code: "10038738"
+  - llt: Hypoalbuminaemia
+    llt_code: null
+    pt: Hypoalbuminaemia
+    pt_code: "10020944"
+    hlt: Protein metabolism disorders
+    hlt_code: "10060816"
+    hlgt: Protein and amino acid metabolism disorders
+    hlgt_code: "10067088"
+    soc: Metabolism and nutrition disorders
+    soc_code: "10027433"

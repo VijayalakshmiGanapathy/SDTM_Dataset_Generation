@@ -1,5 +1,5 @@
 """
-Unit tests for metadata/providers/base.py and metadata/providers/yaml_provider.py.
+Unit tests for config/metadata/providers/base.py and config/metadata/providers/yaml_provider.py.
 
 Covers:
     MetadataProvider (base):
@@ -141,7 +141,7 @@ def yaml_files(tmp_path) -> tuple[Path, Path]:
 
 @pytest.fixture()
 def provider(yaml_files):
-    from metadata.providers.yaml_provider import YamlMetadataProvider
+    from config.metadata.providers.yaml_provider import YamlMetadataProvider
     domain_file, variables_dir = yaml_files
     return YamlMetadataProvider(domain_file, variables_dir)
 
@@ -152,12 +152,12 @@ def provider(yaml_files):
 
 class TestMetadataProviderInterface:
     def test_cannot_instantiate_directly(self):
-        from metadata.providers.base import MetadataProvider
+        from config.metadata.providers.base import MetadataProvider
         with pytest.raises(TypeError):
             MetadataProvider()  # type: ignore[abstract]
 
     def test_subclass_must_implement_get_domains(self):
-        from metadata.providers.base import MetadataProvider
+        from config.metadata.providers.base import MetadataProvider
 
         class Incomplete(MetadataProvider):
             def get_domain_variables(self, domain): ...
@@ -167,7 +167,7 @@ class TestMetadataProviderInterface:
             Incomplete()
 
     def test_subclass_must_implement_get_domain_variables(self):
-        from metadata.providers.base import MetadataProvider
+        from config.metadata.providers.base import MetadataProvider
 
         class Incomplete(MetadataProvider):
             def get_domains(self): ...
@@ -177,7 +177,7 @@ class TestMetadataProviderInterface:
             Incomplete()
 
     def test_subclass_must_implement_get_variable_metadata(self):
-        from metadata.providers.base import MetadataProvider
+        from config.metadata.providers.base import MetadataProvider
 
         class Incomplete(MetadataProvider):
             def get_domains(self): ...
@@ -187,7 +187,7 @@ class TestMetadataProviderInterface:
             Incomplete()
 
     def test_complete_subclass_can_be_instantiated(self, yaml_files):
-        from metadata.providers.yaml_provider import YamlMetadataProvider
+        from config.metadata.providers.yaml_provider import YamlMetadataProvider
         domain_file, variable_file = yaml_files
         assert YamlMetadataProvider(domain_file, variable_file) is not None
 
@@ -198,19 +198,19 @@ class TestMetadataProviderInterface:
 
 class TestYamlProviderConstruction:
     def test_constructs_with_explicit_paths(self, yaml_files):
-        from metadata.providers.yaml_provider import YamlMetadataProvider
+        from config.metadata.providers.yaml_provider import YamlMetadataProvider
         domain_file, variables_dir = yaml_files
         assert YamlMetadataProvider(domain_file, variables_dir) is not None
 
     def test_missing_domain_file_raises(self, tmp_path):
-        from metadata.providers.yaml_provider import YamlMetadataProvider
+        from config.metadata.providers.yaml_provider import YamlMetadataProvider
         variables_dir = tmp_path / "variables"
         variables_dir.mkdir()
         with pytest.raises((VariableMappingError, Exception)):
             YamlMetadataProvider(tmp_path / "missing.yaml", variables_dir)
 
     def test_missing_variable_dir_raises(self, tmp_path):
-        from metadata.providers.yaml_provider import YamlMetadataProvider
+        from config.metadata.providers.yaml_provider import YamlMetadataProvider
         domain_file = tmp_path / "domain_metadata.yaml"
         domain_file.write_text(DOMAIN_YAML, encoding="utf-8")
         # Pass a non-existent directory — provider should raise on first domain lookup
@@ -219,7 +219,7 @@ class TestYamlProviderConstruction:
             provider.get_variable_metadata("DM", "STUDYID")
 
     def test_malformed_yaml_raises(self, tmp_path):
-        from metadata.providers.yaml_provider import YamlMetadataProvider
+        from config.metadata.providers.yaml_provider import YamlMetadataProvider
         bad_file = tmp_path / "domain_metadata.yaml"
         bad_file.write_text("key: [unclosed", encoding="utf-8")
         variables_dir = tmp_path / "variables"
@@ -228,7 +228,7 @@ class TestYamlProviderConstruction:
             YamlMetadataProvider(bad_file, variables_dir)
 
     def test_non_mapping_yaml_root_raises(self, tmp_path):
-        from metadata.providers.yaml_provider import YamlMetadataProvider
+        from config.metadata.providers.yaml_provider import YamlMetadataProvider
         list_file = tmp_path / "domain_metadata.yaml"
         list_file.write_text("- item1\n- item2\n", encoding="utf-8")
         variables_dir = tmp_path / "variables"
@@ -255,7 +255,7 @@ class TestGetDomains:
         assert domains == sorted(domains)
 
     def test_raises_when_domain_data_empty(self, tmp_path):
-        from metadata.providers.yaml_provider import YamlMetadataProvider
+        from config.metadata.providers.yaml_provider import YamlMetadataProvider
         empty_file = tmp_path / "domain_metadata.yaml"
         empty_file.write_text("{}", encoding="utf-8")
         variables_dir = tmp_path / "variables"
@@ -346,7 +346,7 @@ class TestRealYamlFiles:
     @pytest.fixture()
     def real_provider(self):
         from config.settings import METADATA_DIR
-        from metadata.providers.yaml_provider import YamlMetadataProvider
+        from config.metadata.providers.yaml_provider import YamlMetadataProvider
         return YamlMetadataProvider(
             METADATA_DIR / "domain_metadata.yaml",
             METADATA_DIR / "variables",

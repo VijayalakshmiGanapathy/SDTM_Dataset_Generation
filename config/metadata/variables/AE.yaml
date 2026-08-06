@@ -1,0 +1,535 @@
+
+
+
+
+AE:
+  STUDYID:
+    label: Study Identifier
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  DOMAIN:
+    label: Domain Abbreviation
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: AE
+    length: 2
+
+  USUBJID:
+    label: Unique Subject Identifier
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  SPDEVID:
+    label: Sponsor Device Identifier
+    role: Identifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  AESEQ:
+    label: Sequence Number
+    role: Identifier
+    core: Req
+    data_type: Num
+    origin: Assigned
+    codelist: null
+    length: 8
+
+  AEGRPID:
+    label: Group ID
+    role: Identifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  AEREFID:
+    label: Reference ID
+    role: Identifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  AESPID:
+    label: Sponsor-Defined Identifier
+    role: Identifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 200
+
+  AETERM:
+    label: Reported Term for the Adverse Event
+    role: Topic
+    core: Req
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 200
+
+  AEMODIFY:
+    label: Modified Reported Term
+    role: Synonym Qualifier
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: null
+    length: 200
+
+  AELLT:
+    label: Lowest Level Term
+    role: Variable Qualifier
+    core: Exp
+    data_type: Char
+    origin: Derived
+    codelist: MedDRA
+    length: 200
+
+  AELLTCD:
+    label: Lowest Level Term Code
+    role: Variable Qualifier
+    core: Exp
+    data_type: Num
+    origin: Derived
+    codelist: MedDRA
+    length: 8
+
+  AEDECOD:
+    label: Dictionary-Derived Term
+    role: Synonym Qualifier
+    core: Req
+    data_type: Char
+    origin: Derived
+    codelist: MedDRA
+    length: 200
+
+  AEPTCD:
+    label: Preferred Term Code
+    role: Variable Qualifier
+    core: Exp
+    data_type: Num
+    origin: Derived
+    codelist: MedDRA
+    length: 8
+
+  AEHLT:
+    label: High Level Term
+    role: Variable Qualifier
+    core: Exp
+    data_type: Char
+    origin: Derived
+    codelist: MedDRA
+    length: 200
+
+  AEHLTCD:
+    label: High Level Term Code
+    role: Variable Qualifier
+    core: Exp
+    data_type: Num
+    origin: Derived
+    codelist: MedDRA
+    length: 8
+
+  AEHLGT:
+    label: High Level Group Term
+    role: Variable Qualifier
+    core: Exp
+    data_type: Char
+    origin: Derived
+    codelist: MedDRA
+    length: 200
+
+  AEHLGTCD:
+    label: High Level Group Term Code
+    role: Variable Qualifier
+    core: Exp
+    data_type: Num
+    origin: Derived
+    codelist: MedDRA
+    length: 8
+
+  AECAT:
+    label: Category for Adverse Event
+    role: Grouping Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  AESCAT:
+    label: Subcategory for Adverse Event
+    role: Grouping Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  AEPRESP:
+    label: Pre-Specified Adverse Event
+    role: Variable Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: NY
+    length: 1
+
+  AEBODSYS:
+    label: Body System or Organ Class
+    role: Record Qualifier
+    core: Exp
+    data_type: Char
+    origin: Derived
+    codelist: MedDRA
+    length: 200
+
+  AEBDSYCD:
+    label: Body System or Organ Class Code
+    role: Variable Qualifier
+    core: Exp
+    data_type: Num
+    origin: Derived
+    codelist: MedDRA
+    length: 8
+
+  AESOC:
+    label: Primary System Organ Class
+    role: Variable Qualifier
+    core: Exp
+    data_type: Char
+    origin: Derived
+    codelist: MedDRA
+    length: 200
+
+  AESOCCD:
+    label: Primary System Organ Class Code
+    role: Variable Qualifier
+    core: Exp
+    data_type: Num
+    origin: Derived
+    codelist: MedDRA
+    length: 8
+
+  AELOC:
+    label: Location of Event
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: LOC
+    length: 40
+
+  AESEV:
+    label: Severity/Intensity
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: AESEV
+    length: 20
+
+  AESER:
+    label: Serious Event
+    role: Record Qualifier
+    core: Exp
+    data_type: Char
+    origin: CRF
+    codelist: NY
+    length: 1
+
+  AEACN:
+    label: Action Taken with Study Treatment
+    role: Record Qualifier
+    core: Exp
+    data_type: Char
+    origin: CRF
+    codelist: ACN
+    length: 40
+
+  AEACNOTH:
+    label: Other Action Taken
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 200
+
+  AEACNDEV:
+    label: Action Taken with Device
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: DEACNDEV
+    length: 40
+
+  AEREL:
+    label: Causality
+    role: Record Qualifier
+    core: Exp
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 200
+
+  AERELNST:
+    label: Relationship to Non-Study Treatment
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 200
+
+  AEPATT:
+    label: Pattern of Adverse Event
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 200
+
+  AEOUT:
+    label: Outcome of Adverse Event
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: OUT
+    length: 40
+
+  AESCAN:
+    label: Involves Cancer
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: NY
+    length: 1
+
+  AESCONG:
+    label: Congenital Anomaly or Birth Defect
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: NY
+    length: 1
+
+  AESDISAB:
+    label: Persist or Signif Disability/Incapacity
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: NY
+    length: 1
+
+  AESDTH:
+    label: Results in Death
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: NY
+    length: 1
+
+  AESHOSP:
+    label: Requires or Prolongs Hospitalization
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: NY
+    length: 1
+
+  AESLIFE:
+    label: Is Life Threatening
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: NY
+    length: 1
+
+  AESOD:
+    label: Occurred with Overdose
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: NY
+    length: 1
+
+  AESMIE:
+    label: Other Medically Important Serious Event
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: NY
+    length: 1
+
+  AESINTV:
+    label: Needs Intervention to Prevent Impairment
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: NY
+    length: 1
+
+  AEUNANT:
+    label: Unanticipated Adverse Device Effect
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: NY
+    length: 1
+
+  AERLPRT:
+    label: Rel of AE to Non-Dev-Rel Study Activity
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 200
+
+  AERLPRC:
+    label: Rel of AE to Device-Related Procedure
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 200
+
+  AECONTRT:
+    label: Concomitant or Additional Trtmnt Given
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: NY
+    length: 1
+
+  AETOXGR:
+    label: Standard Toxicity Grade
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: null
+    length: 40
+
+  TAETORD:
+    label: Planned Order of Element within Arm
+    role: Timing
+    core: Perm
+    data_type: Num
+    origin: Assigned
+    codelist: null
+    length: 8
+
+  EPOCH:
+    label: Epoch
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: EPOCH
+    length: 40
+
+  AESTDTC:
+    label: Start Date/Time of Adverse Event
+    role: Timing
+    core: Exp
+    data_type: Char
+    origin: Derived
+    codelist: ISO 8601 datetime or interval
+    length: 19
+
+  AEENDTC:
+    label: End Date/Time of Adverse Event
+    role: Timing
+    core: Exp
+    data_type: Char
+    origin: Derived
+    codelist: ISO 8601 datetime or interval
+    length: 19
+
+  AESTDY:
+    label: Study Day of Start of Adverse Event
+    role: Timing
+    core: Perm
+    data_type: Num
+    origin: Derived
+    codelist: null
+    length: 8
+
+  AEENDY:
+    label: Study Day of End of Adverse Event
+    role: Timing
+    core: Perm
+    data_type: Num
+    origin: Derived
+    codelist: null
+    length: 8
+
+  AEDUR:
+    label: Duration of Adverse Event
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: ISO 8601 duration
+    length: 40
+
+  AEENRF:
+    label: End Relative to Reference Period
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: STENRF
+    length: 20
+
+  AEENRTPT:
+    label: End Relative to Reference Time Point
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: STENRF
+    length: 20
+
+  AEENTPT:
+    label: End Reference Time Point
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200

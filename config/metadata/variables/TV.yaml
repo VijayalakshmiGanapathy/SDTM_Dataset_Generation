@@ -1,0 +1,85 @@
+
+
+
+TV:
+  STUDYID:
+    label: Study Identifier
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 20
+
+  DOMAIN:
+    label: Domain Abbreviation
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: TV
+    length: 2
+
+  VISITNUM:
+    label: Visit Number
+    role: Topic
+    core: Req
+    data_type: Num
+    origin: Assigned
+    codelist: TRIAL VISIT
+    length: 8
+
+  VISIT:
+    label: Visit Name
+    role: Synonym Qualifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: TRIAL VISIT
+    length: 200
+
+  VISITDY:
+    label: Planned Study Day of Visit
+    role: Timing
+    core: Perm
+    data_type: Num
+    origin: Derived
+    codelist: TRIAL VISIT
+    length: 8
+
+
+  ARMCD:
+    label: Planned Arm Code
+    role: Record Qualifier
+    core: Exp
+    data_type: Char
+    origin: Assigned
+    codelist: TRIAL VISIT
+    length: 20
+
+  ARM:
+    label: Description of Planned Arm
+    role: Synonym Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: TRIAL VISIT
+    length: 200
+
+  TVSTRL:
+    label: Visit Start Rule
+    role: Rule
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: TRIAL VISIT
+    length: 200
+
+  TVENRL:
+    label: Visit End Rule
+    role: Rule
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: TRIAL VISIT
+    length: 200

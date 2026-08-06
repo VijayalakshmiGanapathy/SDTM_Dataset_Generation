@@ -1,0 +1,73 @@
+version: sample-pharmacokinetic-concentrations-v1
+source: representative configurable pharmacokinetic-concentration terminology
+
+records:
+  - group_identifier: PK-PROFILE-01
+    reference_identifier: PK-SPEC-01
+    code: DRUGAPL
+    name: DRUG A PLASMA CONCENTRATION
+    category: ANALYTE
+    subcategory: PARENT DRUG
+    original_result: "12.5"
+    unit: ng/mL
+    standardized_result: "12.5"
+    standardized_numeric_result: 12.5
+    status: null
+    reason_not_done: null
+    vendor: CENTRAL BIOANALYTICAL LABORATORY
+    specimen: PLASMA
+    specimen_condition: ACCEPTABLE
+    method: LIQUID CHROMATOGRAPHY MASS SPECTROMETRY
+    lower_limit: 0.1
+    upper_limit: 1000
+    time_point: PRE-DOSE
+    time_point_number: 0
+    elapsed_time: PT0H
+    time_point_reference: MOST RECENT DOSE
+    evaluation_interval: PT0H
+  - group_identifier: PK-PROFILE-01
+    reference_identifier: PK-SPEC-02
+    code: METABPL
+    name: DRUG A METABOLITE PLASMA CONCENTRATION
+    category: ANALYTE
+    subcategory: METABOLITE
+    original_result: "4.2"
+    unit: ng/mL
+    standardized_result: "4.2"
+    standardized_numeric_result: 4.2
+    status: null
+    reason_not_done: null
+    vendor: CENTRAL BIOANALYTICAL LABORATORY
+    specimen: PLASMA
+    specimen_condition: ACCEPTABLE
+    method: LIQUID CHROMATOGRAPHY MASS SPECTROMETRY
+    lower_limit: 0.05
+    upper_limit: 500
+    time_point: 2 HOURS POST-DOSE
+    time_point_number: 2
+    elapsed_time: PT2H
+    time_point_reference: MOST RECENT DOSE
+    evaluation_interval: PT1H
+  - group_identifier: PK-COLLECT-01
+    reference_identifier: PK-SPEC-03
+    code: URINVOL
+    name: URINE COLLECTION VOLUME
+    category: SPECIMEN PROPERTY
+    subcategory: URINE COLLECTION
+    original_result: "450"
+    unit: mL
+    standardized_result: "450"
+    standardized_numeric_result: 450
+    status: null
+    reason_not_done: null
+    vendor: CENTRAL BIOANALYTICAL LABORATORY
+    specimen: URINE
+    specimen_condition: ACCEPTABLE
+    method: VOLUMETRIC MEASUREMENT
+    lower_limit: null
+    upper_limit: null
+    time_point: 6-HOUR COLLECTION
+    time_point_number: 6
+    elapsed_time: PT6H
+    time_point_reference: COLLECTION START
+    evaluation_interval: PT6H

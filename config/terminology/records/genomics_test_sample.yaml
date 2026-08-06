@@ -1,0 +1,88 @@
+version: sample-genomics-tests-v1
+source: representative configurable genomics-test terminology
+
+records:
+  - device_identifier: NGS-PANEL-01
+    group_identifier: VARIANT-GRP-01
+    reference_identifier: SPECIMEN-GF-01
+    code: VARFREQ
+    name: VARIANT ALLELE FREQUENCY
+    detail: VARIANT ALLELE FRACTION
+    category: GENOMIC VARIANT ANALYSIS
+    subcategory: SINGLE NUCLEOTIDE VARIANT
+    original_result: "0.42"
+    original_unit: "1"
+    standardized_result: "0.42"
+    standardized_numeric_result: 0.42
+    standardized_unit: "1"
+    result_category: DETECTED
+    inheritance: SOMATIC VARIATION
+    genome_reference: GRCh38
+    chromosome: "17"
+    genomic_symbol: BRCA1
+    genomic_symbol_type: GENE WITH PROTEIN PRODUCT
+    genetic_location: "43071077"
+    sequence_identifier: ENST00000357654
+    published_variant_identifier: rs80357906
+    external_file_path: analysis/run-001/brca1-variant.vcf
+    vendor: GENOMICS CORE LABORATORY
+    specimen: DNA
+    method: NEXT-GENERATION SEQUENCING
+    run_identifier: RUN-GF-001
+    analysis_method: VARIANT CALLING
+  - device_identifier: NGS-PANEL-02
+    group_identifier: COVERAGE-GRP-01
+    reference_identifier: SPECIMEN-GF-02
+    code: READDPTH
+    name: SEQUENCING READ DEPTH
+    detail: TARGET REGION READ DEPTH
+    category: SEQUENCING QUALITY
+    subcategory: COVERAGE
+    original_result: "850"
+    original_unit: reads
+    standardized_result: "850"
+    standardized_numeric_result: 850
+    standardized_unit: reads
+    result_category: ADEQUATE
+    inheritance: GERMLINE VARIATION
+    genome_reference: GRCh38
+    chromosome: "7"
+    genomic_symbol: EGFR
+    genomic_symbol_type: GENE WITH PROTEIN PRODUCT
+    genetic_location: "55181378"
+    sequence_identifier: ENST00000275493
+    published_variant_identifier: rs121434568
+    external_file_path: analysis/run-002/egfr-coverage.tsv
+    vendor: GENOMICS CORE LABORATORY
+    specimen: DNA
+    method: TARGETED SEQUENCING
+    run_identifier: RUN-GF-002
+    analysis_method: COVERAGE ANALYSIS
+  - device_identifier: CNV-ASSAY-01
+    group_identifier: COPY-GRP-01
+    reference_identifier: SPECIMEN-GF-03
+    code: COPYNUM
+    name: GENE COPY NUMBER
+    detail: ESTIMATED GENE COPY NUMBER
+    category: COPY NUMBER ANALYSIS
+    subcategory: COPY NUMBER VARIATION
+    original_result: "3"
+    original_unit: copies
+    standardized_result: "3"
+    standardized_numeric_result: 3
+    standardized_unit: copies
+    result_category: GAIN
+    inheritance: SOMATIC VARIATION
+    genome_reference: GRCh38
+    chromosome: "12"
+    genomic_symbol: MDM2
+    genomic_symbol_type: GENE WITH PROTEIN PRODUCT
+    genetic_location: "68808172"
+    sequence_identifier: ENST00000258149
+    published_variant_identifier: nsv823469
+    external_file_path: analysis/run-003/mdm2-copy-number.tsv
+    vendor: MOLECULAR DIAGNOSTICS LABORATORY
+    specimen: DNA
+    method: DIGITAL PCR
+    run_identifier: RUN-GF-003
+    analysis_method: COPY NUMBER ANALYSIS

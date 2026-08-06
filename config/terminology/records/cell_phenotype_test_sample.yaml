@@ -1,0 +1,52 @@
+version: sample-cell-phenotype-tests-v1
+source: representative configurable cell-phenotype terminology
+
+records:
+  - code: NKCELLS
+    name: NATURAL KILLER CELLS
+    sublineage_markers: CD3-CD16+CD56+
+    cell_state_markers: CD69+
+    marker_string: CD45+CD3-CD16+CD56+
+    category: IMMUNOPHENOTYPING
+    original_result: "315"
+    standardized_result: "315"
+    standardized_numeric_result: 315
+    unit: 10^6/L
+    result_scale: QUANTITATIVE
+    result_type: NUMBER CONCENTRATION
+    vendor: CELLULAR IMMUNOLOGY LABORATORY
+    loinc: 81120-0
+    specimen: WHOLE BLOOD
+    method: FLOW CYTOMETRY
+  - code: MONOCYTE
+    name: MONOCYTES
+    sublineage_markers: CD14+CD16-
+    cell_state_markers: HLA-DR+
+    marker_string: CD45+CD14+CD16-
+    category: IMMUNOPHENOTYPING
+    original_result: "12.4"
+    standardized_result: "12.4"
+    standardized_numeric_result: 12.4
+    unit: "%"
+    result_scale: QUANTITATIVE
+    result_type: NUMBER FRACTION
+    vendor: CELLULAR IMMUNOLOGY LABORATORY
+    loinc: 5905-5
+    specimen: WHOLE BLOOD
+    method: FLOW CYTOMETRY
+  - code: TREG
+    name: REGULATORY T LYMPHOCYTES
+    sublineage_markers: CD4+CD25+FOXP3+
+    cell_state_markers: CD127LOW
+    marker_string: CD45+CD3+CD4+CD25+FOXP3+
+    category: IMMUNOPHENOTYPING
+    original_result: "7.8"
+    standardized_result: "7.8"
+    standardized_numeric_result: 7.8
+    unit: "%"
+    result_scale: QUANTITATIVE
+    result_type: NUMBER FRACTION
+    vendor: CELLULAR IMMUNOLOGY LABORATORY
+    loinc: 89320-2
+    specimen: WHOLE BLOOD
+    method: FLOW CYTOMETRY

@@ -1,0 +1,34 @@
+version: sample-cardiovascular-tests-v1
+source: representative configurable cardiovascular-test terminology
+
+records:
+  - code: LVEF
+    name: LEFT VENTRICULAR EJECTION FRACTION
+    category: CARDIAC FUNCTION
+    subcategory: VENTRICULAR FUNCTION
+    original_result: "62"
+    standardized_result: "62"
+    standardized_numeric_result: 62
+    unit: "%"
+    location: LEFT VENTRICLE
+    method: TRANSTHORACIC ECHOCARDIOGRAPHY
+  - code: LVEDD
+    name: LEFT VENTRICULAR END DIASTOLIC DIAMETER
+    category: CARDIAC STRUCTURE
+    subcategory: VENTRICULAR DIMENSION
+    original_result: "4.8"
+    standardized_result: "4.8"
+    standardized_numeric_result: 4.8
+    unit: cm
+    location: LEFT VENTRICLE
+    method: TRANSTHORACIC ECHOCARDIOGRAPHY
+  - code: AVVMAX
+    name: AORTIC VALVE PEAK VELOCITY
+    category: VALVULAR FUNCTION
+    subcategory: AORTIC VALVE HEMODYNAMICS
+    original_result: "1.4"
+    standardized_result: "1.4"
+    standardized_numeric_result: 1.4
+    unit: m/s
+    location: AORTIC VALVE
+    method: DOPPLER ECHOCARDIOGRAPHY

@@ -1,0 +1,322 @@
+
+
+
+
+QS:
+  STUDYID:
+    label: Study Identifier
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 20
+
+  DOMAIN:
+    label: Domain Abbreviation
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: QS
+    length: 2
+
+  USUBJID:
+    label: Unique Subject Identifier
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 40
+
+  QSSEQ:
+    label: Sequence Number
+    role: Identifier
+    core: Req
+    data_type: Num
+    origin: Assigned
+    codelist: null
+    length: 8
+
+  QSGRPID:
+    label: Group ID
+    role: Identifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: QUESTIONNAIRE ITEM
+    length: 40
+
+  QSSPID:
+    label: Sponsor-Defined Identifier
+    role: Identifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 40
+
+  QSTESTCD:
+    label: Question Short Name
+    role: Topic
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: QUESTIONNAIRE ITEM
+    length: 8
+
+  QSTEST:
+    label: Question Name
+    role: Synonym Qualifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: QUESTIONNAIRE ITEM
+    length: 40
+
+  QSCAT:
+    label: Category of Question
+    role: Grouping Qualifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: QUESTIONNAIRE ITEM
+    length: 200
+
+  QSSCAT:
+    label: Subcategory for Question
+    role: Grouping Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: QUESTIONNAIRE ITEM
+    length: 200
+
+  QSORRES:
+    label: Finding in Original Units
+    role: Result Qualifier
+    core: Exp
+    data_type: Char
+    origin: CRF
+    codelist: QUESTIONNAIRE ITEM
+    length: 200
+
+
+  QSORRESU:
+    label: Original Units
+    role: Variable Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: QUESTIONNAIRE ITEM
+    length: 40
+
+  QSSTRESC:
+    label: Character Result/Finding in Std Format
+    role: Result Qualifier
+    core: Exp
+    data_type: Char
+    origin: Derived
+    codelist: QUESTIONNAIRE ITEM
+    length: 200
+
+  QSSTRESN:
+    label: Numeric Finding in Standard Units
+    role: Result Qualifier
+    core: Perm
+    data_type: Num
+    origin: Derived
+    codelist: QUESTIONNAIRE ITEM
+    length: 8
+
+  QSSTRESU:
+    label: Standard Units
+    role: Variable Qualifier
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: QUESTIONNAIRE ITEM
+    length: 40
+
+  QSSTAT:
+    label: Completion Status
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: QUESTIONNAIRE ITEM
+    length: 20
+
+  QSREASND:
+    label: Reason Not Performed
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: QUESTIONNAIRE ITEM
+    length: 200
+
+  QSMETHOD:
+    label: Method of Test or Examination
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: QUESTIONNAIRE ITEM
+    length: 40
+
+  QSLOBXFL:
+    label: Last Observation Before Exposure Flag
+    role: Record Qualifier
+    core: Exp
+    data_type: Char
+    origin: Derived
+    codelist: NY
+    length: 1
+
+  QSBLFL:
+    label: Baseline Flag
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: NY
+    length: 1
+
+  QSDRVFL:
+    label: Derived Flag
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: NY
+    length: 1
+
+  VISITNUM:
+    label: Visit Number
+    role: Timing
+    core: Exp
+    data_type: Num
+    origin: Assigned
+    codelist: null
+    length: 8
+
+  VISIT:
+    label: Visit Name
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+
+  VISITDY:
+    label: Planned Study Day of Visit
+    role: Timing
+    core: Perm
+    data_type: Num
+    origin: Derived
+    codelist: null
+    length: 8
+
+  TAETORD:
+    label: Planned Order of Element within Arm
+    role: Timing
+    core: Perm
+    data_type: Num
+    origin: Assigned
+    codelist: null
+    length: 8
+
+  EPOCH:
+    label: Epoch
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: EPOCH
+    length: 40
+
+  QSDTC:
+    label: Date/Time of Finding
+    role: Timing
+    core: Exp
+    data_type: Char
+    origin: CRF
+    codelist: ISO 8601 datetime or interval
+    length: 19
+
+  QSDY:
+    label: Study Day of Finding
+    role: Timing
+    core: Perm
+    data_type: Num
+    origin: Derived
+    codelist: null
+    length: 8
+
+  QSTPT:
+    label: Planned Time Point Name
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: QUESTIONNAIRE ITEM
+    length: 200
+
+  QSTPTNUM:
+    label: Planned Time Point Number
+    role: Timing
+    core: Perm
+    data_type: Num
+    origin: Assigned
+    codelist: QUESTIONNAIRE ITEM
+    length: 8
+
+  QSELTM:
+    label: Planned Elapsed Time from Time Point Ref
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: QUESTIONNAIRE ITEM
+    length: 20
+
+
+  QSTPTREF:
+    label: Time Point Reference
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: QUESTIONNAIRE ITEM
+    length: 200
+
+  QSRFTDTC:
+    label: Date/Time of Reference Time Point
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: ISO 8601 datetime or interval
+    length: 19
+
+  QSEVLINT:
+    label: Evaluation Interval
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: QUESTIONNAIRE ITEM
+    length: 20
+
+  QSEVINTX:
+    label: Evaluation Interval Text
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: QUESTIONNAIRE ITEM
+    length: 200

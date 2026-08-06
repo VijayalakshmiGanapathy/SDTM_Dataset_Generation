@@ -1,0 +1,11 @@
+STUDYID,DOMAIN,MIDSTYPE,TMDEF,TMRPT
+CDISC001,TM,DIAGNOSIS,Initial confirmed diagnosis of the study disease,N
+CDISC001,TM,DISEASE RELAPSE,Recurrence of the study disease following a documented response,Y
+CDISC001,TM,PROGRESSION,Documented progression of the study disease under protocol criteria,Y
+CDISC001,TM,TREATMENT RESPONSE,Protocol-defined response of the study disease to treatment,Y
+CDISC001,TM,HOSPITALIZATION,Inpatient admission related to the study disease or its treatment,Y
+CDISC001,TM,DOSE INTERRUPTION,Temporary interruption of study treatment due to a clinical event,Y
+CDISC001,TM,SURGERY,Surgical intervention associated with the study disease,Y
+CDISC001,TM,TRANSPLANT,First transplant procedure associated with the study disease,N
+CDISC001,TM,DEATH,Death from any cause during study participation,N
+CDISC001,TM,STUDY COMPLETION,Completion of all protocol-defined study participation,N

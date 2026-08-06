@@ -1,8 +1,15 @@
+from pathlib import Path
+
 from pyshacl import validate
 
+from config.settings import reports_dir, shacl_input_path, ttl_file_path
+
 # Paths to your files
-data_file = "d:/git/edits/rules/Run1.ttl"
-shapes_file = "d:/git/edits/rules/SD0003.ttl"
+rule_id = "SD0002"
+data_file: Path = ttl_file_path(rule_id, "VALID")
+shapes_file: Path = shacl_input_path(rule_id)
+report_file: Path = reports_dir(rule_id) / "shacl_report.ttl"
+report_file.parent.mkdir(parents=True, exist_ok=True)
 
 # Validate the data file against the SHACL shapes file
 results = validate(
@@ -16,10 +23,10 @@ conforms, report_graph, report_text = results
 
 print("Conforms:", conforms)
 print("Report:\n", report_text)
-with open("shacl_report.ttl", "wb") as f:
+with report_file.open("wb") as f:
     f.write(report_graph)
 if hasattr(report_graph, 'serialize'):
-    with open("shacl_report.ttl", "wb") as f:
+    with report_file.open("wb") as f:
         f.write(report_graph.serialize(format="turtle"))
 
 # from pyshacl import validate

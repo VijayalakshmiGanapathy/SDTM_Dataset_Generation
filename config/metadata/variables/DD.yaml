@@ -1,0 +1,112 @@
+
+
+
+
+DD:
+  STUDYID:
+    label: Study Identifier
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  DOMAIN:
+    label: Domain Abbreviation
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: DD
+    length: 2
+
+  USUBJID:
+    label: Unique Subject Identifier
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  DDSEQ:
+    label: Sequence Number
+    role: Identifier
+    core: Req
+    data_type: Num
+    origin: Assigned
+    codelist: null
+    length: 8
+
+  DDTESTCD:
+    label: Death Detail Assessment Short Name
+    role: Topic
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: DEATH DETAIL TEST
+    length: 8
+
+  DDTEST:
+    label: Death Detail Assessment Name
+    role: Synonym Qualifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: DEATH DETAIL TEST
+    length: 40
+
+  DDORRES:
+    label: Result or Finding as Collected
+    role: Result Qualifier
+    core: Exp
+    data_type: Char
+    origin: CRF
+    codelist: DEATH DETAIL TEST
+    length: 200
+
+  DDSTRESC:
+    label: Character Result/Finding in Std Format
+    role: Result Qualifier
+    core: Exp
+    data_type: Char
+    origin: Derived
+    codelist: DEATH DETAIL TEST
+    length: 200
+
+  DDRESCAT:
+    label: Result Category
+    role: Variable Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: DEATH DETAIL TEST
+    length: 200
+
+  DDEVAL:
+    label: Evaluator
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: EVAL
+    length: 40
+
+  DDDTC:
+    label: Date/Time of Collection
+    role: Timing
+    core: Exp
+    data_type: Char
+    origin: CRF
+    codelist: ISO 8601 datetime or interval
+    length: 19
+
+  DDDY:
+    label: Study Day of Collection
+    role: Timing
+    core: Perm
+    data_type: Num
+    origin: Derived
+    codelist: null
+    length: 8

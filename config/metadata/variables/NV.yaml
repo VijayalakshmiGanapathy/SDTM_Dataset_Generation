@@ -1,0 +1,383 @@
+
+
+
+
+NV:
+  STUDYID:
+    label: Study Identifier
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 20
+
+  DOMAIN:
+    label: Domain Abbreviation
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: NV
+    length: 2
+
+  USUBJID:
+    label: Unique Subject Identifier
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 40
+
+  FOCID:
+    label: Focus of Study-Specific Interest
+    role: Identifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: NERVOUS SYSTEM TEST
+    length: 40
+
+  NVSEQ:
+    label: Sequence Number
+    role: Identifier
+    core: Req
+    data_type: Num
+    origin: Assigned
+    codelist: null
+    length: 8
+
+  NVGRPID:
+    label: Group ID
+    role: Identifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: NERVOUS SYSTEM TEST
+    length: 40
+
+  NVREFID:
+    label: Reference ID
+    role: Identifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: NERVOUS SYSTEM TEST
+    length: 40
+
+  NVSPID:
+    label: Sponsor-Defined Identifier
+    role: Identifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 40
+
+  NVLNKID:
+    label: Link ID
+    role: Identifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: NERVOUS SYSTEM TEST
+    length: 40
+
+  NVLNKGRP:
+    label: Link Group
+    role: Identifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: NERVOUS SYSTEM TEST
+    length: 40
+
+  NVTESTCD:
+    label: Short Name of Nervous System Test
+    role: Topic
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: NERVOUS SYSTEM TEST
+    length: 8
+
+  NVTEST:
+    label: Name of Nervous System Test
+    role: Synonym Qualifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: NERVOUS SYSTEM TEST
+    length: 40
+
+  NVCAT:
+    label: Category for Nervous System Test
+    role: Grouping Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: NERVOUS SYSTEM TEST
+    length: 200
+
+  NVSCAT:
+    label: Subcategory for Nervous System Test
+    role: Grouping Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: NERVOUS SYSTEM TEST
+    length: 200
+
+  NVORRES:
+    label: Result or Finding in Original Units
+    role: Result Qualifier
+    core: Exp
+    data_type: Char
+    origin: CRF
+    codelist: NERVOUS SYSTEM TEST
+    length: 200
+
+  NVORRESU:
+    label: Original Units
+    role: Variable Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: NERVOUS SYSTEM TEST
+    length: 40
+
+  NVSTRESC:
+    label: Character Result/Finding in Std Format
+    role: Result Qualifier
+    core: Exp
+    data_type: Char
+    origin: Derived
+    codelist: NERVOUS SYSTEM TEST
+    length: 200
+
+  NVSTRESN:
+    label: Numeric Result/Finding in Standard Units
+    role: Result Qualifier
+    core: Perm
+    data_type: Num
+    origin: Derived
+    codelist: NERVOUS SYSTEM TEST
+    length: 8
+
+  NVSTRESU:
+    label: Standard Units
+    role: Variable Qualifier
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: NERVOUS SYSTEM TEST
+    length: 40
+
+  NVSTAT:
+    label: Completion Status
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: ND
+    length: 20
+
+  NVREASND:
+    label: Reason Not Done
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: null
+    length: 200
+
+  NVLOC:
+    label: Location Used for the Measurement
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: NERVOUS SYSTEM TEST
+    length: 40
+
+  NVLAT:
+    label: Laterality
+    role: Variable Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: NERVOUS SYSTEM TEST
+    length: 20
+
+  NVDIR:
+    label: Directionality
+    role: Variable Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: NERVOUS SYSTEM TEST
+    length: 20
+
+  NVMETHOD:
+    label: Method of Test or Examination
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: CRF
+    codelist: NERVOUS SYSTEM TEST
+    length: 40
+
+  NVLOBXFL:
+    label: Last Observation Before Exposure Flag
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: NY
+    length: 1
+
+  NVBLFL:
+    label: Baseline Flag
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: NY
+    length: 1
+
+  NVDRVFL:
+    label: Derived Flag
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: Derived
+    codelist: NY
+    length: 1
+
+  NVEVAL:
+    label: Evaluator
+    role: Record Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: EVAL
+    length: 40
+
+  NVEVALID:
+    label: Evaluator Identifier
+    role: Variable Qualifier
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: MEDEVAL
+    length: 40
+
+  VISITNUM:
+    label: Visit Number
+    role: Timing
+    core: Exp
+    data_type: Num
+    origin: Assigned
+    codelist: null
+    length: 8
+
+  VISIT:
+    label: Visit Name
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  VISITDY:
+    label: Planned Study Day of Visit
+    role: Timing
+    core: Perm
+    data_type: Num
+    origin: Derived
+    codelist: null
+    length: 8
+
+  TAETORD:
+    label: Planned Order of Element within Arm
+    role: Timing
+    core: Perm
+    data_type: Num
+    origin: Assigned
+    codelist: null
+    length: 8
+
+  EPOCH:
+    label: Epoch
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: EPOCH
+    length: 40
+
+  NVDTC:
+    label: Date/Time of Collection
+    role: Timing
+    core: Exp
+    data_type: Char
+    origin: CRF
+    codelist: ISO 8601 datetime or interval
+    length: 19
+
+  NVDY:
+    label: Study Day of Visit/Collection/Exam
+    role: Timing
+    core: Perm
+    data_type: Num
+    origin: Derived
+    codelist: null
+    length: 8
+
+  NVTPT:
+    label: Planned Time Point Name
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  NVTPTNUM:
+    label: Planned Time Point Number
+    role: Timing
+    core: Perm
+    data_type: Num
+    origin: Assigned
+    codelist: null
+    length: 8
+
+  NVELTM:
+    label: Planned Elapsed Time from Time Point Ref
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: ISO 8601 duration
+    length: 20
+
+  NVTPTREF:
+    label: Time Point Reference
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 200
+
+  NVRFTDTC:
+    label: Date/Time of Reference Time Point
+    role: Timing
+    core: Perm
+    data_type: Char
+    origin: Assigned
+    codelist: ISO 8601 datetime or interval
+    length: 19
+

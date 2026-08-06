@@ -1,0 +1,55 @@
+version: sample-nervous-system-tests-v1
+source: representative configurable nervous-system imaging terminology
+
+records:
+  - focus_identifier: BRAIN-IMAGING
+    group_identifier: PERF-GRP-01
+    reference_identifier: NV-SCAN-01
+    link_identifier: IMAGE-SERIES-01
+    link_group: MRI-SESSION-01
+    code: CERBFLOW
+    name: CEREBRAL BLOOD FLOW
+    category: NEUROIMAGING
+    subcategory: PERFUSION IMAGING
+    original_result: "52"
+    unit: mL/100g/min
+    standardized_result: "52"
+    standardized_numeric_result: 52
+    location: CEREBRAL CORTEX
+    laterality: LEFT
+    directionality: ANTERIOR
+    method: ARTERIAL SPIN LABELING MRI
+  - focus_identifier: BRAIN-IMAGING
+    group_identifier: DIFF-GRP-01
+    reference_identifier: NV-SCAN-02
+    link_identifier: IMAGE-SERIES-02
+    link_group: MRI-SESSION-01
+    code: ADCMEAN
+    name: MEAN APPARENT DIFFUSION COEFFICIENT
+    category: NEUROIMAGING
+    subcategory: DIFFUSION IMAGING
+    original_result: "0.82"
+    unit: mm2/s
+    standardized_result: "0.82"
+    standardized_numeric_result: 0.82
+    location: CEREBRAL WHITE MATTER
+    laterality: RIGHT
+    directionality: POSTERIOR
+    method: DIFFUSION-WEIGHTED MRI
+  - focus_identifier: BRAIN-IMAGING
+    group_identifier: VOL-GRP-01
+    reference_identifier: NV-SCAN-03
+    link_identifier: IMAGE-SERIES-03
+    link_group: MRI-SESSION-02
+    code: HIPVOL
+    name: HIPPOCAMPAL VOLUME
+    category: NEUROIMAGING
+    subcategory: STRUCTURAL IMAGING
+    original_result: "3.6"
+    unit: cm3
+    standardized_result: "3.6"
+    standardized_numeric_result: 3.6
+    location: HIPPOCAMPUS
+    laterality: LEFT
+    directionality: POSTERIOR
+    method: STRUCTURAL MRI

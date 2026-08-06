@@ -1,0 +1,49 @@
+
+
+
+
+TM:
+  STUDYID:
+    label: Study Identifier
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: null
+    length: 20
+
+  DOMAIN:
+    label: Domain Abbreviation
+    role: Identifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: TM
+    length: 2
+
+  MIDSTYPE:
+    label: Disease Milestone Type
+    role: Topic
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: TRIAL MILESTONE DEFINITION
+    length: 40
+
+  TMDEF:
+    label: Disease Milestone Definition
+    role: Variable Qualifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: TRIAL MILESTONE DEFINITION
+    length: 200
+
+  TMRPT:
+    label: Disease Milestone Repetition Indicator
+    role: Record Qualifier
+    core: Req
+    data_type: Char
+    origin: Assigned
+    codelist: TRIAL MILESTONE DEFINITION
+    length: 1

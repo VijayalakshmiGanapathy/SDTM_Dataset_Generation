@@ -1,0 +1,22 @@
+version: sample-inclusion-exclusion-criteria-v1
+source: representative configurable eligibility-criterion terminology
+
+records:
+  - code: INCL02
+    name: SUBJECT HAS ADEQUATE ORGAN FUNCTION FOR STUDY PARTICIPATION
+    category: INCLUSION
+    subcategory: BASELINE ELIGIBILITY
+    original_result: N
+    standardized_result: N
+  - code: EXCL03
+    name: SUBJECT HAS CLINICALLY SIGNIFICANT CARDIOVASCULAR DISEASE
+    category: EXCLUSION
+    subcategory: MEDICAL CONDITION
+    original_result: Y
+    standardized_result: Y
+  - code: EXCL06
+    name: SUBJECT REQUIRES PROHIBITED CONCOMITANT THERAPY
+    category: EXCLUSION
+    subcategory: CONCOMITANT THERAPY
+    original_result: Y
+    standardized_result: Y

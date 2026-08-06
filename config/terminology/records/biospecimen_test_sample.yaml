@@ -1,0 +1,34 @@
+version: sample-biospecimen-tests-v1
+source: representative configurable biospecimen-test terminology
+
+records:
+  - code: DNAQUANT
+    name: DNA CONCENTRATION
+    category: MOLECULAR QUALITY CONTROL
+    original_result: "42.5"
+    standardized_result: "42.5"
+    standardized_numeric_result: 42.5
+    unit: ng/uL
+    vendor: GENOMICS CORE LABORATORY
+    specimen: DNA
+    method: FLUOROMETRY
+  - code: DNAPURTY
+    name: DNA PURITY RATIO
+    category: MOLECULAR QUALITY CONTROL
+    original_result: "1.86"
+    standardized_result: "1.86"
+    standardized_numeric_result: 1.86
+    unit: ratio
+    vendor: GENOMICS CORE LABORATORY
+    specimen: DNA
+    method: SPECTROPHOTOMETRY
+  - code: LIBINTEG
+    name: LIBRARY INTEGRITY SCORE
+    category: SEQUENCING QUALITY CONTROL
+    original_result: "8.7"
+    standardized_result: "8.7"
+    standardized_numeric_result: 8.7
+    unit: score
+    vendor: MOLECULAR ANALYTICS LABORATORY
+    specimen: NUCLEIC ACID LIBRARY
+    method: ELECTROPHORESIS

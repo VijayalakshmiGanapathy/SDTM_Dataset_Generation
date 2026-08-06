@@ -1,0 +1,116 @@
+version: sample-physical-examinations-v1
+source: representative configurable physical-examination terminology
+
+records:
+  - group_identifier: PE-SYSTEMS-01
+    code: GENAPPR
+    name: GENERAL APPEARANCE
+    modified_term: GENERAL APPEARANCE
+    category: PHYSICAL EXAMINATION
+    subcategory: GENERAL
+    body_system: GENERAL APPEARANCE
+    original_result: NORMAL
+    original_unit: null
+    standardized_result: NORMAL
+    status: null
+    reason_not_examined: null
+    location: BODY
+    laterality: null
+    method: OBSERVATION
+    evaluator: INVESTIGATOR
+  - group_identifier: PE-SYSTEMS-01
+    code: ABDOMEX
+    name: ABDOMINAL EXAMINATION
+    modified_term: ABDOMINAL EXAMINATION
+    category: PHYSICAL EXAMINATION
+    subcategory: BODY SYSTEM
+    body_system: GASTROINTESTINAL SYSTEM
+    original_result: NORMAL
+    original_unit: null
+    standardized_result: NORMAL
+    status: null
+    reason_not_examined: null
+    location: ABDOMEN
+    laterality: null
+    method: PALPATION
+    evaluator: INVESTIGATOR
+  - group_identifier: PE-SYSTEMS-01
+    code: CARDIAC
+    name: CARDIAC EXAMINATION
+    modified_term: CARDIAC EXAMINATION
+    category: PHYSICAL EXAMINATION
+    subcategory: BODY SYSTEM
+    body_system: CARDIOVASCULAR SYSTEM
+    original_result: NORMAL
+    original_unit: null
+    standardized_result: NORMAL
+    status: null
+    reason_not_examined: null
+    location: CHEST
+    laterality: null
+    method: AUSCULTATION
+    evaluator: INVESTIGATOR
+  - group_identifier: PE-SYSTEMS-01
+    code: PULMONAR
+    name: PULMONARY EXAMINATION
+    modified_term: PULMONARY EXAMINATION
+    category: PHYSICAL EXAMINATION
+    subcategory: BODY SYSTEM
+    body_system: RESPIRATORY SYSTEM
+    original_result: CLEAR BREATH SOUNDS
+    original_unit: null
+    standardized_result: NORMAL
+    status: null
+    reason_not_examined: null
+    location: CHEST
+    laterality: BILATERAL
+    method: AUSCULTATION
+    evaluator: INVESTIGATOR
+  - group_identifier: PE-SYSTEMS-02
+    code: NEUROEX
+    name: NEUROLOGICAL EXAMINATION
+    modified_term: NEUROLOGICAL EXAMINATION
+    category: PHYSICAL EXAMINATION
+    subcategory: BODY SYSTEM
+    body_system: NERVOUS SYSTEM
+    original_result: NORMAL
+    original_unit: null
+    standardized_result: NORMAL
+    status: null
+    reason_not_examined: null
+    location: HEAD
+    laterality: null
+    method: NEUROLOGICAL EXAMINATION
+    evaluator: INVESTIGATOR
+  - group_identifier: PE-SYSTEMS-02
+    code: SKINEX
+    name: SKIN EXAMINATION
+    modified_term: SKIN EXAMINATION
+    category: PHYSICAL EXAMINATION
+    subcategory: BODY SYSTEM
+    body_system: SKIN AND SUBCUTANEOUS TISSUE
+    original_result: ERYTHEMATOUS RASH
+    original_unit: null
+    standardized_result: ABNORMAL
+    status: null
+    reason_not_examined: null
+    location: ARM
+    laterality: RIGHT
+    method: INSPECTION
+    evaluator: INVESTIGATOR
+  - group_identifier: PE-SYSTEMS-02
+    code: MSKEX
+    name: MUSCULOSKELETAL EXAMINATION
+    modified_term: MUSCULOSKELETAL EXAMINATION
+    category: PHYSICAL EXAMINATION
+    subcategory: BODY SYSTEM
+    body_system: MUSCULOSKELETAL SYSTEM
+    original_result: REDUCED SHOULDER RANGE OF MOTION
+    original_unit: null
+    standardized_result: ABNORMAL
+    status: null
+    reason_not_examined: null
+    location: SHOULDER
+    laterality: LEFT
+    method: PHYSICAL EXAMINATION
+    evaluator: INVESTIGATOR

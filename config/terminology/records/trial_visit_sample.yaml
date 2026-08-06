@@ -1,0 +1,14 @@
+version: sample-trial-visits-v1
+source: configurable arm-specific trial visits aligned with study configuration
+
+records:
+  - {visit_number: 1, visit: Screening, visit_day: -14, arm_code: A, arm: XYZ-001 100mg, start_rule: STUDY DAY -14 SCREENING PROCEDURES BEGIN, end_rule: SCREENING PROCEDURES ARE COMPLETED}
+  - {visit_number: 2, visit: Baseline, visit_day: 1, arm_code: A, arm: XYZ-001 100mg, start_rule: STUDY DAY 1 BASELINE PROCEDURES BEGIN, end_rule: BASELINE PROCEDURES ARE COMPLETED}
+  - {visit_number: 5, visit: Week 4, visit_day: 29, arm_code: A, arm: XYZ-001 100mg, start_rule: STUDY DAY 29 VISIT PROCEDURES BEGIN, end_rule: WEEK 4 PROCEDURES ARE COMPLETED}
+  - {visit_number: 7, visit: Follow-up, visit_day: 85, arm_code: A, arm: XYZ-001 100mg, start_rule: STUDY DAY 85 FOLLOW-UP PROCEDURES BEGIN, end_rule: FOLLOW-UP PROCEDURES ARE COMPLETED}
+  - {visit_number: 1, visit: Screening, visit_day: -14, arm_code: B, arm: XYZ-001 200mg, start_rule: STUDY DAY -14 SCREENING PROCEDURES BEGIN, end_rule: SCREENING PROCEDURES ARE COMPLETED}
+  - {visit_number: 2, visit: Baseline, visit_day: 1, arm_code: B, arm: XYZ-001 200mg, start_rule: STUDY DAY 1 BASELINE PROCEDURES BEGIN, end_rule: BASELINE PROCEDURES ARE COMPLETED}
+  - {visit_number: 5, visit: Week 4, visit_day: 29, arm_code: B, arm: XYZ-001 200mg, start_rule: STUDY DAY 29 VISIT PROCEDURES BEGIN, end_rule: WEEK 4 PROCEDURES ARE COMPLETED}
+  - {visit_number: 1, visit: Screening, visit_day: -14, arm_code: P, arm: Placebo, start_rule: STUDY DAY -14 SCREENING PROCEDURES BEGIN, end_rule: SCREENING PROCEDURES ARE COMPLETED}
+  - {visit_number: 2, visit: Baseline, visit_day: 1, arm_code: P, arm: Placebo, start_rule: STUDY DAY 1 BASELINE PROCEDURES BEGIN, end_rule: BASELINE PROCEDURES ARE COMPLETED}
+  - {visit_number: 5, visit: Week 4, visit_day: 29, arm_code: P, arm: Placebo, start_rule: STUDY DAY 29 VISIT PROCEDURES BEGIN, end_rule: WEEK 4 PROCEDURES ARE COMPLETED}

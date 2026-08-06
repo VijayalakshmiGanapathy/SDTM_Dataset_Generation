@@ -57,6 +57,7 @@ from .generators import (
     CodelistGenerator,
     DateGenerator,
     DateTimeGenerator,
+    DurationGenerator,
     IdentifierGenerator,
     NumberGenerator,
 )
@@ -66,6 +67,7 @@ _log = logging.getLogger(__name__)
 
 # Codelist value that marks ISO 8601 date/datetime variables in SDTMIG v3.4.
 _ISO8601_CODELIST = "ISO 8601 datetime or interval"
+_ISO8601_DURATION_CODELIST = "ISO 8601 duration"
 
 # Length threshold: datetime variables are 19 chars; date-only are 10 chars.
 _DATETIME_LENGTH = 19
@@ -86,6 +88,11 @@ def _is_datetime(v: SDTMVariable) -> bool:
 def _is_date(v: SDTMVariable) -> bool:
     """ISO 8601 date-only: same codelist but length is exactly 10."""
     return v.codelist == _ISO8601_CODELIST and v.length is not None and v.length == _DATE_LENGTH
+
+
+def _is_duration(v: SDTMVariable) -> bool:
+    """Identify ISO 8601 duration variables directly from their codelist metadata."""
+    return v.codelist == _ISO8601_DURATION_CODELIST
 
 
 def _has_codelist(v: SDTMVariable) -> bool:
@@ -115,6 +122,7 @@ class ValueFactory:
         number = NumberGenerator()
         datetime_gen = DateTimeGenerator()
         date_gen = DateGenerator()
+        duration_gen = DurationGenerator()
         char = CharGenerator()
 
         # Ordered registry: (predicate, generator, label).
@@ -124,6 +132,7 @@ class ValueFactory:
             (_is_identifier, identifier, "IdentifierGenerator"),
             (_is_datetime, datetime_gen, "DateTimeGenerator"),
             (_is_date, date_gen, "DateGenerator"),
+            (_is_duration, duration_gen, "DurationGenerator"),
             (_has_codelist, codelist, "CodelistGenerator"),
             (_is_numeric, number, "NumberGenerator"),
             (_is_char, char, "CharGenerator"),

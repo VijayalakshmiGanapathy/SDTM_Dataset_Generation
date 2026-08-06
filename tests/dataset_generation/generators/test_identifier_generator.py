@@ -53,6 +53,35 @@ class TestUsubjid:
         # width=4 → 4-digit padding
         assert result == "CDISC001-0001"
 
+    def test_configured_identifier_subject_schedule_supports_repeated_subjects(
+        self, gen, study_config
+    ):
+        study_config["generation"]["identifier_subject_schedule"] = {
+            "RELREC": [1, 1, 2, 2]
+        }
+        assert gen.generate(make_variable("USUBJID"), study_config, "RELREC", 2) == "CDISC001-0001"
+        assert gen.generate(make_variable("USUBJID"), study_config, "RELREC", 3) == "CDISC001-0002"
+
+    def test_invalid_identifier_subject_schedule_raises(self, gen, study_config):
+        study_config["generation"]["identifier_subject_schedule"] = {
+            "RELREC": [1, 0]
+        }
+        with pytest.raises(ConfigurationError, match="positive integer subject numbers"):
+            gen.generate(make_variable("USUBJID"), study_config, "RELREC", 2)
+
+
+class TestRelatedSubjectIdentifier:
+    def test_uses_configured_related_subject_schedule(self, gen, study_config):
+        study_config["generation"]["related_identifier_subject_schedule"] = {
+            "RELSUB": [2, 1]
+        }
+        assert gen.generate(make_variable("RSUBJID"), study_config, "RELSUB", 1) == "CDISC001-0002"
+        assert gen.generate(make_variable("RSUBJID"), study_config, "RELSUB", 2) == "CDISC001-0001"
+
+    def test_missing_related_subject_schedule_raises(self, gen, study_config):
+        with pytest.raises(ConfigurationError, match="related_identifier_subject_schedule"):
+            gen.generate(make_variable("RSUBJID"), study_config, "RELSUB", 1)
+
 
 class TestSubjid:
     def test_zero_padded(self, gen, study_config):

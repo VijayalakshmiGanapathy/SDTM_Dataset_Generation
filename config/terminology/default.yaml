@@ -1,64 +1,1179 @@
-SEX:
-  - M
-  - F
-  - U
-  - UNDIFFERENTIATED
+version: SDTMIG-3.4
 
-RACE:
-  - WHITE
-  - BLACK OR AFRICAN AMERICAN
-  - ASIAN
-  - AMERICAN INDIAN OR ALASKA NATIVE
-  - NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER
-  - MULTIPLE
-  - UNKNOWN
-  - NOT REPORTED
+# ``values`` is intentionally present only when the official terminology is
+# both finite and verified for the value domain used by this framework.
+# Entries without values are resolved by a future external provider, a generic
+# value generator, or study configuration according to their source.
+codelists:
+  
+  NY:
+    source: CDISC CT
+    codelist_code: C66742
+    values: ["Y", "N"]
+  SEX:
+    source: CDISC CT
+    codelist_code: C66731
+    values: [M, F, U, UNDIFFERENTIATED]
+  RACE:
+    source: CDISC CT
+    codelist_code: C74457
+    values:
+      - WHITE
+      - BLACK OR AFRICAN AMERICAN
+      - ASIAN
+      - AMERICAN INDIAN OR ALASKA NATIVE
+      - NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER
+      - MULTIPLE
+      - UNKNOWN
+      - NOT REPORTED
+  
+  AESEV:
+    source: CDISC CT
+    codelist_code: C66769
+    values: [MILD, MODERATE, SEVERE]
+  ACN:
+    source: CDISC CT
+    codelist_code: C66767
+    values:
+      - DOSE NOT CHANGED
+      - DOSE REDUCED
+      - DRUG INTERRUPTED
+      - DRUG WITHDRAWN
+      - NOT APPLICABLE
+      - UNKNOWN
+  OUT:
+    source: CDISC CT
+    codelist_code: C66768
+    values:
+      - RECOVERED/RESOLVED
+      - RECOVERED/RESOLVED WITH SEQUELAE
+      - RECOVERING/RESOLVING
+      - NOT RECOVERED/NOT RESOLVED
+      - FATAL
+      - UNKNOWN
+  EPOCH:
+    source: study_config
+    codelist_code: C99079
+    config_path: epochs
+  NCOMPLT | PROTMLST | OTHEVENT:
+    source: CDISC CT
+    values:
+      - ADVERSE EVENT
+      - COMPLETED
+      - DEATH
+      - INFORMED CONSENT OBTAINED
+      - LACK OF EFFICACY
+      - LOST TO FOLLOW-UP
+      - PHYSICIAN DECISION
+      - PREGNANCY
+      - PROTOCOL DEVIATION
+      - RANDOMIZED
+      - SCREEN FAILURE
+      - WITHDRAWAL BY SUBJECT
+  DSCAT:
+    source: CDISC CT
+    values:
+      - DISPOSITION EVENT
+      - PROTOCOL MILESTONE
+  DSSCAT:
+    source: sponsor terminology
+    values:
+      - STUDY PARTICIPATION
+  ISO 8601 datetime or interval:
+    source: generator
+  ISO 8601 duration:
+    source: generator
+  ISO 8601 duration or interval:
+    source: generator
+  ISO 21090 NullFlavor:
+    source: ISO 21090
+  
+  MedDRA:
+    source: MedDRA
+    records_file: records/meddra_sample.yaml
+    record_fields:
+      AELLT: llt
+      AELLTCD: llt_code
+      AEDECOD: pt
+      AEPTCD: pt_code
+      AEHLT: hlt
+      AEHLTCD: hlt_code
+      AEHLGT: hlgt
+      AEHLGTCD: hlgt_code
+      AEBODSYS: soc
+      AEBDSYCD: soc_code
+      AESOC: soc
+      AESOCCD: soc_code
+      MHDECOD: pt
+      MHBODSYS: soc
+      CETERM: llt
+      CEDECOD: pt
+      CEBODSYS: soc
+      HOTERM: llt
+      HODECOD: pt
+  LOINC:
+    source: LOINC
+  LOC:
+    source: CDISC CT
+    codelist_code: C74456
+    values: [ARM, BACK, CHEST, HEAD, LEG, OTHER]
+  DEACNDEV:
+    source: CDISC CT
+    codelist_code: C111110
+    values: [DEVICE REMOVED, DEVICE REPLACED, NOT APPLICABLE, UNKNOWN]
+  STENRF:
+    source: CDISC CT
+    codelist_code: C66728
+    values: [BEFORE, DURING, AFTER]
+  SU END REFERENCE:
+    source: CDISC CT
+    codelist_code: C66728
+    values: [BEFORE, DURING, DURING/AFTER, AFTER, ONGOING, U]
+  MHEDTTYP:
+    source: CDISC CT
+    codelist_code: C124301
+    values:
+      - CURRENT DISEASE PRESENTATION
+      - DIAGNOSIS
+      - DISEASE RELAPSE
+      - EPISODE
+      - EXACERBATION
+      - INITIAL DIAGNOSIS
+      - PROGRESSION
+      - SYMPTOM ONSET
+  CNTMODE:
+    source: CDISC CT
+    codelist_code: C171445
+    values:
+      - E-MAIL
+      - IN PERSON
+      - IVRS
+      - LETTER
+      - REMOTE AUDIO VIDEO
+      - REMOTE AUDIO
+      - SHIPMENT CONFIRMED BY SIGNATURE
+      - TELEPHONE CALL
+      - TEXT MESSAGE
+  DOMAIN:
+    source: CDISC CT
+    codelist_code: C66734
+    values: [DM, CO, SE, SM, SV, AG, CM, EC, EX, ML, PR, SU, AE, BE, CE, DS, DV, HO, MH, BS, CP, CV, DA, DD, EG, GF, IE, IS, LB, MB, MI, MK, MS, NV, OE, PC, PE, PP, FT, QS, RE, RP, RS, SC, SS, TR, TU, UR, VS, FA, SR, TA, TE, TI, TS, TV, TD, TM]
+  STUDY ELEMENT:
+    source: study design terminology
+    records_file: records/study_element_sample.yaml
+    record_fields:
+      ETCD: code
+      ELEMENT: name
+      EPOCH: epoch
+  STUDY MILESTONE:
+    source: study design terminology
+    records_file: records/study_milestone_sample.yaml
+    record_fields:
+      MIDS: identifier
+      MIDSTYPE: type
+  MEAL:
+    source: study meal terminology
+    records_file: records/meal_sample.yaml
+    record_fields:
+      MLTRT: treatment_name
+      MLCAT: category
+      MLSCAT: subcategory
+      MLDOSU: dose_unit
+      MLDOSFRM: dose_form
+  PROCEDURE AGENT:
+    source: representative agent terminology
+    records_file: records/procedure_agent_sample.yaml
+    record_fields:
+      AGTRT: reported_name
+      AGDECOD: standardized_name
+      AGCLAS: agent_class
+      AGCLASCD: agent_class_code
+  PROCEDUR:
+    source: procedure terminology
+    records_file: records/procedure_sample.yaml
+    record_fields:
+      PRTRT: reported_name
+      PRDECOD: standardized_name
+  SUBSTANCE USE:
+    source: substance-use terminology
+    records_file: records/substance_use_sample.yaml
+    record_fields:
+      SUTRT: reported_name
+      SUDECOD: standardized_name
+      SUCAT: category
+      SUSCAT: subcategory
+      SUCLAS: substance_class
+      SUCLASCD: class_code
+      SUDOSU: consumption_unit
+      SUDOSFRM: dose_form
+      SUDOSFRQ: frequency
+      SUROUTE: route
+  BIOSPECIMEN EVENT:
+    source: biospecimen-event terminology
+    records_file: records/biospecimen_event_sample.yaml
+    record_fields:
+      BETERM: reported_term
+      BEDECOD: standardized_term
+      BECAT: category
+      BESCAT: subcategory
+      BELOC: location
+      BEPARTY: accountable_party
+      BEPRTYID: party_identifier
+  BIOSPECIMEN TEST:
+    source: biospecimen-test terminology
+    records_file: records/biospecimen_test_sample.yaml
+    record_fields:
+      BSTESTCD: code
+      BSTEST: name
+      BSCAT: category
+      BSORRES: original_result
+      BSORRESU: unit
+      BSSTRESC: standardized_result
+      BSSTRESN: standardized_numeric_result
+      BSSTRESU: unit
+      BSNAM: vendor
+      BSSPEC: specimen
+      BSMETHOD: method
+  CELL PHENOTYPE TEST:
+    source: cell-phenotype terminology
+    records_file: records/cell_phenotype_test_sample.yaml
+    record_fields:
+      CPTESTCD: code
+      CPTEST: name
+      CPSBMRKS: sublineage_markers
+      CPCSMRKS: cell_state_markers
+      CPMRKSTR: marker_string
+      CPCAT: category
+      CPORRES: original_result
+      CPORRESU: unit
+      CPRESSCL: result_scale
+      CPRESTYP: result_type
+      CPSTRESC: standardized_result
+      CPSTRESN: standardized_numeric_result
+      CPSTRESU: unit
+      CPNAM: vendor
+      CPLOINC: loinc
+      CPSPEC: specimen
+      CPMETHOD: method
+  CARDIOVASCULAR TEST:
+    source: cardiovascular-test terminology
+    records_file: records/cardiovascular_test_sample.yaml
+    record_fields:
+      CVTESTCD: code
+      CVTEST: name
+      CVCAT: category
+      CVSCAT: subcategory
+      CVORRES: original_result
+      CVORRESU: unit
+      CVSTRESC: standardized_result
+      CVSTRESN: standardized_numeric_result
+      CVSTRESU: unit
+      CVLOC: location
+      CVMETHOD: method
+  DRUG ACCOUNTABILITY TEST:
+    source: drug-accountability terminology
+    records_file: records/drug_accountability_test_sample.yaml
+    record_fields:
+      DATESTCD: code
+      DATEST: name
+      DACAT: category
+      DASCAT: subcategory
+      DAORRES: original_result
+      DAORRESU: unit
+      DASTRESC: standardized_result
+      DASTRESN: standardized_numeric_result
+      DASTRESU: unit
+  DEATH DETAIL TEST:
+    source: death-detail terminology
+    records_file: records/death_detail_test_sample.yaml
+    record_fields:
+      DDTESTCD: code
+      DDTEST: name
+      DDORRES: original_result
+      DDSTRESC: standardized_result
+      DDRESCAT: result_category
+  ECG TEST:
+    source: electrocardiogram-test terminology
+    records_file: records/ecg_test_sample.yaml
+    record_fields:
+      EGTESTCD: code
+      EGTEST: name
+      EGCAT: category
+      EGSCAT: subcategory
+      EGORRES: original_result
+      EGORRESU: original_unit
+      EGSTRESC: standardized_result
+      EGSTRESN: standardized_numeric_result
+      EGSTRESU: standardized_unit
+      EGNAM: vendor
+      EGMETHOD: method
+      EGLEAD: lead
+  FUNCTIONAL TEST:
+    source: functional-test terminology
+    records_file: records/functional_test_sample.yaml
+    record_fields:
+      FTTESTCD: code
+      FTTEST: name
+      FTCAT: category
+      FTSCAT: subcategory
+      FTORRES: original_result
+      FTORRESU: unit
+      FTSTRESC: standardized_result
+      FTSTRESN: standardized_numeric_result
+      FTSTRESU: unit
+      FTNAM: vendor
+      FTMETHOD: method
+  GENOMICS TEST:
+    source: genomics-test terminology
+    records_file: records/genomics_test_sample.yaml
+    record_fields:
+      SPDEVID: device_identifier
+      GFGRPID: group_identifier
+      GFREFID: reference_identifier
+      GFTESTCD: code
+      GFTEST: name
+      GFTSTDTL: detail
+      GFCAT: category
+      GFSCAT: subcategory
+      GFORRES: original_result
+      GFORRESU: original_unit
+      GFSTRESC: standardized_result
+      GFSTRESN: standardized_numeric_result
+      GFSTRESU: standardized_unit
+      GFRESCAT: result_category
+      GFINHERT: inheritance
+      GFGENREF: genome_reference
+      GFCHROM: chromosome
+      GFSYM: genomic_symbol
+      GFSYMTYP: genomic_symbol_type
+      GFGENLOC: genetic_location
+      GFSEQID: sequence_identifier
+      GFPVRID: published_variant_identifier
+      GFXFN: external_file_path
+      GFNAM: vendor
+      GFSPEC: specimen
+      GFMETHOD: method
+      GFRUNID: run_identifier
+      GFANMETH: analysis_method
+  INCLUSION EXCLUSION CRITERION:
+    source: eligibility-criterion terminology
+    records_file: records/inclusion_exclusion_criterion_sample.yaml
+    record_fields:
+      IETESTCD: code
+      IETEST: name
+      IECAT: category
+      IESCAT: subcategory
+      IEORRES: original_result
+      IESTRESC: standardized_result
+  IMMUNOGENICITY TEST:
+    source: immunogenicity-test terminology
+    records_file: records/immunogenicity_test_sample.yaml
+    record_fields:
+      ISGRPID: group_identifier
+      ISREFID: reference_identifier
+      ISTESTCD: code
+      ISTEST: name
+      ISTSTCND: test_condition
+      ISBDAGNT: binding_agent
+      ISTSTOPO: operational_objective
+      ISTSTDTL: detail
+      ISCAT: category
+      ISSCAT: subcategory
+      ISORRES: original_result
+      ISORRESU: unit
+      ISORNRLO: original_lower_limit
+      ISORNRHI: original_upper_limit
+      ISSTRESC: standardized_result
+      ISSTRESN: standardized_numeric_result
+      ISSTRESU: unit
+      ISSTNRLO: standardized_lower_limit
+      ISSTNRHI: standardized_upper_limit
+      ISNAM: vendor
+      ISSPEC: specimen
+      ISSPCCND: specimen_condition
+      ISMETHOD: method
+  MICROBIOLOGY TEST:
+    source: microbiology-test terminology
+    records_file: records/microbiology_test_sample.yaml
+    record_fields:
+      MBGRPID: group_identifier
+      MBREFID: reference_identifier
+      MBTESTCD: code
+      MBTEST: name
+      MBTSTDTL: detail
+      MBCAT: category
+      MBSCAT: subcategory
+      MBORRES: original_result
+      MBORRESU: original_unit
+      MBSTRESC: standardized_result
+      MBSTRESN: standardized_numeric_result
+      MBSTRESU: standardized_unit
+      MBRESCAT: result_category
+      MBNAM: vendor
+      MBLOINC: loinc
+      MBSPEC: specimen
+      MBSPCCND: specimen_condition
+      MBLOC: location
+      MBLAT: laterality
+      MBDIR: directionality
+      MBMETHOD: method
+  MICROSCOPIC FINDING:
+    source: microscopic-finding terminology
+    records_file: records/microscopic_finding_sample.yaml
+    record_fields:
+      MIGRPID: group_identifier
+      MIREFID: reference_identifier
+      MITESTCD: code
+      MITEST: name
+      MITSTDTL: detail
+      MICAT: category
+      MISCAT: subcategory
+      MIORRES: original_result
+      MIORRESU: unit
+      MISTRESC: standardized_result
+      MISTRESN: standardized_numeric_result
+      MISTRESU: unit
+      MIRESCAT: result_category
+      MINAM: vendor
+      MISPEC: specimen
+      MISPCCND: specimen_condition
+      MILOC: location
+      MILAT: laterality
+      MIDIR: directionality
+      MIMETHOD: method
+  MUSCULOSKELETAL TEST:
+    source: musculoskeletal-test terminology
+    records_file: records/musculoskeletal_test_sample.yaml
+    record_fields:
+      MKGRPID: group_identifier
+      MKREFID: reference_identifier
+      MKTESTCD: code
+      MKTEST: name
+      MKCAT: category
+      MKSCAT: subcategory
+      MKPOS: position
+      MKORRES: original_result
+      MKORRESU: unit
+      MKSTRESC: standardized_result
+      MKSTRESN: standardized_numeric_result
+      MKSTRESU: unit
+      MKSTAT: status
+      MKREASND: reason_not_done
+      MKLOC: location
+      MKLAT: laterality
+      MKDIR: directionality
+      MKMETHOD: method
+  MICROBIOLOGY SUSCEPTIBILITY:
+    source: microbiology-susceptibility terminology
+    records_file: records/microbiology_susceptibility_sample.yaml
+    record_fields:
+      NHOID: organism_identifier
+      MSGRPID: group_identifier
+      MSREFID: reference_identifier
+      MSLNKID: link_identifier
+      MSTESTCD: code
+      MSTEST: name
+      MSAGENT: agent
+      MSCONC: agent_concentration
+      MSCONCU: agent_concentration_unit
+      MSTSTDTL: detail
+      MSCAT: category
+      MSSCAT: subcategory
+      MSORRES: original_result
+      MSORRESU: original_unit
+      MSSTRESC: standardized_result
+      MSSTRESN: standardized_numeric_result
+      MSSTRESU: standardized_unit
+      MSRESCAT: result_category
+      MSLOINC: loinc
+      MSNAM: vendor
+      MSSPEC: specimen
+      MSSPCCND: specimen_condition
+      MSLOC: location
+      MSLAT: laterality
+      MSDIR: directionality
+      MSMETHOD: method
+      MSANMETH: analysis_method
+  NERVOUS SYSTEM TEST:
+    source: nervous-system-test terminology
+    records_file: records/nervous_system_test_sample.yaml
+    record_fields:
+      FOCID: focus_identifier
+      NVGRPID: group_identifier
+      NVREFID: reference_identifier
+      NVLNKID: link_identifier
+      NVLNKGRP: link_group
+      NVTESTCD: code
+      NVTEST: name
+      NVCAT: category
+      NVSCAT: subcategory
+      NVORRES: original_result
+      NVORRESU: unit
+      NVSTRESC: standardized_result
+      NVSTRESN: standardized_numeric_result
+      NVSTRESU: unit
+      NVLOC: location
+      NVLAT: laterality
+      NVDIR: directionality
+      NVMETHOD: method
+  OPHTHALMIC TEST:
+    source: ophthalmic-test terminology
+    records_file: records/ophthalmic_test_sample.yaml
+    record_fields:
+      FOCID: focus_identifier
+      OEGRPID: group_identifier
+      OELNKID: link_identifier
+      OELNKGRP: link_group
+      OETESTCD: code
+      OETEST: name
+      OETSTDTL: detail
+      OECAT: category
+      OESCAT: subcategory
+      OEORRES: original_result
+      OEORRESU: original_unit
+      OEORNRLO: original_lower_limit
+      OEORNRHI: original_upper_limit
+      OESTRESC: standardized_result
+      OESTRESN: standardized_numeric_result
+      OESTRESU: standardized_unit
+      OESTNRLO: standardized_lower_limit
+      OESTNRHI: standardized_upper_limit
+      OESTNRC: standard_character_range
+      OENRIND: reference_indicator
+      OERESCAT: result_category
+      OESTAT: status
+      OEREASND: reason_not_done
+      OEXFN: external_file_path
+      OELOC: location
+      OELAT: laterality
+      OEDIR: directionality
+      OEPORTOT: portion
+      OEMETHOD: method
+      OEEVAL: evaluator
+      OEEVALID: evaluator_identifier
+  PHARMACOKINETIC CONCENTRATION:
+    source: pharmacokinetic-concentration terminology
+    records_file: records/pharmacokinetic_concentration_sample.yaml
+    record_fields:
+      PCGRPID: group_identifier
+      PCREFID: reference_identifier
+      PCTESTCD: code
+      PCTEST: name
+      PCCAT: category
+      PCSCAT: subcategory
+      PCORRES: original_result
+      PCORRESU: unit
+      PCSTRESC: standardized_result
+      PCSTRESN: standardized_numeric_result
+      PCSTRESU: unit
+      PCSTAT: status
+      PCREASND: reason_not_done
+      PCNAM: vendor
+      PCSPEC: specimen
+      PCSPCCND: specimen_condition
+      PCMETHOD: method
+      PCLLOQ: lower_limit
+      PCULOQ: upper_limit
+      PCTPT: time_point
+      PCTPTNUM: time_point_number
+      PCELTM: elapsed_time
+      PCTPTREF: time_point_reference
+      PCEVLINT: evaluation_interval
+  PHYSICAL EXAMINATION:
+    source: physical-examination terminology
+    records_file: records/physical_examination_sample.yaml
+    record_fields:
+      PEGRPID: group_identifier
+      PETESTCD: code
+      PETEST: name
+      PEMODIFY: modified_term
+      PECAT: category
+      PESCAT: subcategory
+      PEBODSYS: body_system
+      PEORRES: original_result
+      PEORRESU: original_unit
+      PESTRESC: standardized_result
+      PESTAT: status
+      PEREASND: reason_not_examined
+      PELOC: location
+      PELAT: laterality
+      PEMETHOD: method
+      PEEVAL: evaluator
+  PHARMACOKINETIC PARAMETER:
+    source: pharmacokinetic-parameter terminology
+    records_file: records/pharmacokinetic_parameter_sample.yaml
+    record_fields:
+      PPGRPID: group_identifier
+      PPTESTCD: code
+      PPTEST: name
+      PPCAT: category
+      PPSCAT: subcategory
+      PPORRES: original_result
+      PPORRESU: unit
+      PPSTRESC: standardized_result
+      PPSTRESN: standardized_numeric_result
+      PPSTRESU: unit
+      PPSTAT: status
+      PPREASND: reason_not_calculated
+      PPSPEC: specimen
+      PPANMETH: analysis_method
+      PPTPTREF: time_point_reference
+      PPSTINT: interval_start
+      PPENINT: interval_end
+  QUESTIONNAIRE ITEM:
+    source: questionnaire-item terminology
+    records_file: records/questionnaire_item_sample.yaml
+    record_fields:
+      QSGRPID: group_identifier
+      QSTESTCD: code
+      QSTEST: name
+      QSCAT: category
+      QSSCAT: subcategory
+      QSORRES: original_result
+      QSORRESU: original_unit
+      QSSTRESC: standardized_result
+      QSSTRESN: standardized_numeric_result
+      QSSTRESU: standardized_unit
+      QSSTAT: status
+      QSREASND: reason_not_performed
+      QSMETHOD: method
+      QSTPT: time_point
+      QSTPTNUM: time_point_number
+      QSELTM: elapsed_time
+      QSTPTREF: time_point_reference
+      QSEVLINT: evaluation_interval
+      QSEVINTX: evaluation_interval_text
+  RESPIRATORY TEST:
+    source: respiratory-test terminology
+    records_file: records/respiratory_test_sample.yaml
+    record_fields:
+      SPDEVID: device_identifier
+      REGRPID: group_identifier
+      REREFID: reference_identifier
+      RELNKID: link_identifier
+      RELNKGRP: link_group
+      RETESTCD: code
+      RETEST: name
+      RECAT: category
+      RESCAT: subcategory
+      REPOS: position
+      REORRES: original_result
+      REORRESU: unit
+      REORREF: original_reference
+      RESTRESC: standardized_result
+      RESTRESN: standardized_numeric_result
+      RESTRESU: standardized_unit
+      RESTREFC: standardized_reference
+      RESTREFN: standardized_numeric_reference
+      RESTAT: status
+      REREASND: reason_not_done
+      RELOC: location
+      RELAT: laterality
+      REDIR: directionality
+      REMETHOD: method
+      REEVAL: evaluator
+      REEVALID: evaluator_identifier
+      RETPT: time_point
+      RETPTNUM: time_point_number
+      REELTM: elapsed_time
+      RETPTREF: time_point_reference
+  REPRODUCTIVE TEST:
+    source: reproductive-test terminology
+    records_file: records/reproductive_test_sample.yaml
+    record_fields:
+      RPGRPID: group_identifier
+      RPREFID: reference_identifier
+      RPLNKID: link_identifier
+      RPLNKGRP: link_group
+      RPTESTCD: code
+      RPTEST: name
+      RPCAT: category
+      RPSCAT: subcategory
+      RPORRES: original_result
+      RPORRESU: unit
+      RPSTRESC: standardized_result
+      RPSTRESN: standardized_numeric_result
+      RPSTRESU: standardized_unit
+      RPSTAT: status
+      RPREASND: reason_not_done
+      RPDUR: duration
+      RPTPT: time_point
+      RPTPTNUM: time_point_number
+      RPELTM: elapsed_time
+      RPTPTREF: time_point_reference
+  RESPONSE ASSESSMENT:
+    source: response-assessment terminology
+    records_file: records/response_assessment_sample.yaml
+    record_fields:
+      RSGRPID: group_identifier
+      RSREFID: reference_identifier
+      RSLNKID: link_identifier
+      RSLNKGRP: link_group
+      RSTESTCD: code
+      RSTEST: name
+      RSCAT: category
+      RSSCAT: subcategory
+      RSORRES: original_result
+      RSORRESU: unit
+      RSSTRESC: standardized_result
+      RSSTRESN: standardized_numeric_result
+      RSSTRESU: standardized_unit
+      RSSTAT: status
+      RSREASND: reason_not_done
+      RSNAM: vendor
+      RSMETHOD: method
+      RSEVAL: evaluator
+      RSEVALID: evaluator_identifier
+      RSACPTFL: accepted_flag
+      RSTPT: time_point
+      RSTPTNUM: time_point_number
+      RSELTM: elapsed_time
+      RSTPTREF: time_point_reference
+      RSEVLINT: evaluation_interval
+      RSEVINTX: evaluation_interval_text
+      RSSTRTPT: start_relative
+      RSSTTPT: start_reference
+      RSENRTPT: end_relative
+      RSENTPT: end_reference
+  SUBJECT CHARACTERISTIC:
+    source: subject-characteristic terminology
+    records_file: records/subject_characteristic_sample.yaml
+    record_fields:
+      SCGRPID: group_identifier
+      SCTESTCD: code
+      SCTEST: name
+      SCCAT: category
+      SCSCAT: subcategory
+      SCORRES: original_result
+      SCORRESU: original_unit
+      SCSTRESC: standardized_result
+      SCSTRESN: standardized_numeric_result
+      SCSTRESU: standardized_unit
+      SCSTAT: status
+      SCREASND: reason_not_done
+  SUBJECT STATUS:
+    source: subject-status terminology
+    records_file: records/subject_status_sample.yaml
+    record_fields:
+      SSGRPID: group_identifier
+      SSTESTCD: code
+      SSTEST: name
+      SSCAT: category
+      SSSCAT: subcategory
+      SSORRES: original_result
+      SSSTRESC: standardized_result
+      SSSTAT: status
+      SSREASND: reason_not_done
+      SSEVAL: evaluator
+  TUMOR ASSESSMENT:
+    source: tumor-assessment terminology
+    records_file: records/tumor_assessment_sample.yaml
+    record_fields:
+      TRGRPID: group_identifier
+      TRREFID: reference_identifier
+      TRLNKID: link_identifier
+      TRLNKGRP: link_group
+      TRTESTCD: code
+      TRTEST: name
+      TRORRES: original_result
+      TRORRESU: original_unit
+      TRSTRESC: standardized_result
+      TRSTRESN: standardized_numeric_result
+      TRSTRESU: standardized_unit
+      TRSTAT: status
+      TRREASND: reason_not_done
+      TRNAM: vendor
+      TRMETHOD: method
+      TREVAL: evaluator
+      TREVALID: evaluator_identifier
+      TRACPTFL: accepted_flag
+  TUMOR IDENTIFICATION:
+    source: tumor-identification terminology
+    records_file: records/tumor_identification_sample.yaml
+    record_fields:
+      TUGRPID: group_identifier
+      TUREFID: reference_identifier
+      TULNKID: link_identifier
+      TULNKGRP: link_group
+      TUTESTCD: code
+      TUTEST: name
+      TUORRES: original_result
+      TUSTRESC: standardized_result
+      TUNAM: vendor
+      TULOC: location
+      TULAT: laterality
+      TUDIR: directionality
+      TUPORTOT: portion_totality
+      TUMETHOD: method
+      TUEVAL: evaluator
+      TUEVALID: evaluator_identifier
+      TUACPTFL: accepted_flag
+  URINARY TEST:
+    source: urinary-test terminology
+    records_file: records/urinary_test_sample.yaml
+    record_fields:
+      URGRPID: group_identifier
+      URREFID: reference_identifier
+      URLNKID: link_identifier
+      URLNKGRP: link_group
+      URTESTCD: code
+      URTEST: name
+      URTSTDTL: detail
+      URCAT: category
+      URSCAT: subcategory
+      URORRES: original_result
+      URORRESU: original_unit
+      URSTRESC: standardized_result
+      URSTRESN: standardized_numeric_result
+      URSTRESU: standardized_unit
+      URRESCAT: result_category
+      URSTAT: status
+      URREASND: reason_not_done
+      URLOC: location
+      URLAT: laterality
+      URDIR: directionality
+      URMETHOD: method
+      UREVAL: evaluator
+      UREVALID: evaluator_identifier
+      URTPT: time_point
+      URTPTNUM: time_point_number
+      URELTM: elapsed_time
+      URTPTREF: time_point_reference
+  FINDINGS ABOUT:
+    source: findings-about terminology
+    records_file: records/findings_about_sample.yaml
+    record_fields:
+      FAGRPID: group_identifier
+      FATESTCD: code
+      FATEST: name
+      FAOBJ: object
+      FACAT: category
+      FASCAT: subcategory
+      FAORRES: original_result
+      FAORRESU: original_unit
+      FASTRESC: standardized_result
+      FASTRESN: standardized_numeric_result
+      FASTRESU: standardized_unit
+      FASTAT: status
+      FAREASND: reason_not_done
+      FALOC: location
+      FALAT: laterality
+      FAEVAL: evaluator
+  SKIN RESPONSE:
+    source: skin-response terminology
+    records_file: records/skin_response_sample.yaml
+    record_fields:
+      SRGRPID: group_identifier
+      SRREFID: reference_identifier
+      SRTESTCD: code
+      SRTEST: name
+      SROBJ: object
+      SRCAT: category
+      SRSCAT: subcategory
+      SRORRES: original_result
+      SRORRESU: original_unit
+      SRSTRESC: standardized_result
+      SRSTRESN: standardized_numeric_result
+      SRSTRESU: standardized_unit
+      SRSTAT: status
+      SRREASND: reason_not_done
+      SRNAM: vendor
+      SRSPEC: specimen
+      SRLOC: location
+      SRLAT: laterality
+      SRMETHOD: method
+      SREVAL: evaluator
+      SRTPT: time_point
+      SRTPTNUM: time_point_number
+      SRELTM: elapsed_time
+      SRTPTREF: time_point_reference
+  TRIAL ARM:
+    source: trial-arm terminology
+    records_file: records/trial_arm_sample.yaml
+    record_fields:
+      ARMCD: arm_code
+      ARM: arm
+      TAETORD: element_order
+      ETCD: element_code
+      ELEMENT: element
+      TABRANCH: branch
+      TATRANS: transition
+      EPOCH: epoch
+  TRIAL ELEMENT:
+    source: trial-element terminology
+    records_file: records/trial_element_sample.yaml
+    record_fields:
+      ETCD: element_code
+      ELEMENT: element
+      TESTRL: start_rule
+      TEENRL: end_rule
+      TEDUR: duration
+  TRIAL ELIGIBILITY CRITERION:
+    source: trial-eligibility-criterion terminology
+    records_file: records/trial_eligibility_criterion_sample.yaml
+    record_fields:
+      IETESTCD: code
+      IETEST: name
+      IECAT: category
+      IESCAT: subcategory
+      TIRL: rule
+      TIVERS: protocol_version
+  TRIAL SUMMARY:
+    source: trial-summary terminology
+    records_file: records/trial_summary_sample.yaml
+    record_fields:
+      TSSEQ: sequence
+      TSGRPID: group_identifier
+      TSPARMCD: parameter_code
+      TSPARM: parameter
+      TSVAL: value
+      TSVALNF: null_flavor
+      TSVALCD: value_code
+      TSVCDREF: code_reference
+      TSVCDVER: code_version
+  TRIAL VISIT:
+    source: trial-visit terminology
+    records_file: records/trial_visit_sample.yaml
+    record_fields:
+      VISITNUM: visit_number
+      VISIT: visit
+      VISITDY: visit_day
+      ARMCD: arm_code
+      ARM: arm
+      TVSTRL: start_rule
+      TVENRL: end_rule
+  TRIAL DISEASE ASSESSMENT:
+    source: trial-disease-assessment terminology
+    records_file: records/trial_disease_assessment_sample.yaml
+    record_fields:
+      TDORDER: order
+      TDANCVAR: anchor_variable
+      TDSTOFF: start_offset
+      TDTGTPAI: target_interval
+      TDMINPAI: minimum_interval
+      TDMAXPAI: maximum_interval
+      TDNUMRPT: repeat_count
+  TRIAL MILESTONE DEFINITION:
+    source: trial-milestone-definition terminology
+    records_file: records/trial_milestone_definition_sample.yaml
+    record_fields:
+      MIDSTYPE: type
+      TMDEF: definition
+      TMRPT: repeating
+  RECORD RELATIONSHIP:
+    source: record-relationship configuration
+    records_file: records/record_relationship_sample.yaml
+    record_fields:
+      RDOMAIN: related_domain
+      IDVAR: identifying_variable
+      IDVARVAL: identifying_value
+      RELTYPE: relationship_type
+      RELID: relationship_identifier
+  SUBJECT RELATIONSHIP:
+    source: CDISC CT
+    codelist_code: C100130
+    records_file: records/subject_relationship_sample.yaml
+    record_fields:
+      POOLID: pool_identifier
+      SREL: relationship
+  SPECIMEN GENEALOGY:
+    source: CDISC CT
+    codelist_code: C78734; C111114
+    records_file: records/specimen_genealogy_sample.yaml
+    record_fields:
+      REFID: reference_identifier
+      SPEC: specimen
+      PARENT: parent_identifier
+      LEVEL: level
+  PROTOCOL DEVIATION:
+    source: protocol-deviation terminology
+    records_file: records/protocol_deviation_sample.yaml
+    record_fields:
+      DVTERM: reported_term
+      DVDECOD: standardized_term
+      DVCAT: category
+      DVSCAT: subcategory
+  EVAL:
+    source: CDISC CT
+    codelist_code: C78735
+    values:
+      - ADJUDICATION COMMITTEE
+      - CLINICAL RESEARCH ASSOCIATE
+      - CLINICAL STUDY SPONSOR
+      - HEALTH CARE PROFESSIONAL
+      - INDEPENDENT ASSESSOR
+      - INVESTIGATOR
+      - PRINCIPAL INVESTIGATOR
+      - RADIOLOGIST
+  MEDEVAL:
+    source: CDISC CT
+    codelist_code: C96777
+    values:
+      - ADJUDICATOR 1
+      - ADJUDICATOR 2
+      - CARDIOLOGIST 1
+      - CERTIFIED ASSESSOR 1
+      - CLINICAL PATHOLOGIST 1
+      - DERMATOLOGIST 1
+  ND:
+    source: CDISC CT
+    codelist_code: C66781
+    values: [NOT DONE]
+  SEVRS:
+    source: CDISC CT
+    codelist_code: C66769
+    values: [MILD, MODERATE, SEVERE]
+  HOCAT:
+    source: healthcare-encounter terminology
+    values: [HOSPITALIZATION, EMERGENCY ROOM VISIT, OUTPATIENT VISIT]
+  CELSTATE:
+    source: cell-state terminology
+    values: [ACTIVATED, RESTING, MEMORY, NAIVE]
+  UNIT:
+    source: CDISC CT
+    values: [mg, ug]
+  FRM:
+    source: CDISC CT
+    values: [TABLET, CAPSULE, SOLUTION, INHALATION]
+  FREQ:
+    source: CDISC CT
+    values: [QD, BID, TID, PRN]
+  ROUTE:
+    source: CDISC CT
+    values: [ORAL, RESPIRATORY (INHALATION)]
+  BRDGMOOD:
+    source: CDISC CT
+    codelist_code: C125923
+    values: [PERFORMED, SCHEDULED]
+  PORTOT:
+    source: CDISC CT
+    codelist_code: C99075
+    values: [ENTIRE, SINGLE, SEGMENT, MANY]
+  COLLECTED EXPOSURE:
+    source: study treatment terminology
+    records_file: records/collected_exposure_sample.yaml
+    record_fields:
+      ECTRT: treatment_name
+  LAT:
+    source: CDISC CT
+    codelist_code: C99073
+    values: [BILATERAL, CONTRALATERAL, IPSILATERAL, LATERAL, LEFT, RIGHT, UNILATERAL]
+  DIR:
+    source: CDISC CT
+    codelist_code: C99074
+    values: [ANTERIOR, LOWER, PROXIMAL, UPPER]
+  LBTESTCD:
+    source: laboratory terminology
+    records_file: records/laboratory_test_sample.yaml
+    record_fields:
+      LBTESTCD: code
+  LBTEST:
+    source: laboratory terminology
+    records_file: records/laboratory_test_sample.yaml
+    record_fields:
+      LBTEST: name
+  LBSTRESC:
+    source: laboratory terminology
+    records_file: records/laboratory_test_sample.yaml
+    record_fields:
+      LBSTRESC: standardized_result
+  LBLOINC:
+    source: laboratory terminology
+    records_file: records/laboratory_test_sample.yaml
+    record_fields:
+      LBLOINC: loinc
+  LBUNIT:
+    source: CDISC CT
+    values: [U/L, umol/L, mmol/L, g/L, 10^9/L]
+  TESTCOND:
+    source: CDISC CT
+    values: [FASTING, NON-FASTING]
+  TSTOPOBJ:
+    source: CDISC CT
+    values: [SCREENING, SAFETY MONITORING]
+  RSLSCLRS:
+    source: CDISC CT
+    values: [QUANTITATIVE, QUALITATIVE]
+  RESTYPRS:
+    source: CDISC CT
+    values: [ORIGINAL, STANDARDIZED]
+  COLSTYP:
+    source: CDISC CT
+    values: [INDIVIDUAL, SUMMARY]
+  NRIND:
+    source: CDISC CT
+    values: [LOW, NORMAL, HIGH, ABNORMAL]
+  SPECTYPE:
+    source: CDISC CT
+    values: [SERUM, PLASMA, WHOLE BLOOD]
+  SPECCOND:
+    source: CDISC CT
+    values: [NORMAL, HEMOLYZED]
+  METHOD:
+    source: CDISC CT
+    values: [AUTOMATED, MANUAL]
+  LBANMET:
+    source: CDISC CT
+    values: [SPECTROPHOTOMETRY, IMMUNOASSAY]
+  TSTMTHSN:
+    source: CDISC CT
+    values: [STANDARD, HIGH SENSITIVITY]
+  VSTESTCD:
+    source: vital-sign terminology
+    records_file: records/vital_sign_test_sample.yaml
+    record_fields:
+      VSTESTCD: code
+  VSTEST:
+    source: vital-sign terminology
+    records_file: records/vital_sign_test_sample.yaml
+    record_fields:
+      VSTEST: name
+  VSSTRESC:
+    source: vital-sign terminology
+    records_file: records/vital_sign_test_sample.yaml
+    record_fields:
+      VSSTRESC: standardized_result
+  VSRESU:
+    source: vital-sign terminology
+    records_file: records/vital_sign_test_sample.yaml
+    record_fields:
+      VSORRESU: unit
+      VSSTRESU: unit
+  POSITION:
+    source: CDISC CT
+    values: [SITTING, STANDING, SUPINE]
+  ARMNRS:
+    source: CDISC CT
+    codelist_code: null
+    values:
+      - NOT ASSIGNED
+      - SCREEN FAILURE
+      - NOT TREATED
 
-ETHNIC:
-  - HISPANIC OR LATINO
-  - NOT HISPANIC OR LATINO
-  - NOT REPORTED
-  - UNKNOWN
+  COUNTRY:
+    source: CDISC CT
+    codelist_code: null
+    values:
+      - USA
+      - IND
+      - GBR
+      - CAN
+      - AUS
 
-COUNTRY:
-  - USA
-  - GBR
-  - DEU
-  - FRA
-  - JPN
-  - CAN
-  - AUS
+  AGEU:
+    source: CDISC CT
+    codelist_code: null
+    values:
+      - YEARS
+      - MONTHS
+      - DAYS
 
-AGEU:
-  - YEARS
+  
 
-NY:
-  - Y
-  - N
-
-MedDRA:
-  - MEDDRA-TERM-1
-  - MEDDRA-TERM-2
-  - MEDDRA-TERM-3
-
-AESEV:
-  - MILD
-  - MODERATE
-  - SEVERE
-
-ACN:
-  - DOSE NOT CHANGED
-  - DRUG WITHDRAWN
-  - DOSE REDUCED
-
-DEACNDEV:
-  - NO ACTION
-  - DOSE REDUCED
-  - DRUG INTERRUPTED
-
-LOC:
-  - HEAD
-  - CHEST
-  - ABDOMEN
-
-
+  ETHNIC:
+    source: CDISC CT
+    codelist_code: null
+    values:
+      - HISPANIC OR LATINO
+      - NOT HISPANIC OR LATINO
+      - UNKNOWN

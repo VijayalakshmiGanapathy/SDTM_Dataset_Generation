@@ -1,0 +1,14 @@
+version: sample-trial-summary-v1
+source: configurable trial summary values aligned with study configuration
+
+records:
+  - {sequence: 1, group_identifier: null, parameter_code: ACTSUB, parameter: ACTUAL NUMBER OF SUBJECTS, value: "10", null_flavor: null, value_code: null, code_reference: null, code_version: null}
+  - {sequence: 2, group_identifier: AGE-RANGE, parameter_code: AGEMIN, parameter: PLANNED MINIMUM AGE OF SUBJECTS, value: P18Y, null_flavor: null, value_code: null, code_reference: null, code_version: null}
+  - {sequence: 3, group_identifier: AGE-RANGE, parameter_code: AGEMAX, parameter: PLANNED MAXIMUM AGE OF SUBJECTS, value: P75Y, null_flavor: null, value_code: null, code_reference: null, code_version: null}
+  - {sequence: 4, group_identifier: null, parameter_code: TPHASE, parameter: TRIAL PHASE CLASSIFICATION, value: PHASE III TRIAL, null_flavor: null, value_code: C15602, code_reference: CDISC CT, code_version: "2023-12-15"}
+  - {sequence: 5, group_identifier: null, parameter_code: INDIC, parameter: TRIAL DISEASE OR CONDITION INDICATION, value: METASTATIC COLORECTAL CANCER, null_flavor: null, value_code: null, code_reference: null, code_version: null}
+  - {sequence: 6, group_identifier: INTERVENTION, parameter_code: INTTYPE, parameter: INTERVENTION TYPE, value: DRUG, null_flavor: null, value_code: C1909, code_reference: CDISC CT, code_version: "2023-12-15"}
+  - {sequence: 7, group_identifier: INTERVENTION, parameter_code: INTMODEL, parameter: INTERVENTION MODEL, value: PARALLEL, null_flavor: null, value_code: C82639, code_reference: CDISC CT, code_version: "2023-12-15"}
+  - {sequence: 8, group_identifier: PLANNED-COUNTRIES, parameter_code: FCNTRY, parameter: PLANNED COUNTRY OF INVESTIGATIONAL SITES, value: USA, null_flavor: null, value_code: USA, code_reference: ISO 3166-1, code_version: "2020"}
+  - {sequence: 9, group_identifier: PLANNED-COUNTRIES, parameter_code: FCNTRY, parameter: PLANNED COUNTRY OF INVESTIGATIONAL SITES, value: GBR, null_flavor: null, value_code: GBR, code_reference: ISO 3166-1, code_version: "2020"}
+  - {sequence: 10, group_identifier: PLANNED-COUNTRIES, parameter_code: FCNTRY, parameter: PLANNED COUNTRY OF INVESTIGATIONAL SITES, value: DEU, null_flavor: null, value_code: DEU, code_reference: ISO 3166-1, code_version: "2020"}

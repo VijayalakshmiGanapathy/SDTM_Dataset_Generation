@@ -1,0 +1,19 @@
+version: sample-meals-v1
+source: representative configurable study-meal terminology
+
+records:
+  - treatment_name: STANDARDIZED BREAKFAST
+    category: MEAL ASSESSMENT
+    subcategory: SOLID MEAL
+    dose_unit: serving
+    dose_form: FOOD
+  - treatment_name: MEAL CHALLENGE
+    category: DIETARY INTAKE
+    subcategory: MIXED MEAL
+    dose_unit: g
+    dose_form: MIXED MEAL
+  - treatment_name: NUTRITIONAL SUPPLEMENT
+    category: NUTRITIONAL SUPPORT
+    subcategory: ORAL SUPPLEMENT
+    dose_unit: mL
+    dose_form: LIQUID

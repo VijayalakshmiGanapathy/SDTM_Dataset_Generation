@@ -1,0 +1,10 @@
+version: sample-study-milestones-v1
+source: representative configurable disease milestones
+
+records:
+  - identifier: DIAGNOSIS
+    type: DIAGNOSIS
+  - identifier: INITIAL RELAPSE
+    type: DISEASE RELAPSE
+  - identifier: DISEASE PROGRESSION
+    type: PROGRESSION

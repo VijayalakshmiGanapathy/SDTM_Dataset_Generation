@@ -1,0 +1,9 @@
+version: sample-subject-characteristics-v1
+source: representative configurable subject-characteristic terminology
+
+records:
+  - {group_identifier: SC-LIFESTYLE, code: ALCUSE, name: ALCOHOL USE, category: LIFESTYLE, subcategory: ALCOHOL HISTORY, original_result: OCCASIONAL DRINKER, original_unit: null, standardized_result: OCCASIONAL DRINKER, standardized_numeric_result: null, standardized_unit: null, status: null, reason_not_done: null}
+  - {group_identifier: SC-PHYSICAL, code: BMI, name: BODY MASS INDEX, category: PHYSICAL CHARACTERISTIC, subcategory: BODY COMPOSITION, original_result: "23.4", original_unit: kg/m2, standardized_result: "23.4", standardized_numeric_result: 23.4, standardized_unit: kg/m2, status: null, reason_not_done: null}
+  - {group_identifier: SC-DISEASE, code: DURDIS, name: DURATION OF DISEASE, category: DISEASE HISTORY, subcategory: DISEASE DURATION, original_result: "156", original_unit: MONTHS, standardized_result: "156", standardized_numeric_result: 156, standardized_unit: MONTHS, status: null, reason_not_done: null}
+  - {group_identifier: SC-LIFESTYLE, code: TOBPKYR, name: TOBACCO PACK-YEARS, category: LIFESTYLE, subcategory: TOBACCO HISTORY, original_result: "12.5", original_unit: PACK-YEARS, standardized_result: "12.5", standardized_numeric_result: 12.5, standardized_unit: PACK-YEARS, status: null, reason_not_done: null}
+  - {group_identifier: SC-LIFESTYLE, code: TOBUSE, name: TOBACCO USE, category: LIFESTYLE, subcategory: TOBACCO HISTORY, original_result: NEVER SMOKER, original_unit: null, standardized_result: NEVER SMOKER, standardized_numeric_result: null, standardized_unit: null, status: null, reason_not_done: null}

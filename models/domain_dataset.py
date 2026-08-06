@@ -23,10 +23,11 @@ class DomainDataset:
         rule_id:      FDA Validator rule identifier (e.g. 'SD0002').
         dataset_type: Dataset type label — 'VALID' or 'INVALID'.
         csv_dir:      Path to the folder containing all domain CSV files
-                      for this dataset type (e.g. output/SD0002/SD0002_VALID/).
+                      for this dataset type
+                      (e.g. data/output/SD0002/SD0002_VALID/).
         ttl_file:     Path to the single Turtle file the API will produce
                       from the entire csv_dir
-                      (e.g. output/SD0002/ttl/SD0002_VALID.ttl).
+                      (e.g. data/output/SD0002/ttl/SD0002_VALID.ttl).
     """
 
     rule_id: str

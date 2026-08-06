@@ -1,0 +1,19 @@
+version: sample-death-detail-tests-v1
+source: representative configurable death-detail terminology
+
+records:
+  - code: DTHCAUS
+    name: CAUSE OF DEATH
+    original_result: ACUTE MYOCARDIAL INFARCTION
+    standardized_result: ACUTE MYOCARDIAL INFARCTION
+    result_category: CAUSE
+  - code: DTHRELD
+    name: RELATIONSHIP OF DEATH TO STUDY DRUG
+    original_result: NOT RELATED
+    standardized_result: NOT RELATED
+    result_category: RELATIONSHIP
+  - code: DTHAUTOP
+    name: AUTOPSY PERFORMED
+    original_result: "Y"
+    standardized_result: "Y"
+    result_category: AUTOPSY
